@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:45:52-0500",
+ "generated": "2026-11-29T16:45:44-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -412,12 +412,12 @@
    "team": "LAC",
    "player_id": "5108024",
    "player": "Yanic Konan Niederhauser",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Toe",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T01:11Z",
-   "comment": "Niederhauser (toe) is questionable to suit up for Sunday's game against the Warriors."
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Toe Soreness",
+   "return_date": "2026-12-01",
+   "updated": "2026-11-29T21:02Z",
+   "comment": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports."
   },
   {
    "team": "LAC",
@@ -506,17 +506,6 @@
    "return_date": "2026-12-01",
    "updated": "2026-11-07T17:24Z",
    "comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
-  },
-  {
-   "team": "MIA",
-   "player_id": "3032977",
-   "player": "Giannis Antetokounmpo",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Achilles",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T20:43Z",
-   "comment": "Antetokounmpo recorded 22 points (10-19 FG, 0-4 3Pt, 2-6 FT), 23 rebounds and three assists across 32 minutes in Friday's 108-105 win over the Knicks."
   },
   {
    "team": "MIL",
@@ -641,6 +630,17 @@
   },
   {
    "team": "NOP",
+   "player_id": "4395628",
+   "player": "Zion Williamson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Thigh",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-29T21:07Z",
+   "comment": "Williamson has been downgraded to questionable for Sunday's game against the Trail Blazers due to left thigh contusion injury management."
+  },
+  {
+   "team": "NOP",
    "player_id": "4683634",
    "player": "Bennedict Mathurin",
    "status": "out",
@@ -674,36 +674,14 @@
   },
   {
    "team": "NYK",
-   "player_id": "2528426",
-   "player": "Jordan Clarkson",
+   "player_id": "3062679",
+   "player": "Josh Hart",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Foot Plantar Fasciitis",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T17:46Z",
-   "comment": "Clarkson (foot) is probable to play Sunday's game against the Hawks."
-  },
-  {
-   "team": "NYK",
-   "player_id": "4431823",
-   "player": "Miles McBride",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Groin Soreness",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T17:36Z",
-   "comment": "McBride (groin) has been upgraded to probable for Sunday's game against the Hawks."
-  },
-  {
-   "team": "NYK",
-   "player_id": "3934719",
-   "player": "OG Anunoby",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Strain",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T16:14Z",
-   "comment": "Anunoby (calf) is listed as questionable for Sunday's game against the Hawks."
+   "injury": "Calf",
+   "return_date": "2026-12-01",
+   "updated": "2026-11-29T21:11Z",
+   "comment": "Hart (calf) won't play in Sunday's game against the Hawks."
   },
   {
    "team": "NYK",
@@ -715,17 +693,6 @@
    "return_date": "2026-12-01",
    "updated": "2026-11-28T23:00Z",
    "comment": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks."
-  },
-  {
-   "team": "NYK",
-   "player_id": "3062679",
-   "player": "Josh Hart",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Calf",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-28T22:55Z",
-   "comment": "Hart (calf) is questionable for Sunday's game against the Hawks."
   },
   {
    "team": "OKC",
@@ -865,8 +832,8 @@
    "player": "Anthony Black",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-11-29",
+   "injury": "",
+   "return_date": null,
    "updated": "2026-11-29T17:55Z",
    "comment": "Black (back soreness) is questionable to play Sunday's game against the Pistons."
   },
@@ -949,6 +916,17 @@
   },
   {
    "team": "POR",
+   "player_id": "4066211",
+   "player": "Robert Williams III",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-29T21:30Z",
+   "comment": "Williams (illness) is questionable for Sunday's game against the Pelicans."
+  },
+  {
+   "team": "POR",
    "player_id": "4706557",
    "player": "Chris Youngblood",
    "status": "out",
@@ -957,17 +935,6 @@
    "return_date": "2026-12-05",
    "updated": "2026-11-29T19:20Z",
    "comment": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans."
-  },
-  {
-   "team": "POR",
-   "player_id": "4279888",
-   "player": "Ja Morant",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring Not Specified",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T01:16Z",
-   "comment": "Morant (hamstring) is listed as questionable for Sunday's game against New Orleans."
   },
   {
    "team": "POR",
@@ -1070,39 +1037,6 @@
   },
   {
    "team": "TOR",
-   "player_id": "4395724",
-   "player": "Immanuel Quickley",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Foot Soreness",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T00:36Z",
-   "comment": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports."
-  },
-  {
-   "team": "TOR",
-   "player_id": "5093267",
-   "player": "Collin Murray-Boyles",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Bruise",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T00:32Z",
-   "comment": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports."
-  },
-  {
-   "team": "TOR",
-   "player_id": "4684272",
-   "player": "Ja'Kobe Walter",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Quadriceps Bruise",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T00:31Z",
-   "comment": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports."
-  },
-  {
-   "team": "TOR",
    "player_id": "6450",
    "player": "Kawhi Leonard",
    "status": "out",
@@ -1125,25 +1059,14 @@
   },
   {
    "team": "UTA",
-   "player_id": "4277919",
-   "player": "Mo Bamba",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-29T00:00Z",
-   "comment": "Bamba (illness) is listed as questionable for Sunday's game against Phoenix."
-  },
-  {
-   "team": "UTA",
    "player_id": "3133602",
    "player": "Svi Mykhailiuk",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Calf Strain",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-28T23:59Z",
-   "comment": "Mykhailiuk (calf) is questionable for Sunday's game against Phoenix."
+   "return_date": "2026-12-01",
+   "updated": "2026-11-29T20:54Z",
+   "comment": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix."
   },
   {
    "team": "UTA",
