@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:45:58-0500",
+ "generated": "2026-11-28T20:15:46-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -315,10 +315,10 @@
    "player": "Gui Santos",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Knee",
+   "injury": "Knee Soreness",
    "return_date": "2026-11-29",
-   "updated": "2026-11-28T16:15Z",
-   "comment": "Santos exited Friday's game against the Trail Blazers with a knee injury in the second half and won't return."
+   "updated": "2026-11-29T01:06Z",
+   "comment": "Santos (knee) is questionable for Sunday's game against the Clippers."
   },
   {
    "team": "GSW",
@@ -784,25 +784,25 @@
   },
   {
    "team": "ORL",
-   "player_id": "4712849",
-   "player": "Anthony Black",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Back",
+   "player_id": "4397140",
+   "player": "Kevin Porter Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Not Injury Related",
    "return_date": "2026-11-29",
-   "updated": "2026-11-28T20:31Z",
-   "comment": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports."
+   "updated": "2026-11-29T00:52Z",
+   "comment": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning."
   },
   {
    "team": "ORL",
-   "player_id": "4397140",
-   "player": "Kevin Porter Jr.",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Not Injury Related",
+   "player_id": "4712849",
+   "player": "Anthony Black",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Back",
    "return_date": "2026-11-29",
-   "updated": "2026-11-27T21:08Z",
-   "comment": "Porter won't play Saturday against the Wizards as he's still in the process of getting up to speed on his conditioning."
+   "updated": "2026-11-29T00:52Z",
+   "comment": "Black (back soreness) has been ruled out for Saturday's game at Washington, Jason Beede of the Orlando Sentinel reports."
   },
   {
    "team": "ORL",
@@ -932,7 +932,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Calf Soreness",
-   "return_date": "2026-11-29",
+   "return_date": "2026-12-01",
    "updated": "2026-11-28T16:13Z",
    "comment": "Lillard (calf) has been ruled out for Friday's game against the Warriors. The veteran guard is dealing with right calf tightness and soreness."
   },
@@ -965,7 +965,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Hamstring Not Specified",
-   "return_date": "2026-12-01",
+   "return_date": "2026-11-29",
    "updated": "2026-11-08T02:18Z",
    "comment": "Head coach Micah Nori said Morant met with a doctor in Los Angeles, who gave him a positive outlook on his recovery from the hamstring injury. While Nori declined to update Morant's timetable, he added Morant \"may not be out for as long as we thought,\" Trail Blazers Insider Sean Highkin reports."
   },
@@ -1054,8 +1054,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Foot Soreness",
    "return_date": "2026-11-29",
-   "updated": "2026-11-29T00:34Z",
-   "comment": "Quickley logged 24 points (8-15 FG, 4-8 3Pt, 4-4 FT), 10 rebounds, 14 assists and one steal over 38 minutes during Friday's 124-100 win over Brooklyn."
+   "updated": "2026-11-29T00:36Z",
+   "comment": "Quickley (foot) is questionable to play Sunday's game against Denver, Josh Lewenberg of TSN.ca reports."
   },
   {
    "team": "TOR",
@@ -1065,8 +1065,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Knee Bruise",
    "return_date": "2026-11-29",
-   "updated": "2026-11-29T00:34Z",
-   "comment": "Murray-Boyles amassed 19 points (4-9 FG, 1-2 3Pt, 10-11 FT), seven rebounds, one assist and two steals over 25 minutes during Friday's 124-100 win over the Nets."
+   "updated": "2026-11-29T00:32Z",
+   "comment": "Murray-Boyles is questionable for Sunday's game against the Nuggets due to a left knee contusion, Josh Lewenberg of TSN.ca reports."
   },
   {
    "team": "TOR",
@@ -1149,11 +1149,11 @@
    "team": "WAS",
    "player_id": "6583",
    "player": "Anthony Davis",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-11-30",
-   "updated": "2026-11-28T21:09Z",
+   "updated": "2026-11-29T00:53Z",
    "comment": "Davis (illness) has been ruled out for Saturday's game against Orlando."
   },
   {

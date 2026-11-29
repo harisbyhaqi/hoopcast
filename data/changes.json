@@ -1,5 +1,32 @@
 [
  {
+  "kind": "status_change",
+  "team": "ORL",
+  "player": "Kevin Porter Jr.",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Not Injury Related",
+  "time": "2026-11-28T20:15:46-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "ORL",
+  "player": "Anthony Black",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Back",
+  "time": "2026-11-28T20:15:46-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "WAS",
+  "player": "Anthony Davis",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2026-11-28T20:15:46-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "CHA",
   "player": "Moussa Diabate",
@@ -8041,27 +8068,6 @@
   "player": "Anthony Davis",
   "to": "day-to-day",
   "injury": "Ankle Sprain",
-  "time": "2026-11-05T20:46:03-0500"
- },
- {
-  "kind": "cleared",
-  "team": "BOS",
-  "player": "Jayson Tatum",
-  "from": "out",
-  "time": "2026-11-05T20:46:03-0500"
- },
- {
-  "kind": "cleared",
-  "team": "LAL",
-  "player": "Adou Thiero",
-  "from": "out",
-  "time": "2026-11-05T20:46:03-0500"
- },
- {
-  "kind": "cleared",
-  "team": "SAC",
-  "player": "Daeqwon Plowden",
-  "from": "out",
   "time": "2026-11-05T20:46:03-0500"
  }
 ]
