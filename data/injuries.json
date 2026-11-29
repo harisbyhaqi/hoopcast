@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:15:52-0500",
+ "generated": "2026-11-29T15:45:52-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -506,6 +506,17 @@
    "return_date": "2026-12-01",
    "updated": "2026-11-07T17:24Z",
    "comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "MIA",
+   "player_id": "3032977",
+   "player": "Giannis Antetokounmpo",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Achilles",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-29T20:43Z",
+   "comment": "Antetokounmpo recorded 22 points (10-19 FG, 0-4 3Pt, 2-6 FT), 23 rebounds and three assists across 32 minutes in Friday's 108-105 win over the Knicks."
   },
   {
    "team": "MIL",

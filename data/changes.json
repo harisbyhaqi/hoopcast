@@ -1,5 +1,13 @@
 [
  {
+  "kind": "injury_new",
+  "team": "MIA",
+  "player": "Giannis Antetokounmpo",
+  "to": "day-to-day",
+  "injury": "Achilles",
+  "time": "2026-11-29T15:45:52-0500"
+ },
+ {
   "kind": "released",
   "team": "NYK",
   "player": "Mohamed Diawara",
@@ -8073,13 +8081,6 @@
   "kind": "cleared",
   "team": "DAL",
   "player": "Max Christie",
-  "from": "day-to-day",
-  "time": "2026-11-06T18:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "LAL",
-  "player": "Sandro Mamukelashvili",
   "from": "day-to-day",
   "time": "2026-11-06T18:45:55-0500"
  }
