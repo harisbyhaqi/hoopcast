@@ -1,6 +1,108 @@
 [
  {
   "kind": "injury_new",
+  "team": "CHA",
+  "player": "Moussa Diabate",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "CHI",
+  "player": "Josh Giddey",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle Soreness",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DET",
+  "player": "Cade Cunningham",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "MEM",
+  "player": "Zach Edey",
+  "to": "day-to-day",
+  "injury": "Ankle Soreness",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "NYK",
+  "player": "Josh Hart",
+  "to": "day-to-day",
+  "injury": "Calf",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "SAS",
+  "player": "Keldon Johnson",
+  "to": "day-to-day",
+  "injury": "Knee Soreness",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "TOR",
+  "player": "Immanuel Quickley",
+  "to": "day-to-day",
+  "injury": "Foot Soreness",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "TOR",
+  "player": "Collin Murray-Boyles",
+  "to": "day-to-day",
+  "injury": "Knee Bruise",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "UTA",
+  "player": "Svi Mykhailiuk",
+  "to": "day-to-day",
+  "injury": "Calf Strain",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "CHI",
+  "player": "Noa Essengue",
+  "from": "day-to-day",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "CHI",
+  "player": "Jalen Smith",
+  "from": "day-to-day",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "IND",
+  "player": "T.J. McConnell",
+  "from": "out",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "PHI",
+  "player": "Kentavious Caldwell-Pope",
+  "from": "day-to-day",
+  "time": "2026-11-28T19:45:58-0500"
+ },
+ {
+  "kind": "injury_new",
   "team": "IND",
   "player": "Johnny Furphy",
   "to": "out",
@@ -7961,107 +8063,5 @@
   "player": "Daeqwon Plowden",
   "from": "out",
   "time": "2026-11-05T20:46:03-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "POR",
-  "player": "Vit Krejci",
-  "to": "out",
-  "injury": "Ankle",
-  "time": "2026-11-05T02:00:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CLE",
-  "player": "Tyrese Proctor",
-  "to": "day-to-day",
-  "injury": "Ankle",
-  "time": "2026-11-04T23:01:00-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CHI",
-  "player": "Zach Collins",
-  "to": "day-to-day",
-  "injury": "Undisclosed",
-  "time": "2026-11-04T22:15:55-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BOS",
-  "player": "Payton Pritchard",
-  "to": "day-to-day",
-  "injury": "Eye Abrasion",
-  "time": "2026-11-04T21:45:54-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BKN",
-  "player": "Day'Ron Sharpe",
-  "to": "day-to-day",
-  "injury": "Undisclosed",
-  "time": "2026-11-04T21:45:54-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BKN",
-  "player": "Noah Clowney",
-  "to": "day-to-day",
-  "injury": "Knee Soreness",
-  "time": "2026-11-04T21:45:54-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MEM",
-  "player": "Isaiah Stewart",
-  "to": "day-to-day",
-  "injury": "Knee",
-  "time": "2026-11-04T21:45:54-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "PHI",
-  "player": "Adem Bona",
-  "to": "day-to-day",
-  "injury": "Head",
-  "time": "2026-11-04T21:45:54-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CLE",
-  "player": "Jarrett Allen",
-  "to": "day-to-day",
-  "injury": "Knee",
-  "time": "2026-11-04T21:15:51-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "DEN",
-  "player": "DeMar DeRozan",
-  "to": "out",
-  "injury": "Back Spasms",
-  "time": "2026-11-04T21:15:51-0500"
- },
- {
-  "kind": "cleared",
-  "team": "LAC",
-  "player": "Isaiah Jackson",
-  "from": "day-to-day",
-  "time": "2026-11-04T21:15:51-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MIA",
-  "player": "Giannis Antetokounmpo",
-  "from": "day-to-day",
-  "time": "2026-11-04T21:15:51-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "ATL",
-  "player": "Asa Newell",
-  "to": "day-to-day",
-  "injury": "Toe",
-  "time": "2026-11-04T20:45:52-0500"
  }
 ]

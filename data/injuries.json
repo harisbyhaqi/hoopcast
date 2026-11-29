@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T17:45:50-0500",
+ "generated": "2026-11-28T19:45:58-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -64,8 +64,8 @@
    "status_raw": "Out",
    "injury": "Illness",
    "return_date": "2026-11-29",
-   "updated": "2026-11-27T17:31Z",
-   "comment": "Robinson has been ruled out Marc D'Amico of the Celtics' official sitefor Friday's game."
+   "updated": "2026-11-28T23:13Z",
+   "comment": "Robinson (illness) is questionable for Sunday's game against the Spurs."
   },
   {
    "team": "BKN",
@@ -88,6 +88,17 @@
    "return_date": "2027-01-27",
    "updated": "2026-11-23T15:22Z",
    "comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
+  },
+  {
+   "team": "CHA",
+   "player_id": "4433249",
+   "player": "Moussa Diabate",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-11-28",
+   "updated": "2026-11-28T23:04Z",
+   "comment": "Diabate (illness) is questionable to play Saturday's game against the Nets."
   },
   {
    "team": "CHA",
@@ -126,12 +137,12 @@
    "team": "CHI",
    "player_id": "4871145",
    "player": "Josh Giddey",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle Soreness",
-   "return_date": "2026-11-28",
-   "updated": "2026-11-28T18:23Z",
-   "comment": "Giddey is listed as questionable for Saturday's game against the Pacers due to right ankle soreness, Joel Lorenzi of The Athletic reports."
+   "return_date": "2026-12-01",
+   "updated": "2026-11-28T23:21Z",
+   "comment": "Giddey (ankle) won't play in Saturday's game against the Pacers."
   },
   {
    "team": "CHI",
@@ -143,28 +154,6 @@
    "return_date": "2026-12-01",
    "updated": "2026-11-28T01:54Z",
    "comment": "Powell (hamstring) is out for Saturday's game against the Pacers."
-  },
-  {
-   "team": "CHI",
-   "player_id": "5242496",
-   "player": "Noa Essengue",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Thumb",
-   "return_date": "2026-11-28",
-   "updated": "2026-11-27T19:06Z",
-   "comment": "Essengue (thumb) is probable to play Saturday against the Pacers."
-  },
-  {
-   "team": "CHI",
-   "player_id": "4397189",
-   "player": "Jalen Smith",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-11-28",
-   "updated": "2026-11-27T18:36Z",
-   "comment": "Smith (illness) is listed as probable for Saturday's game against Indiana."
   },
   {
    "team": "CHI",
@@ -267,25 +256,25 @@
   },
   {
    "team": "DET",
-   "player_id": "4432166",
-   "player": "Cade Cunningham",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-28T16:14Z",
-   "comment": "Cunningham (knee) is out for Friday's game against the Bucks."
-  },
-  {
-   "team": "DET",
    "player_id": "3157465",
    "player": "Duncan Robinson",
    "status": "out",
    "status_raw": "Out",
    "injury": "Quadriceps Strain",
    "return_date": "2026-11-29",
-   "updated": "2026-11-26T22:26Z",
-   "comment": "Robinson (quadriceps) is out for Friday's game against the Bucks."
+   "updated": "2026-11-29T00:31Z",
+   "comment": "Robinson (quadriceps) is listed as doubtful for Sunday's game against Orlando."
+  },
+  {
+   "team": "DET",
+   "player_id": "4432166",
+   "player": "Cade Cunningham",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee",
+   "return_date": "2026-11-30",
+   "updated": "2026-11-29T00:27Z",
+   "comment": "Cunningham (knee) has been ruled out for Sunday's game against Orlando, Eric Vincent of ClutchPoints.com reports."
   },
   {
    "team": "DET",
@@ -410,17 +399,6 @@
   },
   {
    "team": "IND",
-   "player_id": "2530530",
-   "player": "T.J. McConnell",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring",
-   "return_date": "2026-11-28",
-   "updated": "2026-11-28T19:07Z",
-   "comment": "McConnell (hamstring) is listed as questionable for Saturday's game against Chicago."
-  },
-  {
-   "team": "IND",
    "player_id": "4396993",
    "player": "Tyrese Haliburton",
    "status": "out",
@@ -482,8 +460,19 @@
    "status_raw": "Day-To-Day",
    "injury": "Hip Soreness",
    "return_date": "2026-11-29",
-   "updated": "2026-11-28T16:11Z",
-   "comment": "Stewart (hip) is out for Friday's game against the Timberwolves, Jon Krawczynski of The Athletic reports."
+   "updated": "2026-11-28T23:18Z",
+   "comment": "Stewart (hip) is listed as questionable for Sunday's game against the Lakers."
+  },
+  {
+   "team": "MEM",
+   "player_id": "4600663",
+   "player": "Zach Edey",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Soreness",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-28T23:12Z",
+   "comment": "Edey is doubtful for Sunday's game against the Lakers due to left ankle soreness."
   },
   {
    "team": "MEM",
@@ -663,14 +652,47 @@
   },
   {
    "team": "NYK",
+   "player_id": "6585",
+   "player": "Andre Drummond",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Concussion Not Specified",
+   "return_date": "2026-12-01",
+   "updated": "2026-11-28T23:00Z",
+   "comment": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks."
+  },
+  {
+   "team": "NYK",
+   "player_id": "2528426",
+   "player": "Jordan Clarkson",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Foot Plantar Fasciitis",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-28T22:56Z",
+   "comment": "Clarkson (foot) is questionable for Sunday's game versus Atlanta."
+  },
+  {
+   "team": "NYK",
+   "player_id": "3062679",
+   "player": "Josh Hart",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Calf",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-28T22:55Z",
+   "comment": "Hart (calf) is questionable for Sunday's game against the Hawks."
+  },
+  {
+   "team": "NYK",
    "player_id": "4431823",
    "player": "Miles McBride",
    "status": "out",
    "status_raw": "Out",
    "injury": "Groin Soreness",
    "return_date": "2026-11-29",
-   "updated": "2026-11-27T18:21Z",
-   "comment": "McBride (groin) is out for Friday's game against the Heat."
+   "updated": "2026-11-28T22:51Z",
+   "comment": "McBride (groin) is questionable for Sunday's game against the Hawks."
   },
   {
    "team": "NYK",
@@ -682,28 +704,6 @@
    "return_date": "2026-11-29",
    "updated": "2026-11-27T18:20Z",
    "comment": "Anunoby (calf) has been ruled out for Friday's game against the Heat. The forward was previously listed as doubtful and will miss his third consecutive contest due to a left calf strain."
-  },
-  {
-   "team": "NYK",
-   "player_id": "2528426",
-   "player": "Jordan Clarkson",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Foot Plantar Fasciitis",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-27T18:19Z",
-   "comment": "Clarkson (foot) is out for Friday's game against the Heat."
-  },
-  {
-   "team": "NYK",
-   "player_id": "6585",
-   "player": "Andre Drummond",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Concussion Not Specified",
-   "return_date": "2026-11-29",
-   "updated": "2026-11-27T15:36Z",
-   "comment": "Drummond (concussion) has been ruled out for Friday's game against the Heat."
   },
   {
    "team": "OKC",
@@ -861,17 +861,6 @@
   },
   {
    "team": "PHI",
-   "player_id": "2581018",
-   "player": "Kentavious Caldwell-Pope",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hand Sprain",
-   "return_date": "2026-11-28",
-   "updated": "2026-11-28T19:21Z",
-   "comment": "Caldwell-Pope (hand) is listed as questionable for Saturday's game against the Rockets."
-  },
-  {
-   "team": "PHI",
    "player_id": "4870562",
    "player": "Dominick Barlow",
    "status": "out",
@@ -1026,6 +1015,17 @@
   },
   {
    "team": "SAS",
+   "player_id": "4395723",
+   "player": "Keldon Johnson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee Soreness",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-28T23:17Z",
+   "comment": "Johnson (knee) is questionable to play in Sunday's game against the Celtics."
+  },
+  {
+   "team": "SAS",
    "player_id": "6440",
    "player": "Tobias Harris",
    "status": "out",
@@ -1048,14 +1048,36 @@
   },
   {
    "team": "TOR",
+   "player_id": "4395724",
+   "player": "Immanuel Quickley",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Foot Soreness",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-29T00:34Z",
+   "comment": "Quickley logged 24 points (8-15 FG, 4-8 3Pt, 4-4 FT), 10 rebounds, 14 assists and one steal over 38 minutes during Friday's 124-100 win over Brooklyn."
+  },
+  {
+   "team": "TOR",
+   "player_id": "5093267",
+   "player": "Collin Murray-Boyles",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee Bruise",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-29T00:34Z",
+   "comment": "Murray-Boyles amassed 19 points (4-9 FG, 1-2 3Pt, 10-11 FT), seven rebounds, one assist and two steals over 25 minutes during Friday's 124-100 win over the Nets."
+  },
+  {
+   "team": "TOR",
    "player_id": "4684272",
    "player": "Ja'Kobe Walter",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Quadriceps Bruise",
    "return_date": "2026-11-29",
-   "updated": "2026-11-28T13:57Z",
-   "comment": "Walter won't return to Friday's game against Brooklyn due to a right quad contusion, Josh Lewenberg of TSN.ca reports."
+   "updated": "2026-11-29T00:31Z",
+   "comment": "Walter (quadriceps) is questionable to play Sunday's game against the Nuggets, Josh Lewenberg of TSN.ca reports."
   },
   {
    "team": "TOR",
@@ -1087,8 +1109,19 @@
    "status_raw": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-11-29",
-   "updated": "2026-11-28T16:11Z",
-   "comment": "Bamba (illness) has been ruled out for Friday's game against the Nuggets."
+   "updated": "2026-11-29T00:00Z",
+   "comment": "Bamba (illness) is listed as questionable for Sunday's game against Phoenix."
+  },
+  {
+   "team": "UTA",
+   "player_id": "3133602",
+   "player": "Svi Mykhailiuk",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Calf Strain",
+   "return_date": "2026-11-29",
+   "updated": "2026-11-28T23:59Z",
+   "comment": "Mykhailiuk (calf) is questionable for Sunday's game against Phoenix."
   },
   {
    "team": "UTA",
