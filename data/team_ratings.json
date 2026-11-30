@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:46:02-05:00",
+ "generated": "2026-11-29T23:01:00-05:00",
  "unmatched": [
   "AK Okereke",
   "Ernest Udeh Jr."
@@ -813,35 +813,35 @@
      "rating": 0.3,
      "o": -0.4,
      "d": 0.7,
-     "min": 21.8
+     "min": 21.9
     },
     {
      "player": "Yaxel Lendeborg",
      "rating": -0.4,
      "o": 0.0,
      "d": -0.4,
-     "min": 15.8
+     "min": 15.9
     },
     {
      "player": "Brandon Williams",
      "rating": -0.0,
      "o": 0.7,
      "d": -0.7,
-     "min": 15.2
+     "min": 15.1
     },
     {
      "player": "Charles Bassey",
      "rating": 0.2,
      "o": -0.4,
      "d": 0.6,
-     "min": 14.2
+     "min": 14.3
     },
     {
      "player": "Draymond Green",
      "rating": -0.7,
      "o": -2.7,
      "d": 2.0,
-     "min": 4.6
+     "min": 4.3
     }
    ]
   },
@@ -1016,7 +1016,7 @@
      "rating": 0.1,
      "o": 0.4,
      "d": -0.3,
-     "min": 30.2
+     "min": 30.1
     },
     {
      "player": "Derrick Jones Jr.",
@@ -1051,14 +1051,14 @@
      "rating": -1.2,
      "o": -0.2,
      "d": -1.0,
-     "min": 18.5
+     "min": 18.6
     },
     {
      "player": "Isaiah Jackson",
      "rating": -0.4,
      "o": -0.3,
      "d": -0.1,
-     "min": 17.7
+     "min": 17.8
     },
     {
      "player": "Bradley Beal",
@@ -1541,21 +1541,21 @@
      "rating": -0.4,
      "o": -1.1,
      "d": 0.7,
-     "min": 21.7
+     "min": 21.6
     },
     {
      "player": "Derik Queen",
      "rating": -0.6,
      "o": -0.4,
      "d": -0.2,
-     "min": 20.1
+     "min": 20.2
     },
     {
      "player": "Jeremiah Fears",
      "rating": -1.3,
      "o": -0.1,
      "d": -1.2,
-     "min": 19.4
+     "min": 19.5
     },
     {
      "player": "Bennedict Mathurin",
@@ -1968,14 +1968,14 @@
      "rating": 2.3,
      "o": 2.8,
      "d": -0.5,
-     "min": 32.3
+     "min": 32.2
     },
     {
      "player": "Ja Morant",
      "rating": 1.6,
      "o": 2.2,
      "d": -0.7,
-     "min": 29.5
+     "min": 29.4
     },
     {
      "player": "Damian Lillard",
@@ -1996,7 +1996,7 @@
      "rating": 1.7,
      "o": -0.3,
      "d": 2.1,
-     "min": 27.7
+     "min": 27.8
     },
     {
      "player": "Robert Williams III",
