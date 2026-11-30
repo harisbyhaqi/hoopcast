@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T02:00:45-0500",
+ "generated": "2026-11-30T10:00:51-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -327,7 +327,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Surgery",
-   "return_date": "2026-12-01",
+   "return_date": "2026-12-07",
    "updated": "2026-10-16T16:14Z",
    "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports."
   },
@@ -401,11 +401,11 @@
    "team": "LAC",
    "player_id": "5108024",
    "player": "Yanic Konan Niederhauser",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Toe Soreness",
    "return_date": "2026-12-01",
-   "updated": "2026-11-29T21:02Z",
+   "updated": "2026-11-30T13:22Z",
    "comment": "Niederhauser (toe) has been ruled out for Sunday's game against the Warriors, Ohm Youngmisuk of ESPN.com reports."
   },
   {
@@ -434,11 +434,11 @@
    "team": "MEM",
    "player_id": "4600663",
    "player": "Zach Edey",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle Soreness",
    "return_date": "2026-12-01",
-   "updated": "2026-11-29T16:04Z",
+   "updated": "2026-11-30T13:13Z",
    "comment": "Edey (ankle) has been ruled out for Sunday's game against the Lakers."
   },
   {
@@ -492,7 +492,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Surgery",
-   "return_date": "2026-12-01",
+   "return_date": "2027-01-18",
    "updated": "2026-11-07T17:24Z",
    "comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
   },
@@ -506,6 +506,17 @@
    "return_date": "2026-12-02",
    "updated": "2026-11-29T22:48Z",
    "comment": "Turner (knee) won't play in Monday's game against the Spurs."
+  },
+  {
+   "team": "MIN",
+   "player_id": "4432816",
+   "player": "LaMelo Ball",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2026-12-01",
+   "updated": "2026-11-30T13:23Z",
+   "comment": "Ball (ankle) is out for Sunday's game against the Kings."
   },
   {
    "team": "MIN",
@@ -528,17 +539,6 @@
    "return_date": "2026-12-04",
    "updated": "2026-11-29T16:43Z",
    "comment": "Zikarsky (undisclosed) isn't listed on the injury report for Wednesday's game against the Heat."
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432816",
-   "player": "LaMelo Ball",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle",
-   "return_date": "2026-12-01",
-   "updated": "2026-11-29T01:13Z",
-   "comment": "Ball (ankle) is out for Sunday's game against the Kings."
   },
   {
    "team": "MIN",
@@ -566,11 +566,11 @@
    "team": "NOP",
    "player_id": "4395628",
    "player": "Zion Williamson",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Thigh",
    "return_date": "2026-11-30",
-   "updated": "2026-11-29T22:07Z",
+   "updated": "2026-11-30T13:20Z",
    "comment": "Williamson (thigh) is out for Sunday's game against the Trail Blazers."
   },
   {
@@ -610,22 +610,22 @@
    "team": "NYK",
    "player_id": "3062679",
    "player": "Josh Hart",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Calf",
    "return_date": "2026-12-01",
-   "updated": "2026-11-29T21:11Z",
+   "updated": "2026-11-30T13:19Z",
    "comment": "Hart (calf) won't play in Sunday's game against the Hawks."
   },
   {
    "team": "NYK",
    "player_id": "6585",
    "player": "Andre Drummond",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Concussion Not Specified",
    "return_date": "2026-12-01",
-   "updated": "2026-11-28T23:00Z",
+   "updated": "2026-11-30T13:19Z",
    "comment": "Drummond (concussion) has been ruled out for Sunday's game against the Hawks."
   },
   {
@@ -707,6 +707,17 @@
   },
   {
    "team": "ORL",
+   "player_id": "4397140",
+   "player": "Kevin Porter Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Not Injury Related",
+   "return_date": "2026-12-02",
+   "updated": "2026-11-30T13:18Z",
+   "comment": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning."
+  },
+  {
+   "team": "ORL",
    "player_id": "4432573",
    "player": "Paolo Banchero",
    "status": "out",
@@ -748,17 +759,6 @@
    "return_date": "2026-12-06",
    "updated": "2026-11-29T18:00Z",
    "comment": "Penda (hamstring) has been ruled out for Sunday's game against the Pistons."
-  },
-  {
-   "team": "ORL",
-   "player_id": "4397140",
-   "player": "Kevin Porter Jr.",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Not Injury Related",
-   "return_date": "2026-12-02",
-   "updated": "2026-11-29T17:57Z",
-   "comment": "Porter won't play Sunday against the Pistons as he continues his return to competition conditioning."
   },
   {
    "team": "PHI",
@@ -839,6 +839,39 @@
   },
   {
    "team": "POR",
+   "player_id": "4066211",
+   "player": "Robert Williams III",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-01",
+   "updated": "2026-11-30T13:21Z",
+   "comment": "Williams (illness) is out for Sunday's game against the Pelicans."
+  },
+  {
+   "team": "POR",
+   "player_id": "6606",
+   "player": "Damian Lillard",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Calf Soreness",
+   "return_date": "2026-12-01",
+   "updated": "2026-11-30T13:21Z",
+   "comment": "Lillard (calf) is out for Sunday's game against the Pelicans."
+  },
+  {
+   "team": "POR",
+   "player_id": "5217746",
+   "player": "Yang Hansen",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-01",
+   "updated": "2026-11-30T13:21Z",
+   "comment": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans."
+  },
+  {
+   "team": "POR",
    "player_id": "4683021",
    "player": "Deni Avdija",
    "status": "day-to-day",
@@ -850,17 +883,6 @@
   },
   {
    "team": "POR",
-   "player_id": "4066211",
-   "player": "Robert Williams III",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Illness",
-   "return_date": "2026-12-01",
-   "updated": "2026-11-29T22:10Z",
-   "comment": "Williams (illness) is out for Sunday's game against the Pelicans."
-  },
-  {
-   "team": "POR",
    "player_id": "4706557",
    "player": "Chris Youngblood",
    "status": "out",
@@ -869,28 +891,6 @@
    "return_date": "2026-12-05",
    "updated": "2026-11-29T19:20Z",
    "comment": "Youngblood (heel) has been ruled out for Sunday's game against New Orleans."
-  },
-  {
-   "team": "POR",
-   "player_id": "5217746",
-   "player": "Yang Hansen",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-01",
-   "updated": "2026-11-29T01:16Z",
-   "comment": "Yang (ankle) has been ruled out for Sunday's game against the Pelicans."
-  },
-  {
-   "team": "POR",
-   "player_id": "6606",
-   "player": "Damian Lillard",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Soreness",
-   "return_date": "2026-12-01",
-   "updated": "2026-11-29T01:08Z",
-   "comment": "Lillard (calf) is out for Sunday's game against the Pelicans."
   },
   {
    "team": "POR",
@@ -918,11 +918,11 @@
    "team": "SAC",
    "player_id": "3064440",
    "player": "Zach LaVine",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Knee Soreness",
    "return_date": "2026-11-30",
-   "updated": "2026-11-29T19:50Z",
+   "updated": "2026-11-30T13:23Z",
    "comment": "LaVine (knee) has been ruled out for Sunday's game against Minnesota."
   },
   {
@@ -954,7 +954,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Calf Strain",
-   "return_date": "2026-12-03",
+   "return_date": "2026-12-04",
    "updated": "2026-11-29T19:26Z",
    "comment": "Head coach Mitch Johnson said Sunday that Harris (calf) has been ramping up with live reps, and the coach expects him to return to game action \"soon,\" NBA reporter Matthew Tynan reports."
   },
@@ -965,7 +965,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Surgery",
-   "return_date": "2026-12-03",
+   "return_date": "2026-12-04",
    "updated": "2026-10-05T21:43Z",
    "comment": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports."
   },
@@ -976,7 +976,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Inflammation",
-   "return_date": "2026-12-03",
+   "return_date": "2026-12-07",
    "updated": "2026-11-24T21:15Z",
    "comment": "Leonard has begun individual on-court workouts following treatment to address swelling in his left knee, and he will be re-evaluated in one week, Marc J. Spears of ESPN.com reports."
   },
@@ -995,11 +995,11 @@
    "team": "UTA",
    "player_id": "3133602",
    "player": "Svi Mykhailiuk",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Calf Strain",
    "return_date": "2026-12-01",
-   "updated": "2026-11-29T20:54Z",
+   "updated": "2026-11-30T13:15Z",
    "comment": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix."
   },
   {
@@ -1042,7 +1042,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Hip Pinched Nerve",
-   "return_date": "2026-11-30",
+   "return_date": "2026-12-03",
    "updated": "2026-11-23T22:10Z",
    "comment": "Vukcevic (hip) has been ruled out for Tuesday's game against Boston."
   },
