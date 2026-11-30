@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:15:56-05:00",
+ "generated": "2026-11-29T20:46:02-05:00",
  "unmatched": [
   "AK Okereke",
   "Ernest Udeh Jr."
@@ -8,7 +8,7 @@
   "ATL": {
    "roster": -1.11,
    "market": 0.74,
-   "prior": -0.18,
+   "prior": -0.19,
    "rotation": [
     {
      "player": "Onyeka Okongwu",
@@ -78,7 +78,14 @@
      "rating": -1.2,
      "o": -2.4,
      "d": 1.2,
-     "min": 12.0
+     "min": 12.1
+    },
+    {
+     "player": "Asa Newell",
+     "rating": -0.7,
+     "o": -0.7,
+     "d": 0.1,
+     "min": 0.0
     }
    ]
   },
@@ -587,7 +594,7 @@
    ]
   },
   "DEN": {
-   "roster": 3.87,
+   "roster": 3.88,
    "market": 2.96,
    "prior": 3.42,
    "rotation": [
@@ -617,7 +624,7 @@
      "rating": 1.3,
      "o": 1.1,
      "d": 0.2,
-     "min": 29.2
+     "min": 29.3
     },
     {
      "player": "Cameron Johnson",
@@ -638,7 +645,7 @@
      "rating": -3.1,
      "o": -0.9,
      "d": -2.2,
-     "min": 16.7
+     "min": 16.6
     },
     {
      "player": "DaRon Holmes II",
@@ -652,7 +659,7 @@
      "rating": -1.5,
      "o": -0.2,
      "d": -1.3,
-     "min": 14.2
+     "min": 14.3
     },
     {
      "player": "Zeke Nnaji",
@@ -673,7 +680,7 @@
   "DET": {
    "roster": 2.37,
    "market": 2.96,
-   "prior": 2.66,
+   "prior": 2.67,
    "rotation": [
     {
      "player": "Cade Cunningham",
@@ -694,7 +701,7 @@
      "rating": 1.2,
      "o": -0.6,
      "d": 1.8,
-     "min": 27.1
+     "min": 27.2
     },
     {
      "player": "Duncan Robinson",
@@ -708,7 +715,7 @@
      "rating": 2.6,
      "o": 0.4,
      "d": 2.1,
-     "min": 24.5
+     "min": 24.6
     },
     {
      "player": "Isaiah Joe",
@@ -750,7 +757,7 @@
      "rating": -0.4,
      "o": -0.8,
      "d": 0.4,
-     "min": 11.7
+     "min": 11.6
     }
    ]
   },
@@ -1483,7 +1490,7 @@
    ]
   },
   "NOP": {
-   "roster": -5.05,
+   "roster": -5.06,
    "market": -5.19,
    "prior": -5.12,
    "rotation": [
@@ -1618,7 +1625,7 @@
      "rating": 0.1,
      "o": -0.4,
      "d": 0.5,
-     "min": 18.1
+     "min": 18.0
     },
     {
      "player": "Jordan Clarkson",
@@ -1632,7 +1639,7 @@
      "rating": -1.0,
      "o": -0.2,
      "d": -0.9,
-     "min": 5.8
+     "min": 5.9
     }
    ]
   },
@@ -1793,7 +1800,7 @@
      "rating": 0.3,
      "o": 0.5,
      "d": -0.2,
-     "min": 8.4
+     "min": 8.3
     }
    ]
   },
@@ -2199,7 +2206,7 @@
      "rating": 2.9,
      "o": 1.4,
      "d": 1.5,
-     "min": 33.3
+     "min": 33.4
     },
     {
      "player": "Kawhi Leonard",
@@ -2241,7 +2248,7 @@
      "rating": -0.3,
      "o": -0.6,
      "d": 0.3,
-     "min": 21.2
+     "min": 21.3
     },
     {
      "player": "Jamal Shead",
@@ -2262,7 +2269,7 @@
      "rating": -1.0,
      "o": -0.9,
      "d": -0.1,
-     "min": 9.7
+     "min": 9.6
     }
    ]
   },

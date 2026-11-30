@@ -1,6 +1,14 @@
 [
  {
   "kind": "injury_new",
+  "team": "DEN",
+  "player": "Spencer Jones",
+  "to": "out",
+  "injury": "Thumb Sprain",
+  "time": "2026-11-29T20:45:55-0500"
+ },
+ {
+  "kind": "injury_new",
   "team": "DAL",
   "player": "Daniel Gafford",
   "to": "day-to-day",
@@ -8059,13 +8067,6 @@
   "kind": "cleared",
   "team": "IND",
   "player": "Kelly Oubre Jr.",
-  "from": "day-to-day",
-  "time": "2026-11-07T16:45:50-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MIL",
-  "player": "Kam Jones",
   "from": "day-to-day",
   "time": "2026-11-07T16:45:50-0500"
  }
