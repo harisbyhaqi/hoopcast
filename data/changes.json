@@ -1,5 +1,79 @@
 [
  {
+  "kind": "injury_new",
+  "team": "DAL",
+  "player": "Daniel Gafford",
+  "to": "day-to-day",
+  "injury": "Shoulder Stinger",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIL",
+  "player": "Myles Turner",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee Sprain",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "POR",
+  "player": "Deni Avdija",
+  "to": "day-to-day",
+  "injury": "Leg",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "DAL",
+  "player": "Kyrie Irving",
+  "from": "day-to-day",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Gui Santos",
+  "from": "day-to-day",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MIL",
+  "player": "Kyle Kuzma",
+  "from": "day-to-day",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MIL",
+  "player": "Jaime Jaquez Jr.",
+  "from": "day-to-day",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MIL",
+  "player": "Kasparas Jakucionis",
+  "from": "day-to-day",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MIL",
+  "player": "Tyler Herro",
+  "from": "day-to-day",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MIN",
+  "player": "Rudy Gobert",
+  "from": "day-to-day",
+  "time": "2026-11-29T20:15:50-0500"
+ },
+ {
   "kind": "signed",
   "team": "NYK",
   "player": "Mohamed Diawara",
@@ -7994,86 +8068,5 @@
   "player": "Kam Jones",
   "from": "day-to-day",
   "time": "2026-11-07T16:45:50-0500"
- },
- {
-  "kind": "cleared",
-  "team": "OKC",
-  "player": "Nikola Topic",
-  "from": "out",
-  "time": "2026-11-07T16:45:50-0500"
- },
- {
-  "kind": "cleared",
-  "team": "UTA",
-  "player": "Trey Alexander",
-  "from": "out",
-  "time": "2026-11-07T16:45:50-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CHA",
-  "player": "Brandon Miller",
-  "to": "day-to-day",
-  "injury": "Groin Soreness",
-  "time": "2026-11-06T21:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CLE",
-  "player": "Sam Merrill",
-  "to": "out",
-  "injury": "Elbow",
-  "time": "2026-11-06T21:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIN",
-  "player": "Joan Beringer",
-  "to": "out",
-  "injury": "Fracture",
-  "time": "2026-11-06T21:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "SAC",
-  "player": "De'Andre Hunter",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Illness",
-  "time": "2026-11-06T21:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CLE",
-  "player": "Jarrett Allen",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee",
-  "time": "2026-11-06T19:15:48-0500"
- },
- {
-  "kind": "status_change",
-  "team": "TOR",
-  "player": "Scottie Barnes",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Groin Soreness",
-  "time": "2026-11-06T19:15:48-0500"
- },
- {
-  "kind": "status_change",
-  "team": "TOR",
-  "player": "Immanuel Quickley",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hamstring",
-  "time": "2026-11-06T19:15:48-0500"
- },
- {
-  "kind": "cleared",
-  "team": "CLE",
-  "player": "Peyton Watson",
-  "from": "day-to-day",
-  "time": "2026-11-06T19:15:48-0500"
  }
 ]
