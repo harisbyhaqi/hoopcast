@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:45:53-0500",
+ "generated": "2026-11-30T21:45:57-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -271,7 +271,7 @@
    "player": "Jamal Murray",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Rest",
+   "injury": "Knee",
    "return_date": "2026-12-02",
    "updated": "2026-11-30T22:45Z",
    "comment": "Murray (knee) is out for Monday's game against Detroit, Bennett Durando of The Denver Post reports."
@@ -696,17 +696,6 @@
   },
   {
    "team": "NOP",
-   "player_id": "4683634",
-   "player": "Bennedict Mathurin",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Foot Plantar Fasciitis",
-   "return_date": "2026-11-30",
-   "updated": "2026-11-30T20:26Z",
-   "comment": "Mathurin (foot) is probable for Monday's game against the Kings."
-  },
-  {
-   "team": "NOP",
    "player_id": "4277813",
    "player": "Herbert Jones",
    "status": "out",
@@ -759,6 +748,17 @@
    "return_date": "2026-12-07",
    "updated": "2026-11-13T20:19Z",
    "comment": "Murray (ankle) is out for Friday's game against Memphis."
+  },
+  {
+   "team": "NYK",
+   "player_id": "2528426",
+   "player": "Jordan Clarkson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Foot",
+   "return_date": "2026-12-01",
+   "updated": "2026-12-01T01:40Z",
+   "comment": "Clarkson (foot) is questionable for Tuesday's game in Chicago."
   },
   {
    "team": "NYK",
@@ -1160,12 +1160,12 @@
    "team": "UTA",
    "player_id": "3133602",
    "player": "Svi Mykhailiuk",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Calf Strain",
-   "return_date": "2026-12-01",
-   "updated": "2026-11-30T13:15Z",
-   "comment": "Mykhailiuk (calf) won't play in Sunday's game against Phoenix."
+   "return_date": "2026-12-03",
+   "updated": "2026-12-01T01:11Z",
+   "comment": "Mykhailiuk (calf) has been ruled out for Tuesday's game against Golden State."
   },
   {
    "team": "UTA",

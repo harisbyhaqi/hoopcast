@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T19:45:53-0500",
+ "generated": "2026-11-30T21:45:57-0500",
  "teams": {
   "ATL": [
    {
@@ -3047,12 +3047,6 @@
     "jersey": "44"
    },
    {
-    "player_id": "4065673",
-    "player": "Tony Bradley",
-    "position": "C",
-    "jersey": "13"
-   },
-   {
     "player_id": "4683736",
     "player": "Kobe Bufkin",
     "position": "G",
@@ -3135,6 +3129,12 @@
     "player": "Brice Sensabaugh",
     "position": "F",
     "jersey": "28"
+   },
+   {
+    "player_id": "4432174",
+    "player": "Cam Thomas",
+    "position": "G",
+    "jersey": "24"
    }
   ],
   "WAS": [

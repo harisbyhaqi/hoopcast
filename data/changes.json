@@ -1,5 +1,41 @@
 [
  {
+  "kind": "signed",
+  "team": "UTA",
+  "player": "Cam Thomas",
+  "time": "2026-11-30T21:45:57-0500"
+ },
+ {
+  "kind": "released",
+  "team": "UTA",
+  "player": "Tony Bradley",
+  "time": "2026-11-30T21:45:57-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "NYK",
+  "player": "Jordan Clarkson",
+  "to": "day-to-day",
+  "injury": "Foot",
+  "time": "2026-11-30T21:45:57-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "UTA",
+  "player": "Svi Mykhailiuk",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Calf Strain",
+  "time": "2026-11-30T21:45:57-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NOP",
+  "player": "Bennedict Mathurin",
+  "from": "out",
+  "time": "2026-11-30T21:45:57-0500"
+ },
+ {
   "kind": "status_change",
   "team": "POR",
   "player": "Yang Hansen",
@@ -8054,45 +8090,5 @@
   "to": "out",
   "injury": "Groin Soreness",
   "time": "2026-11-08T17:45:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "DEN",
-  "player": "Nikola Jokic",
-  "to": "day-to-day",
-  "injury": "Elbow Sprain",
-  "time": "2026-11-08T17:45:56-0500"
- },
- {
-  "kind": "cleared",
-  "team": "SAC",
-  "player": "Keegan Murray",
-  "from": "out",
-  "time": "2026-11-08T17:45:56-0500"
- },
- {
-  "kind": "cleared",
-  "team": "WAS",
-  "player": "Deandre Ayton",
-  "from": "day-to-day",
-  "time": "2026-11-08T17:45:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "ATL",
-  "player": "Asa Newell",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Toe",
-  "time": "2026-11-08T15:15:58-0500"
- },
- {
-  "kind": "status_change",
-  "team": "ATL",
-  "player": "Keshon Gilbert",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee Inflammation",
-  "time": "2026-11-08T15:15:58-0500"
  }
 ]
