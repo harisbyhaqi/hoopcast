@@ -1,6 +1,14 @@
 [
  {
   "kind": "injury_new",
+  "team": "UTA",
+  "player": "Josh Green",
+  "to": "out",
+  "injury": "Ankle Sprain",
+  "time": "2026-12-01T23:01:01-0500"
+ },
+ {
+  "kind": "injury_new",
   "team": "IND",
   "player": "Tyrese Haliburton",
   "to": "out",
@@ -8077,13 +8085,6 @@
   "kind": "cleared",
   "team": "DEN",
   "player": "DeMar DeRozan",
-  "from": "day-to-day",
-  "time": "2026-11-09T21:45:54-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DEN",
-  "player": "Jamal Murray",
   "from": "day-to-day",
   "time": "2026-11-09T21:45:54-0500"
  }

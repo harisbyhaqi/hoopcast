@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T22:45:55-0500",
+ "generated": "2026-12-01T23:01:01-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -1023,6 +1023,17 @@
    "return_date": "2026-12-13",
    "updated": "2026-12-02T00:20Z",
    "comment": "Barrett (hamstring) is expected to get cleared for practice this week, Michael Grange of Sportsnet.ca reports."
+  },
+  {
+   "team": "UTA",
+   "player_id": "4432811",
+   "player": "Josh Green",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-03",
+   "updated": "2026-12-02T03:43Z",
+   "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes."
   },
   {
    "team": "UTA",
