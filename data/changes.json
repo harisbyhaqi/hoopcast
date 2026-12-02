@@ -1,6 +1,34 @@
 [
  {
   "kind": "cleared",
+  "team": "GSW",
+  "player": "Gui Santos",
+  "from": "day-to-day",
+  "time": "2026-12-01T21:45:57-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Brandin Podziemski",
+  "from": "day-to-day",
+  "time": "2026-12-01T21:45:57-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "De'Anthony Melton",
+  "from": "day-to-day",
+  "time": "2026-12-01T21:45:57-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "POR",
+  "player": "Deni Avdija",
+  "from": "day-to-day",
+  "time": "2026-12-01T21:45:57-0500"
+ },
+ {
+  "kind": "cleared",
   "team": "SAC",
   "player": "Maxime Raynaud",
   "from": "out",
@@ -8056,36 +8084,5 @@
   "player": "Robert Williams III",
   "from": "day-to-day",
   "time": "2026-11-09T21:45:54-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "LAC",
-  "player": "Cam Christie",
-  "to": "day-to-day",
-  "injury": "Ankle",
-  "time": "2026-11-09T19:15:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "UTA",
-  "player": "Keyonte George",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Ankle Sprain",
-  "time": "2026-11-09T19:15:56-0500"
- },
- {
-  "kind": "cleared",
-  "team": "IND",
-  "player": "T.J. McConnell",
-  "from": "day-to-day",
-  "time": "2026-11-09T19:15:56-0500"
- },
- {
-  "kind": "cleared",
-  "team": "LAC",
-  "player": "Isaiah Jackson",
-  "from": "day-to-day",
-  "time": "2026-11-09T19:15:56-0500"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T20:45:44-0500",
+ "generated": "2026-12-01T21:45:57-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -330,39 +330,6 @@
    "return_date": "2026-12-26",
    "updated": "2026-11-24T18:33Z",
    "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
-  },
-  {
-   "team": "GSW",
-   "player_id": "4997536",
-   "player": "Gui Santos",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Soreness",
-   "return_date": "2026-12-01",
-   "updated": "2026-11-30T22:39Z",
-   "comment": "Santos (knee) is questionable for Tuesday's game against the Jazz."
-  },
-  {
-   "team": "GSW",
-   "player_id": "4709138",
-   "player": "Brandin Podziemski",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Bruise",
-   "return_date": "2026-12-01",
-   "updated": "2026-11-30T22:36Z",
-   "comment": "Podziemski (knee) is questionable for Tuesday's game against the Jazz."
-  },
-  {
-   "team": "GSW",
-   "player_id": "4066436",
-   "player": "De'Anthony Melton",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Soreness",
-   "return_date": "2026-12-01",
-   "updated": "2026-11-30T22:32Z",
-   "comment": "Melton is questionable for Tuesday's game against the Jazz due to right ankle soreness."
   },
   {
    "team": "GSW",
@@ -883,6 +850,17 @@
   },
   {
    "team": "POR",
+   "player_id": "4706557",
+   "player": "Chris Youngblood",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Heel Bruise",
+   "return_date": "2026-12-03",
+   "updated": "2026-12-02T02:18Z",
+   "comment": "Youngblood (heel) is out for Tuesday's tilt with the Timberwolves."
+  },
+  {
+   "team": "POR",
    "player_id": "4066211",
    "player": "Robert Williams III",
    "status": "out",
@@ -891,17 +869,6 @@
    "return_date": "2026-12-03",
    "updated": "2026-12-01T21:03Z",
    "comment": "Williams (illness) is out for Tuesday's game against the Timberwolves."
-  },
-  {
-   "team": "POR",
-   "player_id": "4706557",
-   "player": "Chris Youngblood",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Heel Bruise",
-   "return_date": "2026-12-01",
-   "updated": "2026-12-01T00:28Z",
-   "comment": "Youngblood (heel) is listed as questionable for Tuesday's game against the Timberwolves."
   },
   {
    "team": "POR",
@@ -924,17 +891,6 @@
    "return_date": "2026-12-03",
    "updated": "2026-12-01T00:21Z",
    "comment": "Lillard (calf) won't play in Tuesday's game against the Timberwolves."
-  },
-  {
-   "team": "POR",
-   "player_id": "4683021",
-   "player": "Deni Avdija",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Quadriceps Bruise",
-   "return_date": "2026-12-01",
-   "updated": "2026-12-01T00:19Z",
-   "comment": "Avdija (quad) is questionable for Tuesday's game against the Timberwolves."
   },
   {
    "team": "POR",
