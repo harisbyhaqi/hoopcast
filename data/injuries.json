@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T18:45:55-0500",
+ "generated": "2026-12-01T19:15:49-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -267,6 +267,17 @@
   },
   {
    "team": "DET",
+   "player_id": "4433621",
+   "player": "Jalen Duren",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hamstring Strain",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-01T23:53Z",
+   "comment": "Duren (hamstring) has been ruled out for Wednesday's game against the Grizzlies."
+  },
+  {
+   "team": "DET",
    "player_id": "4432166",
    "player": "Cade Cunningham",
    "status": "out",
@@ -297,17 +308,6 @@
    "return_date": "2026-12-02",
    "updated": "2026-12-01T22:22Z",
    "comment": "Huerter (calf) is questionable for Wednesday's game against the Grizzlies."
-  },
-  {
-   "team": "DET",
-   "player_id": "4433621",
-   "player": "Jalen Duren",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring Strain",
-   "return_date": "2026-12-05",
-   "updated": "2026-11-30T18:25Z",
-   "comment": "Duren (hamstring) has been ruled out for Monday's game against the Nuggets."
   },
   {
    "team": "DET",
@@ -564,6 +564,17 @@
   },
   {
    "team": "MIL",
+   "player_id": "5214640",
+   "player": "Kasparas Jakucionis",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle",
+   "return_date": "2026-12-06",
+   "updated": "2026-12-02T00:00Z",
+   "comment": "Jakucionis (ankle) has been ruled out for Wednesday's game against the Knicks."
+  },
+  {
+   "team": "MIL",
    "player_id": "4432848",
    "player": "Jaime Jaquez Jr.",
    "status": "day-to-day",
@@ -735,19 +746,8 @@
    "status_raw": "Out",
    "injury": "Back Spasms",
    "return_date": "2026-12-09",
-   "updated": "2026-11-29T22:21Z",
-   "comment": "Williams (back) has been ruled out for Monday's game against the Nets."
-  },
-  {
-   "team": "OKC",
-   "player_id": "5159925",
-   "player": "Nikola Topic",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hip Strain",
-   "return_date": "2026-12-13",
-   "updated": "2026-11-27T23:49Z",
-   "comment": "Topic (hip) is out for Saturday's game against the Bucks, Brandon Rahbar of DailyThunder.com reports."
+   "updated": "2026-12-01T23:35Z",
+   "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn."
   },
   {
    "team": "OKC",
@@ -1043,8 +1043,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Hip",
    "return_date": "2026-12-01",
-   "updated": "2026-11-30T21:25Z",
-   "comment": "Graves is questionable for Tuesday's game at Houston due to a left hip pointer, Vivek Jacob of the Raptors' official site reports."
+   "updated": "2026-12-02T00:06Z",
+   "comment": "Graves (hip) is listed as probable for Tuesday's game against the Rockets."
   },
   {
    "team": "TOR",
