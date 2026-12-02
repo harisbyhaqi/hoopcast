@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T23:01:01-0500",
+ "generated": "2026-12-02T02:00:57-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -668,7 +668,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee",
-   "return_date": "2026-12-01",
+   "return_date": "2026-12-02",
    "updated": "2026-11-25T16:11Z",
    "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday."
   },
@@ -990,17 +990,6 @@
    "return_date": "2026-12-04",
    "updated": "2026-10-05T21:43Z",
    "comment": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports."
-  },
-  {
-   "team": "TOR",
-   "player_id": "4433134",
-   "player": "Scottie Barnes",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-01",
-   "updated": "2026-12-02T03:33Z",
-   "comment": "Barnes totaled 41 points (16-29 FG, 2-5 3Pt, 7-8 FT), 10 rebounds, four assists and a block in 37 minutes during Sunday's 118-105 win over the Nuggets."
   },
   {
    "team": "TOR",
