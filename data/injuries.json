@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:00:57-0500",
+ "generated": "2026-12-02T10:01:04-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -1017,11 +1017,11 @@
    "team": "UTA",
    "player_id": "4432811",
    "player": "Josh Green",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-03",
-   "updated": "2026-12-02T03:43Z",
+   "updated": "2026-12-02T14:57Z",
    "comment": "Green (ankle) won't return to Tuesday's game versus Golden State. He finished with two points (1-1 FG) and one assist over three minutes."
   },
   {
