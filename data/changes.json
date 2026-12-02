@@ -1,5 +1,21 @@
 [
  {
+  "kind": "injury_new",
+  "team": "IND",
+  "player": "Tyrese Haliburton",
+  "to": "out",
+  "injury": "Rest",
+  "time": "2026-12-01T22:45:55-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "TOR",
+  "player": "Scottie Barnes",
+  "to": "day-to-day",
+  "injury": "Knee",
+  "time": "2026-12-01T22:45:55-0500"
+ },
+ {
   "kind": "cleared",
   "team": "GSW",
   "player": "Gui Santos",
@@ -8068,20 +8084,6 @@
   "kind": "cleared",
   "team": "DEN",
   "player": "Jamal Murray",
-  "from": "day-to-day",
-  "time": "2026-11-09T21:45:54-0500"
- },
- {
-  "kind": "cleared",
-  "team": "GSW",
-  "player": "Gui Santos",
-  "from": "day-to-day",
-  "time": "2026-11-09T21:45:54-0500"
- },
- {
-  "kind": "cleared",
-  "team": "POR",
-  "player": "Robert Williams III",
   "from": "day-to-day",
   "time": "2026-11-09T21:45:54-0500"
  }

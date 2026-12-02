@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:46:03-05:00",
+ "generated": "2026-12-01T22:45:59-05:00",
  "unmatched": [
   "AK Okereke",
   "Ernest Udeh Jr."
@@ -8,7 +8,7 @@
   "ATL": {
    "roster": -0.83,
    "market": 0.74,
-   "prior": -0.05,
+   "prior": -0.04,
    "rotation": [
     {
      "player": "Onyeka Okongwu",
@@ -64,7 +64,7 @@
      "rating": -1.1,
      "o": -1.1,
      "d": 0.1,
-     "min": 16.8
+     "min": 16.9
     },
     {
      "player": "Corey Kispert",
@@ -342,7 +342,7 @@
    ]
   },
   "CHI": {
-   "roster": -5.97,
+   "roster": -5.96,
    "market": -4.63,
    "prior": -5.3,
    "rotation": [
@@ -372,14 +372,14 @@
      "rating": 1.2,
      "o": 0.8,
      "d": 0.4,
-     "min": 26.3
+     "min": 26.4
     },
     {
      "player": "Tre Jones",
      "rating": -0.6,
      "o": 0.6,
      "d": -1.1,
-     "min": 25.9
+     "min": 25.8
     },
     {
      "player": "Buddy Hield",
@@ -393,7 +393,7 @@
      "rating": -1.2,
      "o": -0.1,
      "d": -1.1,
-     "min": 18.5
+     "min": 18.6
     },
     {
      "player": "Leonard Miller",
@@ -407,7 +407,7 @@
      "rating": -0.8,
      "o": -1.0,
      "d": 0.2,
-     "min": 15.7
+     "min": 15.9
     },
     {
      "player": "Nic Claxton",
@@ -421,7 +421,7 @@
      "rating": -1.7,
      "o": -0.5,
      "d": -1.2,
-     "min": 11.8
+     "min": 11.6
     }
    ]
   },
@@ -1310,7 +1310,7 @@
      "rating": -1.6,
      "o": -0.2,
      "d": -1.4,
-     "min": 7.5
+     "min": 7.6
     }
    ]
   },
@@ -1553,7 +1553,7 @@
    ]
   },
   "NYK": {
-   "roster": 4.26,
+   "roster": 4.25,
    "market": 4.07,
    "prior": 4.16,
    "rotation": [
@@ -1632,7 +1632,7 @@
   "OKC": {
    "roster": 8.09,
    "market": 7.22,
-   "prior": 7.66,
+   "prior": 7.65,
    "rotation": [
     {
      "player": "Shai Gilgeous-Alexander",

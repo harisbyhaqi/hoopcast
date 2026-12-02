@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T21:45:57-0500",
+ "generated": "2026-12-01T22:45:55-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -396,6 +396,17 @@
    "return_date": "2026-12-06",
    "updated": "2026-12-01T19:02Z",
    "comment": "VanVleet (rest) is out for Tuesday's game against Toronto."
+  },
+  {
+   "team": "IND",
+   "player_id": "4396993",
+   "player": "Tyrese Haliburton",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Rest",
+   "return_date": "2026-12-02",
+   "updated": "2026-12-02T03:33Z",
+   "comment": "Haliburton said he doesn't expect to play Wednesday against the Hawks, Tony East of Forbes.com reports."
   },
   {
    "team": "IND",
@@ -979,6 +990,17 @@
    "return_date": "2026-12-04",
    "updated": "2026-10-05T21:43Z",
    "comment": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports."
+  },
+  {
+   "team": "TOR",
+   "player_id": "4433134",
+   "player": "Scottie Barnes",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee",
+   "return_date": "2026-12-01",
+   "updated": "2026-12-02T03:33Z",
+   "comment": "Barnes totaled 41 points (16-29 FG, 2-5 3Pt, 7-8 FT), 10 rebounds, four assists and a block in 37 minutes during Sunday's 118-105 win over the Nuggets."
   },
   {
    "team": "TOR",
