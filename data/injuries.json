@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:15:41-0500",
+ "generated": "2026-12-02T19:45:40-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -531,17 +531,6 @@
   },
   {
    "team": "MIL",
-   "player_id": "4432848",
-   "player": "Jaime Jaquez Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle",
-   "return_date": "2026-12-02",
-   "updated": "2026-12-01T23:17Z",
-   "comment": "Jaquez (ankle) is questionable for Wednesday's game against the Knicks."
-  },
-  {
-   "team": "MIL",
    "player_id": "3133628",
    "player": "Myles Turner",
    "status": "out",
@@ -608,17 +597,6 @@
   },
   {
    "team": "NOP",
-   "player_id": "5061589",
-   "player": "Yves Missi",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Soreness",
-   "return_date": "2026-12-02",
-   "updated": "2026-12-02T18:58Z",
-   "comment": "Missi (knee) has been upgraded to probable for Wednesday's game against the Lakers."
-  },
-  {
-   "team": "NOP",
    "player_id": "4683634",
    "player": "Bennedict Mathurin",
    "status": "out",
@@ -649,17 +627,6 @@
    "return_date": "2026-12-02",
    "updated": "2026-12-02T15:47Z",
    "comment": "Dia was transferred Monday from the G League's Laketown Squadron to New Orleans."
-  },
-  {
-   "team": "NOP",
-   "player_id": "4397688",
-   "player": "Trey Murphy III",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-02",
-   "updated": "2026-12-01T22:35Z",
-   "comment": "Murphy (knees) is probable for Wednesday's game against the Lakers."
   },
   {
    "team": "NOP",
@@ -885,12 +852,12 @@
    "team": "PHX",
    "player_id": "4437244",
    "player": "Jalen Green",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-02",
-   "updated": "2026-12-02T20:23Z",
-   "comment": "Green (illness) is listed as questionable for Wednesday's game against Sacramento."
+   "return_date": "2026-12-06",
+   "updated": "2026-12-03T00:25Z",
+   "comment": "Green (illness) is out for Wednesday's game against the Kings, Duane Rankin of The Arizona Republic reports."
   },
   {
    "team": "PHX",
@@ -1001,17 +968,6 @@
    "return_date": "2026-12-04",
    "updated": "2026-12-01T23:16Z",
    "comment": "Castle (hip) is listed as out for Wednesday's game against the Raptors."
-  },
-  {
-   "team": "SAS",
-   "player_id": "4592479",
-   "player": "Julian Champagnie",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring",
-   "return_date": "2026-12-02",
-   "updated": "2026-12-01T23:15Z",
-   "comment": "Champagnie is questionable for Wednesday's game against the Raptors due to left hamstring tightness."
   },
   {
    "team": "SAS",
