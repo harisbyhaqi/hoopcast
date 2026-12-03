@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:45:36-0500",
+ "generated": "2026-12-02T22:15:41-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -355,6 +355,17 @@
   },
   {
    "team": "IND",
+   "player_id": "4592829",
+   "player": "Quenton Jackson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Foot Soreness",
+   "return_date": "2026-12-02",
+   "updated": "2026-12-03T03:10Z",
+   "comment": "Jackson (foot) is questionable to return to Wednesday's game against Atlanta."
+  },
+  {
+   "team": "IND",
    "player_id": "4396993",
    "player": "Tyrese Haliburton",
    "status": "out",
@@ -399,6 +410,17 @@
   },
   {
    "team": "LAC",
+   "player_id": "4066648",
+   "player": "Rui Hachimura",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hamstring",
+   "return_date": "2026-12-06",
+   "updated": "2026-12-03T01:44Z",
+   "comment": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports."
+  },
+  {
+   "team": "LAC",
    "player_id": "5108024",
    "player": "Yanic Konan Niederhauser",
    "status": "out",
@@ -407,17 +429,6 @@
    "return_date": "2026-12-06",
    "updated": "2026-12-02T21:23Z",
    "comment": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports."
-  },
-  {
-   "team": "LAC",
-   "player_id": "4066648",
-   "player": "Rui Hachimura",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring",
-   "return_date": "2026-12-02",
-   "updated": "2026-12-02T21:20Z",
-   "comment": "Hachimura (hamstring) is questionable for Wednesday's game against Minnesota, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
@@ -451,6 +462,17 @@
    "return_date": "2027-03-02",
    "updated": "2026-08-26T20:04Z",
    "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
+  },
+  {
+   "team": "LAL",
+   "player_id": "3907498",
+   "player": "Matisse Thybulle",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ribs",
+   "return_date": "2026-12-06",
+   "updated": "2026-12-03T02:59Z",
+   "comment": "Thybulle won't return to Wednesday's game against the Pelicans, Mike Trudell of Spectrum SportsNet reports. He finished with two points (1-3 FG, 0-2 3Pt), one rebounds, two steals and one block over 11 minutes."
   },
   {
    "team": "MEM",
@@ -544,12 +566,12 @@
    "team": "MIN",
    "player_id": "3032976",
    "player": "Rudy Gobert",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Foot",
-   "return_date": "2026-12-02",
-   "updated": "2026-12-02T21:04Z",
-   "comment": "Gobert (foot) is listed as questionable for Wednesday's game against the Clippers, Dane Moore of 'The Dane Moore NBA Podcast' reports."
+   "return_date": "2026-12-06",
+   "updated": "2026-12-03T02:09Z",
+   "comment": "Gobert (foot) has been ruled out for Wednesday's game against the Clippers, Law Murray of The Athletic reports."
   },
   {
    "team": "MIN",
@@ -990,6 +1012,17 @@
    "return_date": "2026-12-04",
    "updated": "2026-10-05T21:43Z",
    "comment": "Quaintance has been around the team but has not yet been cleared for basketball activities, Matt Guzman of SI.com reports."
+  },
+  {
+   "team": "TOR",
+   "player_id": "4431684",
+   "player": "Trayce Jackson-Davis",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-07",
+   "updated": "2026-12-03T02:00Z",
+   "comment": "Jackson-Davis (ankle) won't return to Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports."
   },
   {
    "team": "TOR",

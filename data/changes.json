@@ -1,5 +1,47 @@
 [
  {
+  "kind": "injury_new",
+  "team": "IND",
+  "player": "Quenton Jackson",
+  "to": "day-to-day",
+  "injury": "Foot Soreness",
+  "time": "2026-12-02T22:15:41-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "LAC",
+  "player": "Rui Hachimura",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Hamstring",
+  "time": "2026-12-02T22:15:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "LAL",
+  "player": "Matisse Thybulle",
+  "to": "out",
+  "injury": "Ribs",
+  "time": "2026-12-02T22:15:41-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIN",
+  "player": "Rudy Gobert",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Foot",
+  "time": "2026-12-02T22:15:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "TOR",
+  "player": "Trayce Jackson-Davis",
+  "to": "out",
+  "injury": "Ankle Sprain",
+  "time": "2026-12-02T22:15:41-0500"
+ },
+ {
   "kind": "status_change",
   "team": "POR",
   "player": "Yang Hansen",
@@ -8037,50 +8079,6 @@
   "player": "Tobe Awaka",
   "to": "day-to-day",
   "injury": "Back",
-  "time": "2026-11-10T19:15:51-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CLE",
-  "player": "Sam Merrill",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Elbow",
-  "time": "2026-11-10T19:15:51-0500"
- },
- {
-  "kind": "status_change",
-  "team": "GSW",
-  "player": "Gary Payton II",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee Inflammation",
-  "time": "2026-11-10T19:15:51-0500"
- },
- {
-  "kind": "status_change",
-  "team": "GSW",
-  "player": "Brandon Williams",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hamstring Not Specified",
-  "time": "2026-11-10T19:15:51-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "IND",
-  "player": "T.J. McConnell",
-  "to": "day-to-day",
-  "injury": "Hamstring",
-  "time": "2026-11-10T19:15:51-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MEM",
-  "player": "Quinten Post",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Head",
   "time": "2026-11-10T19:15:51-0500"
  }
 ]
