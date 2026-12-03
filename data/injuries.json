@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:00:49-0500",
+ "generated": "2026-12-03T10:00:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -371,7 +371,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Foot Soreness",
-   "return_date": "2026-12-02",
+   "return_date": "2026-12-07",
    "updated": "2026-12-03T03:10Z",
    "comment": "Jackson (foot) is questionable to return to Wednesday's game against Atlanta."
   },
@@ -558,7 +558,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Ankle Soreness",
-   "return_date": "2026-12-02",
+   "return_date": "2026-12-05",
    "updated": "2026-12-02T16:01Z",
    "comment": "Ryan contributed 14 points (4-9 FG, 3-7 3Pt, 3-5 FT), six rebounds and one steal in 26 minutes during Wednesday's 125-104 preseason defeat against the Bulls."
   },
@@ -734,7 +734,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Back Spasms",
-   "return_date": "2026-12-09",
+   "return_date": "2026-12-10",
    "updated": "2026-12-01T23:35Z",
    "comment": "Williams (back) is listed as out for Wednesday's game against Brooklyn."
   },
