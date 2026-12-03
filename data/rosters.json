@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:00:42-0500",
+ "generated": "2026-12-03T02:00:49-0500",
  "teams": {
   "ATL": [
    {
@@ -1983,6 +1983,12 @@
     "jersey": "0"
    },
    {
+    "player_id": "4437244",
+    "player": "Jalen Green",
+    "position": "G",
+    "jersey": ""
+   },
+   {
     "player_id": "5170947",
     "player": "AJ Johnson",
     "position": "G",
@@ -2029,12 +2035,6 @@
     "player": "Trey Murphy III",
     "position": "F",
     "jersey": "25"
-   },
-   {
-    "player_id": "3907497",
-    "player": "Dejounte Murray",
-    "position": "G",
-    "jersey": "5"
    },
    {
     "player_id": "4703115",
@@ -2551,12 +2551,6 @@
     "jersey": "23"
    },
    {
-    "player_id": "4437244",
-    "player": "Jalen Green",
-    "position": "G",
-    "jersey": "4"
-   },
-   {
     "player_id": "4601023",
     "player": "Oso Ighodaro",
     "position": "F",
@@ -2573,6 +2567,12 @@
     "player": "Khaman Maluach",
     "position": "C",
     "jersey": "10"
+   },
+   {
+    "player_id": "3907497",
+    "player": "Dejounte Murray",
+    "position": "G",
+    "jersey": ""
    },
    {
     "player_id": "5041953",
