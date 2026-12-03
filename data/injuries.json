@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:45:43-0500",
+ "generated": "2026-12-02T19:15:41-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -685,6 +685,17 @@
   },
   {
    "team": "NYK",
+   "player_id": "3136195",
+   "player": "Karl-Anthony Towns",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Achilles Soreness",
+   "return_date": "2026-12-06",
+   "updated": "2026-12-03T00:00Z",
+   "comment": "Towns (Achilles) won't play in Wednesday's game against the Bucks, Fred Katz reports."
+  },
+  {
+   "team": "NYK",
    "player_id": "2528426",
    "player": "Jordan Clarkson",
    "status": "out",
@@ -1026,6 +1037,17 @@
   },
   {
    "team": "TOR",
+   "player_id": "4433134",
+   "player": "Scottie Barnes",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Soreness",
+   "return_date": "2026-12-07",
+   "updated": "2026-12-03T00:02Z",
+   "comment": "Barnes (knee) is listed as out for Wednesday's game against the Spurs, Josh Lewenberg of TSN.ca reports."
+  },
+  {
+   "team": "TOR",
    "player_id": "5093267",
    "player": "Collin Murray-Boyles",
    "status": "out",
@@ -1045,17 +1067,6 @@
    "return_date": "2026-12-07",
    "updated": "2026-12-02T18:15Z",
    "comment": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic"
-  },
-  {
-   "team": "TOR",
-   "player_id": "4433134",
-   "player": "Scottie Barnes",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Soreness",
-   "return_date": "2026-12-02",
-   "updated": "2026-12-02T18:15Z",
-   "comment": "Barnes (knee) is questionable for Wednesday's game against the Spurs, Esfandiar Baraheni of The Athletic reports."
   },
   {
    "team": "TOR",
