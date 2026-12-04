@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:45:39-05:00",
+ "generated": "2026-12-03T23:00:50-05:00",
  "unmatched": [
   "AK Okereke",
   "Ernest Udeh Jr."
@@ -400,7 +400,7 @@
      "rating": -0.5,
      "o": -0.9,
      "d": 0.4,
-     "min": 19.4
+     "min": 19.7
     },
     {
      "player": "Buddy Hield",
@@ -421,14 +421,14 @@
      "rating": -1.5,
      "o": -1.6,
      "d": 0.2,
-     "min": 13.8
+     "min": 13.7
     },
     {
      "player": "Isaac Okoro",
      "rating": -1.8,
      "o": -0.5,
      "d": -1.2,
-     "min": 11.6
+     "min": 11.3
     }
    ]
   },
@@ -484,7 +484,7 @@
      "rating": -0.7,
      "o": -0.2,
      "d": -0.5,
-     "min": 16.5
+     "min": 16.6
     },
     {
      "player": "Nae'Qwan Tomlin",
@@ -498,7 +498,7 @@
      "rating": -1.4,
      "o": -0.7,
      "d": -0.7,
-     "min": 14.6
+     "min": 14.4
     },
     {
      "player": "Norchad Omier",
@@ -512,7 +512,7 @@
      "rating": -1.5,
      "o": -1.1,
      "d": -0.4,
-     "min": 8.4
+     "min": 8.5
     }
    ]
   },
@@ -687,7 +687,7 @@
   "DET": {
    "roster": 3.17,
    "market": 2.96,
-   "prior": 3.07,
+   "prior": 3.06,
    "rotation": [
     {
      "player": "Cade Cunningham",
@@ -1289,7 +1289,7 @@
      "rating": -0.6,
      "o": -1.2,
      "d": 0.6,
-     "min": 19.8
+     "min": 19.7
     },
     {
      "player": "Klay Thompson",
@@ -2358,7 +2358,7 @@
    ]
   },
   "WAS": {
-   "roster": -3.99,
+   "roster": -4.0,
    "market": -2.04,
    "prior": -3.02,
    "rotation": [
@@ -2374,14 +2374,14 @@
      "rating": 0.3,
      "o": 2.4,
      "d": -2.0,
-     "min": 31.8
+     "min": 31.7
     },
     {
      "player": "Deandre Ayton",
      "rating": 0.2,
      "o": -1.0,
      "d": 1.2,
-     "min": 26.8
+     "min": 26.7
     },
     {
      "player": "Justin Champagnie",
@@ -2430,7 +2430,7 @@
      "rating": -1.7,
      "o": -1.2,
      "d": -0.5,
-     "min": 9.8
+     "min": 9.9
     }
    ]
   }
