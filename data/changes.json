@@ -1,5 +1,13 @@
 [
  {
+  "kind": "injury_new",
+  "team": "MIA",
+  "player": "Pelle Larsson",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-03T21:45:34-0500"
+ },
+ {
   "kind": "cleared",
   "team": "CLE",
   "player": "James Harden",
@@ -8089,15 +8097,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Finger",
-  "time": "2026-11-11T18:45:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIL",
-  "player": "Tyler Herro",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee Bruise",
   "time": "2026-11-11T18:45:56-0500"
  }
 ]
