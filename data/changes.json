@@ -1,6 +1,29 @@
 [
  {
   "kind": "status_change",
+  "team": "IND",
+  "player": "Quenton Jackson",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Foot Fracture",
+  "time": "2026-12-04T18:45:44-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "HOU",
+  "player": "Fred VanVleet",
+  "from": "day-to-day",
+  "time": "2026-12-04T18:45:44-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "HOU",
+  "player": "Isaiah Crawford",
+  "from": "day-to-day",
+  "time": "2026-12-04T18:45:44-0500"
+ },
+ {
+  "kind": "status_change",
   "team": "UTA",
   "player": "Josh Green",
   "from": "out",
@@ -8072,31 +8095,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Back",
-  "time": "2026-11-11T18:45:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CHI",
-  "player": "Caleb Wilson",
-  "to": "day-to-day",
-  "injury": "Hip Soreness",
-  "time": "2026-11-11T18:45:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "DET",
-  "player": "Ugonna Onyenso",
-  "to": "day-to-day",
-  "injury": "Foot",
-  "time": "2026-11-11T18:45:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "GSW",
-  "player": "Will Richard",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Thumb",
   "time": "2026-11-11T18:45:56-0500"
  }
 ]

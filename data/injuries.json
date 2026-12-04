@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:00:46-0500",
+ "generated": "2026-12-04T18:45:44-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -223,14 +223,14 @@
   },
   {
    "team": "DET",
-   "player_id": "4433621",
-   "player": "Jalen Duren",
+   "player_id": "5258459",
+   "player": "Ebuka Okorie",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-02T20:03Z",
-   "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports."
+   "injury": "Oblique Strain",
+   "return_date": "2026-12-05",
+   "updated": "2026-12-04T22:19Z",
+   "comment": "Okorie (oblique) is questionable for Saturday's game versus Boston."
   },
   {
    "team": "DET",
@@ -239,20 +239,20 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee",
-   "return_date": "2026-12-05",
-   "updated": "2026-12-02T18:05Z",
-   "comment": "Cunningham (knee) is listed as out for Wednesday's game versus Memphis."
+   "return_date": "2026-12-13",
+   "updated": "2026-12-04T22:19Z",
+   "comment": "Cunningham (knee) won't play Saturday against the Celtics."
   },
   {
    "team": "DET",
-   "player_id": "5258459",
-   "player": "Ebuka Okorie",
+   "player_id": "4433621",
+   "player": "Jalen Duren",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Oblique Strain",
+   "injury": "Ankle Sprain",
    "return_date": "2026-12-13",
-   "updated": "2026-11-24T18:37Z",
-   "comment": "The Pistons announced Tuesday that Okorie (oblique) will miss at least two weeks, per Eric Vincent of ClutchPoints.com."
+   "updated": "2026-12-02T20:03Z",
+   "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports."
   },
   {
    "team": "DET",
@@ -294,7 +294,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Surgery",
-   "return_date": "2026-12-07",
+   "return_date": "2026-12-30",
    "updated": "2026-10-16T16:14Z",
    "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports."
   },
@@ -310,37 +310,15 @@
    "comment": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports."
   },
   {
-   "team": "HOU",
-   "player_id": "2991230",
-   "player": "Fred VanVleet",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Rest",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-02T14:57Z",
-   "comment": "VanVleet (rest) is out for Tuesday's game against Toronto."
-  },
-  {
-   "team": "HOU",
-   "player_id": "4592857",
-   "player": "Isaiah Crawford",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Not Specified",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-02T14:57Z",
-   "comment": "Crawford (knee) has been ruled out for Tuesday's game against Toronto."
-  },
-  {
    "team": "IND",
    "player_id": "4592829",
    "player": "Quenton Jackson",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Foot Soreness",
-   "return_date": "2026-12-07",
-   "updated": "2026-12-03T15:09Z",
-   "comment": "Jackson did not return to Wednesday's 127-119 win over Atlanta due to left foot soreness, logging 14 minutes."
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Foot Fracture",
+   "return_date": "2027-02-26",
+   "updated": "2026-12-04T18:42Z",
+   "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
   },
   {
    "team": "IND",
@@ -388,6 +366,17 @@
   },
   {
    "team": "LAC",
+   "player_id": "5108024",
+   "player": "Yanic Konan Niederhauser",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Toe Soreness",
+   "return_date": "2026-12-10",
+   "updated": "2026-12-04T20:51Z",
+   "comment": "Niederhauser (toe, illness) won't travel with the Clippers for Sunday's game in Minnesota, per Ohm Youngmisuk of ESPN.com."
+  },
+  {
+   "team": "LAC",
    "player_id": "4396907",
    "player": "Darius Garland",
    "status": "day-to-day",
@@ -418,17 +407,6 @@
    "return_date": "2026-12-06",
    "updated": "2026-12-03T06:04Z",
    "comment": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports."
-  },
-  {
-   "team": "LAC",
-   "player_id": "5108024",
-   "player": "Yanic Konan Niederhauser",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Toe Soreness",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-02T21:23Z",
-   "comment": "Niederhauser (toe) is out for Wednesday's game against Minnesota, Farbod Esnaashari of SI.com reports."
   },
   {
    "team": "LAC",
@@ -663,6 +641,17 @@
   },
   {
    "team": "NYK",
+   "player_id": "6585",
+   "player": "Andre Drummond",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Concussion Not Specified",
+   "return_date": "2026-12-06",
+   "updated": "2026-12-04T15:10Z",
+   "comment": "Drummond (concussion) was assigned to the G League's Westchester Knicks and recalled Thursday."
+  },
+  {
+   "team": "NYK",
    "player_id": "3136195",
    "player": "Karl-Anthony Towns",
    "status": "day-to-day",
@@ -682,17 +671,6 @@
    "return_date": "2026-12-06",
    "updated": "2026-12-03T05:42Z",
    "comment": "Clarkson (foot) has been ruled out for Wednesday's game against Milwaukee."
-  },
-  {
-   "team": "NYK",
-   "player_id": "6585",
-   "player": "Andre Drummond",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Concussion Not Specified",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-02T18:56Z",
-   "comment": "Drummond (concussion) has been ruled out for Wednesday's game against Milwaukee."
   },
   {
    "team": "OKC",
@@ -767,9 +745,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
-   "return_date": "2026-12-06",
-   "updated": "2026-11-29T18:55Z",
-   "comment": "Banchero (ankle) has been participating in on-court work and remains \"right on schedule,\" Jason Beede of the Orlando Sentinel reports."
+   "return_date": "2026-12-14",
+   "updated": "2026-12-04T17:10Z",
+   "comment": "Banchero (ankle) is \"progressing well\" in his recovery and has done some on-court work, though head coach Sean Sweeney said Friday that he's still without a timetable to return, Jason Beede of the Orlando Sentinel reports."
   },
   {
    "team": "ORL",
@@ -938,6 +916,17 @@
   },
   {
    "team": "SAS",
+   "player_id": "6440",
+   "player": "Tobias Harris",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Strain",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-04T15:06Z",
+   "comment": "Harris was assigned to the G League's Austin Spurs and recalled Thursday."
+  },
+  {
+   "team": "SAS",
    "player_id": "5101845",
    "player": "Jayden Quaintance",
    "status": "out",
@@ -948,15 +937,15 @@
    "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks."
   },
   {
-   "team": "SAS",
-   "player_id": "6440",
-   "player": "Tobias Harris",
+   "team": "TOR",
+   "player_id": "6450",
+   "player": "Kawhi Leonard",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Calf Strain",
+   "injury": "Knee Inflammation",
    "return_date": "2026-12-13",
-   "updated": "2026-12-03T23:19Z",
-   "comment": "Harris (calf) is out for Friday's game against the Mavericks."
+   "updated": "2026-12-04T20:43Z",
+   "comment": "Leonard (knee) is expected to return in the coming weeks, per Shams Charania of ESPN."
   },
   {
    "team": "TOR",
@@ -1001,17 +990,6 @@
    "return_date": "2026-12-07",
    "updated": "2026-12-03T05:53Z",
    "comment": "Quickley (foot) has been ruled out for Wednesday's game against San Antonio due to right plantar fasciitis injury management, Esfandiar Baraheni of The Athletic"
-  },
-  {
-   "team": "TOR",
-   "player_id": "6450",
-   "player": "Kawhi Leonard",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee Inflammation",
-   "return_date": "2026-12-07",
-   "updated": "2026-12-02T00:22Z",
-   "comment": "Leonard (knee) is anticipated to be cleared for live contact this week, Blake Murphy of Sportsnet.ca reports."
   },
   {
    "team": "TOR",
