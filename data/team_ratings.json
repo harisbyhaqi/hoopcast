@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:00:44-05:00",
+ "generated": "2026-12-05T02:00:44-05:00",
  "unmatched": [
   "AK Okereke",
   "Ernest Udeh Jr."
@@ -561,7 +561,7 @@
      "rating": -1.0,
      "o": -0.3,
      "d": -0.7,
-     "min": 22.2
+     "min": 22.1
     },
     {
      "player": "P.J. Washington",
@@ -582,7 +582,7 @@
      "rating": -1.5,
      "o": -0.6,
      "d": -0.9,
-     "min": 16.1
+     "min": 16.0
     },
     {
      "player": "Marcus Sasser",
@@ -687,7 +687,7 @@
   "DET": {
    "roster": 3.15,
    "market": 2.96,
-   "prior": 3.06,
+   "prior": 3.05,
    "rotation": [
     {
      "player": "Cade Cunningham",
@@ -2150,7 +2150,7 @@
      "rating": 1.7,
      "o": 2.0,
      "d": -0.2,
-     "min": 27.8
+     "min": 27.9
     },
     {
      "player": "Devin Vassell",
@@ -2192,7 +2192,7 @@
      "rating": -0.4,
      "o": -1.2,
      "d": 0.9,
-     "min": 6.9
+     "min": 6.8
     }
    ]
   },
