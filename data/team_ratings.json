@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:15:41-05:00",
+ "generated": "2026-12-04T23:00:44-05:00",
  "unmatched": [
   "AK Okereke",
   "Ernest Udeh Jr."
@@ -64,7 +64,7 @@
      "rating": -0.6,
      "o": -0.7,
      "d": 0.1,
-     "min": 14.7
+     "min": 14.6
     },
     {
      "player": "Corey Kispert",
@@ -78,14 +78,14 @@
      "rating": -1.0,
      "o": -1.0,
      "d": 0.1,
-     "min": 13.9
+     "min": 13.8
     },
     {
      "player": "Asa Newell",
      "rating": -0.6,
      "o": -0.7,
      "d": 0.1,
-     "min": 2.8
+     "min": 2.9
     }
    ]
   },
@@ -1807,7 +1807,7 @@
   "PHI": {
    "roster": 1.71,
    "market": 3.52,
-   "prior": 2.61,
+   "prior": 2.62,
    "rotation": [
     {
      "player": "Tyrese Maxey",
