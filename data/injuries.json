@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-04T18:45:44-0500",
+ "generated": "2026-12-04T21:15:36-0500",
  "injuries": [
+  {
+   "team": "ATL",
+   "player_id": "4397020",
+   "player": "Luguentz Dort",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Shoulder Bruise",
+   "return_date": "2026-12-12",
+   "updated": "2026-12-05T01:32Z",
+   "comment": "Dort (shoulder) won't return to Friday's game against the 76ers."
+  },
   {
    "team": "ATL",
    "player_id": "4873201",
@@ -148,34 +159,23 @@
    "team": "DAL",
    "player_id": "4432107",
    "player": "Marcus Sasser",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Leg",
-   "return_date": "2026-12-04",
-   "updated": "2026-12-03T22:51Z",
-   "comment": "Sasser (leg) is listed as doubtful for Friday's game against the Spurs."
+   "return_date": "2026-12-14",
+   "updated": "2026-12-05T01:44Z",
+   "comment": "Sasser (leg) won't play Friday against the Spurs."
   },
   {
    "team": "DAL",
    "player_id": "3138160",
    "player": "Caleb Martin",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-04",
-   "updated": "2026-12-03T22:50Z",
-   "comment": "Martin (ankle) is doubtful for Friday's game against the Spurs."
-  },
-  {
-   "team": "DAL",
-   "player_id": "5106040",
-   "player": "Tobi Lawal",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Groin Strain",
-   "return_date": "2026-12-04",
-   "updated": "2026-12-03T22:48Z",
-   "comment": "Lawal (groin) is questionable for Friday's game against San Antonio."
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-05T01:43Z",
+   "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs."
   },
   {
    "team": "DAL",
@@ -839,25 +839,36 @@
   },
   {
    "team": "POR",
+   "player_id": "5217746",
+   "player": "Yang Hansen",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-12",
+   "updated": "2026-12-05T01:11Z",
+   "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies."
+  },
+  {
+   "team": "POR",
    "player_id": "4066211",
    "player": "Robert Williams III",
    "status": "out",
    "status_raw": "Out",
    "injury": "Illness",
    "return_date": "2026-12-05",
-   "updated": "2026-12-03T21:05Z",
-   "comment": "Williams (illness) has been ruled out for Thursday's game against the Jazz."
+   "updated": "2026-12-05T01:10Z",
+   "comment": "Williams (illness) is listed as questionable for Saturday's game against the Grizzlies."
   },
   {
    "team": "POR",
-   "player_id": "5217746",
-   "player": "Yang Hansen",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
+   "player_id": "3995",
+   "player": "Jrue Holiday",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Shoulder Soreness",
    "return_date": "2026-12-05",
-   "updated": "2026-12-03T01:15Z",
-   "comment": "Hansen (ankle) is listed as out for Thursday's game versus Utah."
+   "updated": "2026-12-05T01:09Z",
+   "comment": "Holiday is questionable for Saturday's game against the Grizzlies due to left shoulder soreness."
   },
   {
    "team": "POR",
@@ -866,9 +877,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Calf Soreness",
-   "return_date": "2026-12-05",
-   "updated": "2026-12-03T01:11Z",
-   "comment": "Lillard (calf) is listed as out for Thursday's game against Utah."
+   "return_date": "2026-12-12",
+   "updated": "2026-12-05T01:06Z",
+   "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis."
   },
   {
    "team": "POR",
