@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T23:00:45-05:00",
+ "generated": "2026-12-06T02:00:42-05:00",
  "unmatched": [
   "AK Okereke",
   "Ernest Udeh Jr."
@@ -916,7 +916,7 @@
    ]
   },
   "IND": {
-   "roster": -1.64,
+   "roster": -1.65,
    "market": 1.11,
    "prior": -0.27,
    "rotation": [
@@ -1184,7 +1184,7 @@
      "rating": 0.5,
      "o": -1.1,
      "d": 1.6,
-     "min": 24.2
+     "min": 24.3
     },
     {
      "player": "Taylor Hendricks",
@@ -1198,14 +1198,14 @@
      "rating": 0.2,
      "o": 1.4,
      "d": -1.2,
-     "min": 22.7
+     "min": 22.8
     },
     {
      "player": "Javon Small",
      "rating": 0.1,
      "o": 0.4,
      "d": -0.3,
-     "min": 20.1
+     "min": 20.0
     },
     {
      "player": "Cameron Boozer",
@@ -2031,7 +2031,7 @@
   "SAC": {
    "roster": -7.84,
    "market": -7.59,
-   "prior": -7.71,
+   "prior": -7.72,
    "rotation": [
     {
      "player": "Keegan Murray",
