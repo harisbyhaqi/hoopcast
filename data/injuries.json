@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T10:00:38-0500",
+ "generated": "2026-12-06T15:15:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -107,9 +107,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Hamstring Strain",
-   "return_date": "2026-12-10",
-   "updated": "2026-12-05T18:26Z",
-   "comment": "Head coach Tiago Splitter said Saturday that Powell (hamstring) has resumed participating in portions of practice but will remain out for Monday's game against the Nets, K.C. Johnson of Chicago Sports Network reports."
+   "return_date": "2026-12-07",
+   "updated": "2026-12-06T19:08Z",
+   "comment": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets."
   },
   {
    "team": "CHI",
@@ -121,6 +121,17 @@
    "return_date": "2026-12-13",
    "updated": "2026-11-12T21:35Z",
    "comment": "Wilson (hand) is expected to miss four to six weeks, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "CLE",
+   "player_id": "5041951",
+   "player": "Meleek Thomas",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-06",
+   "updated": "2026-12-06T17:49Z",
+   "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando."
   },
   {
    "team": "CLE",
@@ -170,11 +181,11 @@
    "team": "DAL",
    "player_id": "4432107",
    "player": "Marcus Sasser",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Leg",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-05T01:44Z",
+   "return_date": "2026-12-10",
+   "updated": "2026-12-06T19:01Z",
    "comment": "Sasser (leg) won't play Friday against the Spurs."
   },
   {
@@ -184,7 +195,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-10",
    "updated": "2026-12-05T01:43Z",
    "comment": "Martin (ankle) has been ruled out for Friday's game against the Spurs."
   },
@@ -234,6 +245,17 @@
   },
   {
    "team": "DET",
+   "player_id": "2596112",
+   "player": "Javonte Green",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Groin",
+   "return_date": "2026-12-10",
+   "updated": "2026-12-06T14:59Z",
+   "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes."
+  },
+  {
+   "team": "DET",
    "player_id": "4278562",
    "player": "Paul Reed",
    "status": "day-to-day",
@@ -245,23 +267,12 @@
   },
   {
    "team": "DET",
-   "player_id": "2596112",
-   "player": "Javonte Green",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Groin",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-06T02:03Z",
-   "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes."
-  },
-  {
-   "team": "DET",
    "player_id": "4432166",
    "player": "Cade Cunningham",
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-10",
    "updated": "2026-12-04T22:19Z",
    "comment": "Cunningham (knee) won't play Saturday against the Celtics."
   },
@@ -272,7 +283,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-10",
    "updated": "2026-12-02T20:03Z",
    "comment": "Duren is expected to remain sidelined for at least one more week after suffering a left ankle sprain during his rehab for a right hamstring strain, Brett Siegel of ClutchPoints.com reports."
   },
@@ -337,8 +348,8 @@
    "player": "Tari Eason",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-06",
+   "injury": "",
+   "return_date": null,
    "updated": "2026-12-05T23:21Z",
    "comment": "Eason (illness) is questionable for Sunday's game against the Suns."
   },
@@ -348,8 +359,8 @@
    "player": "Isaiah Crawford",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-06",
+   "injury": "",
+   "return_date": null,
    "updated": "2026-12-05T23:18Z",
    "comment": "Crawford (knee) is listed as questionable Sunday's game against Phoenix."
   },
@@ -437,7 +448,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Back Soreness",
-   "return_date": "2026-12-12",
+   "return_date": "2026-12-08",
    "updated": "2026-11-24T23:04Z",
    "comment": "Pippen (back) is out for Wednesday's game against the Clippers."
   },
@@ -459,7 +470,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Calf Not Specified",
-   "return_date": "2026-12-12",
+   "return_date": "2026-12-08",
    "updated": "2026-11-23T04:04Z",
    "comment": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks."
   },
@@ -517,6 +528,17 @@
    "return_date": "2027-01-12",
    "updated": "2026-11-30T19:18Z",
    "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
+  },
+  {
+   "team": "MIN",
+   "player_id": "4431671",
+   "player": "Jaden McDaniels",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-06",
+   "updated": "2026-12-06T17:27Z",
+   "comment": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers."
   },
   {
    "team": "MIN",
@@ -745,7 +767,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Hamstring",
-   "return_date": "2026-12-12",
+   "return_date": "2026-12-10",
    "updated": "2026-12-03T22:07Z",
    "comment": "Wade (hamstring) has been ruled out for Friday's game against Atlanta."
   },
@@ -756,7 +778,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Hamstring",
-   "return_date": "2026-12-12",
+   "return_date": "2026-12-10",
    "updated": "2026-12-03T22:04Z",
    "comment": "Brown (hamstring) is out for Friday's game against Atlanta."
   },
@@ -778,9 +800,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Not Injury Related",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-05T23:29Z",
-   "comment": "Murray is questionable for Sunday's game against the Rockets due to return to competition reconditioning."
+   "return_date": "2026-12-10",
+   "updated": "2026-12-06T19:12Z",
+   "comment": "Murray (reconditioning) won't play in Sunday's game against the Rockets, Duane Rankin of The Arizona Republic reports."
   },
   {
    "team": "PHX",
@@ -797,11 +819,11 @@
    "team": "POR",
    "player_id": "3995",
    "player": "Jrue Holiday",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Shoulder Soreness",
-   "return_date": "2026-12-08",
-   "updated": "2026-12-05T21:00Z",
+   "return_date": "2026-12-10",
+   "updated": "2026-12-06T15:16Z",
    "comment": "Holiday (shoulder) has been ruled out for Saturday's game against the Grizzlies."
   },
   {
@@ -811,7 +833,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
-   "return_date": "2026-12-12",
+   "return_date": "2026-12-10",
    "updated": "2026-12-05T01:11Z",
    "comment": "Hansen (ankle) is out for Saturday's game against the Grizzlies."
   },
@@ -822,7 +844,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Calf Soreness",
-   "return_date": "2026-12-12",
+   "return_date": "2026-12-10",
    "updated": "2026-12-05T01:06Z",
    "comment": "Lillard (calf) has been ruled out for Saturday's game against Memphis."
   },
@@ -878,8 +900,8 @@
    "status_raw": "Out",
    "injury": "Calf Strain",
    "return_date": "2026-12-08",
-   "updated": "2026-12-04T15:06Z",
-   "comment": "Harris was assigned to the G League's Austin Spurs and recalled Thursday."
+   "updated": "2026-12-06T18:52Z",
+   "comment": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports."
   },
   {
    "team": "SAS",
@@ -973,12 +995,12 @@
    "team": "WAS",
    "player_id": "4278129",
    "player": "Deandre Ayton",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-05T21:48Z",
-   "comment": "Ayton (illness) is listed as questionable for Sunday's game against the Knicks."
+   "return_date": "2026-12-10",
+   "updated": "2026-12-06T17:18Z",
+   "comment": "Ayton (illness) has been ruled out for Sunday's game against the Knicks."
   },
   {
    "team": "WAS",
