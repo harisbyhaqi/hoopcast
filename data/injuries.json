@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:15:40-0500",
+ "generated": "2026-12-05T21:45:42-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -234,6 +234,28 @@
   },
   {
    "team": "DET",
+   "player_id": "4278562",
+   "player": "Paul Reed",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2026-12-05",
+   "updated": "2026-12-06T02:16Z",
+   "comment": "Reed headed back to the locker room after twisting his right ankle during Saturday's game against the Celtics, Bobby Krivitsky of Forbes.com reports."
+  },
+  {
+   "team": "DET",
+   "player_id": "2596112",
+   "player": "Javonte Green",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Groin",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-06T02:03Z",
+   "comment": "Green (groin) won't return to Saturday's game versus the Celtics. He will finish with zero points (0-1 FG) and one rebound over three minutes."
+  },
+  {
+   "team": "DET",
    "player_id": "4432166",
    "player": "Cade Cunningham",
    "status": "out",
@@ -388,45 +410,12 @@
   },
   {
    "team": "LAC",
-   "player_id": "4396907",
-   "player": "Darius Garland",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Groin Soreness",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-03T15:05Z",
-   "comment": "Garland did not return to Wednesday's 124-122 loss to Minnesota due to right groin soreness, finishing with eight points, three rebounds and eight assists in 20 minutes."
-  },
-  {
-   "team": "LAC",
-   "player_id": "3913176",
-   "player": "Brandon Ingram",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Achilles",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-03T06:04Z",
-   "comment": "Ingram (Achilles) is out for Wednesday's game against Minnesota, per NBA writer Justin Russo."
-  },
-  {
-   "team": "LAC",
-   "player_id": "4066648",
-   "player": "Rui Hachimura",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-03T06:04Z",
-   "comment": "Hachimura (hamstring) is out for Wednesday's game against the Timberwolves, NBA writer Justin Russo reports."
-  },
-  {
-   "team": "LAC",
    "player_id": "6580",
    "player": "Bradley Beal",
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Inflammation",
-   "return_date": "2026-12-06",
+   "return_date": "2026-12-10",
    "updated": "2026-10-15T01:03Z",
    "comment": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports."
   },
@@ -938,6 +927,17 @@
   },
   {
    "team": "UTA",
+   "player_id": "3133602",
+   "player": "Svi Mykhailiuk",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Strain",
+   "return_date": "2026-12-10",
+   "updated": "2026-12-06T00:07Z",
+   "comment": "Mykhailiuk (calf) has been ruled out for Sunday's game against the Bucks."
+  },
+  {
+   "team": "UTA",
    "player_id": "4432811",
    "player": "Josh Green",
    "status": "out",
@@ -946,17 +946,6 @@
    "return_date": "2026-12-16",
    "updated": "2026-12-05T21:34Z",
    "comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
-  },
-  {
-   "team": "UTA",
-   "player_id": "3133602",
-   "player": "Svi Mykhailiuk",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Strain",
-   "return_date": "2026-12-10",
-   "updated": "2026-12-03T01:05Z",
-   "comment": "Mykhailiuk (calf) has been ruled out for Thursday's game against Portland."
   },
   {
    "team": "UTA",

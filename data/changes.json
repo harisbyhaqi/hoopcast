@@ -1,6 +1,43 @@
 [
  {
   "kind": "injury_new",
+  "team": "DET",
+  "player": "Paul Reed",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-05T21:45:42-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "DET",
+  "player": "Javonte Green",
+  "to": "out",
+  "injury": "Groin",
+  "time": "2026-12-05T21:45:42-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "LAC",
+  "player": "Darius Garland",
+  "from": "day-to-day",
+  "time": "2026-12-05T21:45:42-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "LAC",
+  "player": "Brandon Ingram",
+  "from": "day-to-day",
+  "time": "2026-12-05T21:45:42-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "LAC",
+  "player": "Rui Hachimura",
+  "from": "day-to-day",
+  "time": "2026-12-05T21:45:42-0500"
+ },
+ {
+  "kind": "injury_new",
   "team": "CLE",
   "player": "Jarrett Allen",
   "to": "day-to-day",
@@ -8050,41 +8087,6 @@
   "kind": "cleared",
   "team": "CHA",
   "player": "Moussa Diabate",
-  "from": "day-to-day",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DAL",
-  "player": "Morez Johnson Jr.",
-  "from": "day-to-day",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "GSW",
-  "player": "Gary Payton II",
-  "from": "out",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MIL",
-  "player": "Ryan Rollins",
-  "from": "day-to-day",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MIL",
-  "player": "Myles Turner",
-  "from": "out",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "PHI",
-  "player": "Joel Embiid",
   "from": "day-to-day",
   "time": "2026-11-12T18:45:52-0500"
  }
