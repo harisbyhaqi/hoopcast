@@ -1,6 +1,83 @@
 [
  {
   "kind": "injury_new",
+  "team": "BKN",
+  "player": "Egor Demin",
+  "to": "day-to-day",
+  "injury": "Back",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "MIA",
+  "player": "Giannis Antetokounmpo",
+  "to": "day-to-day",
+  "injury": "Toe Soreness",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "NOP",
+  "player": "Karlo Matkovic",
+  "to": "day-to-day",
+  "injury": "Achilles Soreness",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "NYK",
+  "player": "OG Anunoby",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Hamstring Soreness",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "TOR",
+  "player": "Trayce Jackson-Davis",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle Sprain",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "HOU",
+  "player": "Tari Eason",
+  "from": "day-to-day",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "HOU",
+  "player": "Isaiah Crawford",
+  "from": "day-to-day",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MIL",
+  "player": "Kasparas Jakucionis",
+  "from": "out",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NOP",
+  "player": "Jalen Green",
+  "from": "day-to-day",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NOP",
+  "player": "Herbert Jones",
+  "from": "day-to-day",
+  "time": "2026-12-06T16:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
   "team": "CLE",
   "player": "Meleek Thomas",
   "to": "day-to-day",
@@ -8005,93 +8082,6 @@
   "player": "Klay Thompson",
   "to": "day-to-day",
   "injury": "Ankle Soreness",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIA",
-  "player": "Giannis Antetokounmpo",
-  "to": "day-to-day",
-  "injury": "Wrist",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIA",
-  "player": "Pelle Larsson",
-  "to": "day-to-day",
-  "injury": "Illness",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "NOP",
-  "player": "Bryce McGowens",
-  "to": "day-to-day",
-  "injury": "Elbow Infection",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "NOP",
-  "player": "Bennedict Mathurin",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Thumb Sprain",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "NOP",
-  "player": "Trey Murphy III",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee Tendinitis",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "OKC",
-  "player": "Ajay Mitchell",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Ankle",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "ORL",
-  "player": "Tristan da Silva",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Calf Strain",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "ORL",
-  "player": "Jamal Cain",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Shoulder Bruise",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "PHI",
-  "player": "LeBron James",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Back",
-  "time": "2026-11-12T18:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "POR",
-  "player": "Chris Youngblood",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Foot Bruise",
   "time": "2026-11-12T18:45:52-0500"
  }
 ]
