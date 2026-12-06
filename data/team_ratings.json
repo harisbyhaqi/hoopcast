@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:45:51-05:00",
+ "generated": "2026-12-06T18:45:51-05:00",
  "unmatched": [
   "AK Okereke",
   "Ernest Udeh Jr."
@@ -911,7 +911,7 @@
      "rating": 1.2,
      "o": 0.8,
      "d": 0.4,
-     "min": 5.7
+     "min": 5.8
     }
    ]
   },
@@ -1905,7 +1905,7 @@
      "rating": 0.5,
      "o": -0.1,
      "d": 0.6,
-     "min": 24.9
+     "min": 24.8
     },
     {
      "player": "Dejounte Murray",
@@ -1933,21 +1933,21 @@
      "rating": -0.5,
      "o": 0.5,
      "d": -1.0,
-     "min": 20.2
+     "min": 20.1
     },
     {
      "player": "Ryan Dunn",
      "rating": -0.4,
      "o": -1.4,
      "d": 1.0,
-     "min": 19.2
+     "min": 19.3
     },
     {
      "player": "Dillon Brooks",
      "rating": -1.1,
      "o": -0.0,
      "d": -1.1,
-     "min": 13.4
+     "min": 13.5
     }
    ]
   },
