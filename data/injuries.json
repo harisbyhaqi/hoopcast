@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T16:45:40-0500",
+ "generated": "2026-12-06T17:45:47-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -91,14 +91,14 @@
   },
   {
    "team": "CHA",
-   "player_id": "3032979",
-   "player": "Dennis Schroder",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring Strain",
-   "return_date": "2026-12-12",
-   "updated": "2026-11-24T22:32Z",
-   "comment": "Schroder (hamstring) is out for Wednesday's game the Bulls."
+   "player_id": "4395651",
+   "player": "Coby White",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Back Soreness",
+   "return_date": "2026-12-07",
+   "updated": "2026-12-06T22:22Z",
+   "comment": "White (back) is listed as questionable for Monday's game in Toronto."
   },
   {
    "team": "CHA",
@@ -137,23 +137,12 @@
    "team": "CLE",
    "player_id": "5041951",
    "player": "Meleek Thomas",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-06T17:49Z",
-   "comment": "Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando."
-  },
-  {
-   "team": "CLE",
-   "player_id": "4066328",
-   "player": "Jarrett Allen",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Oblique Strain",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-05T22:07Z",
-   "comment": "Allen (oblique) is listed as questionable for Sunday's game versus Orlando."
+   "return_date": "2026-12-10",
+   "updated": "2026-12-06T22:12Z",
+   "comment": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
   },
   {
    "team": "CLE",
@@ -355,6 +344,17 @@
   },
   {
    "team": "IND",
+   "player_id": "5157066",
+   "player": "Johnny Furphy",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee",
+   "return_date": "2026-12-10",
+   "updated": "2026-12-06T22:20Z",
+   "comment": "Furphy (reconditioning) has been ruled out for Monday's game against the Heat."
+  },
+  {
+   "team": "IND",
    "player_id": "4592829",
    "player": "Quenton Jackson",
    "status": "out",
@@ -363,28 +363,6 @@
    "return_date": "2027-02-26",
    "updated": "2026-12-04T18:42Z",
    "comment": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
-  },
-  {
-   "team": "IND",
-   "player_id": "2530530",
-   "player": "T.J. McConnell",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring",
-   "return_date": "2026-12-07",
-   "updated": "2026-12-03T05:38Z",
-   "comment": "McConnell (hamstring) is out for Wednesday's game against Atlanta, Brad Rowland of the Locked On Podcast Network reports."
-  },
-  {
-   "team": "IND",
-   "player_id": "4396993",
-   "player": "Tyrese Haliburton",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring",
-   "return_date": "2026-12-07",
-   "updated": "2026-12-02T18:24Z",
-   "comment": "Haliburton (hamstring injury management) has been ruled out for Wednesday's game against the Hawks."
   },
   {
    "team": "IND",
@@ -522,12 +500,12 @@
    "team": "MIN",
    "player_id": "4431671",
    "player": "Jaden McDaniels",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-06",
-   "updated": "2026-12-06T17:27Z",
-   "comment": "McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers."
+   "return_date": "2026-12-10",
+   "updated": "2026-12-06T22:25Z",
+   "comment": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers."
   },
   {
    "team": "MIN",
