@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-05T10:00:43-05:00",
+ "generated": "2026-12-05T19:15:45-05:00",
  "unmatched": [
   "AK Okereke",
   "Ernest Udeh Jr."
  ],
  "teams": {
   "ATL": {
-   "roster": -1.0,
+   "roster": -0.99,
    "market": 0.74,
-   "prior": -0.13,
+   "prior": -0.12,
    "rotation": [
     {
      "player": "Onyeka Okongwu",
      "rating": 1.8,
-     "o": 0.6,
+     "o": 0.5,
      "d": 1.3,
      "min": 31.6
     },
@@ -33,9 +33,9 @@
     },
     {
      "player": "Dyson Daniels",
-     "rating": 0.9,
+     "rating": 1.0,
      "o": -0.5,
-     "d": 1.4,
+     "d": 1.5,
      "min": 30.1
     },
     {
@@ -54,43 +54,36 @@
     },
     {
      "player": "Aaron Wiggins",
-     "rating": 0.7,
-     "o": 0.7,
-     "d": -0.0,
+     "rating": 0.6,
+     "o": 0.6,
+     "d": 0.0,
      "min": 22.6
     },
     {
-     "player": "Jock Landale",
-     "rating": -0.6,
-     "o": -0.7,
+     "player": "Luguentz Dort",
+     "rating": -0.9,
+     "o": -1.0,
      "d": 0.1,
-     "min": 14.6
+     "min": 16.8
     },
     {
      "player": "Corey Kispert",
      "rating": -0.9,
      "o": 0.4,
      "d": -1.3,
-     "min": 14.1
+     "min": 15.1
     },
     {
-     "player": "Luguentz Dort",
-     "rating": -1.0,
-     "o": -1.0,
-     "d": 0.1,
-     "min": 13.8
-    },
-    {
-     "player": "Asa Newell",
-     "rating": -0.6,
+     "player": "Jock Landale",
+     "rating": -0.7,
      "o": -0.7,
-     "d": 0.1,
-     "min": 2.9
+     "d": -0.0,
+     "min": 13.5
     }
    ]
   },
   "BOS": {
-   "roster": 5.79,
+   "roster": 5.8,
    "market": 3.7,
    "prior": 4.75,
    "rotation": [
@@ -174,7 +167,7 @@
    ]
   },
   "BKN": {
-   "roster": -5.29,
+   "roster": -5.28,
    "market": -6.3,
    "prior": -5.79,
    "rotation": [
@@ -265,9 +258,9 @@
    ]
   },
   "CHA": {
-   "roster": -2.55,
+   "roster": -2.54,
    "market": -0.74,
-   "prior": -1.65,
+   "prior": -1.64,
    "rotation": [
     {
      "player": "Kon Knueppel",
@@ -349,7 +342,7 @@
    ]
   },
   "CHI": {
-   "roster": -5.73,
+   "roster": -5.72,
    "market": -4.63,
    "prior": -5.18,
    "rotation": [
@@ -433,7 +426,7 @@
    ]
   },
   "CLE": {
-   "roster": 1.16,
+   "roster": 1.17,
    "market": 2.59,
    "prior": 1.88,
    "rotation": [
@@ -517,9 +510,9 @@
    ]
   },
   "DAL": {
-   "roster": -2.75,
+   "roster": -3.05,
    "market": -2.41,
-   "prior": -2.58,
+   "prior": -2.73,
    "rotation": [
     {
      "player": "Kyrie Irving",
@@ -530,16 +523,16 @@
     },
     {
      "player": "Cooper Flagg",
-     "rating": 1.6,
+     "rating": 1.4,
      "o": 1.7,
-     "d": -0.1,
+     "d": -0.3,
      "min": 33.3
     },
     {
      "player": "Dereck Lively II",
      "rating": 1.3,
      "o": -0.1,
-     "d": 1.5,
+     "d": 1.4,
      "min": 26.8
     },
     {
@@ -551,9 +544,9 @@
     },
     {
      "player": "Daniel Gafford",
-     "rating": 0.6,
-     "o": -0.7,
-     "d": 1.3,
+     "rating": 0.3,
+     "o": -0.6,
+     "d": 0.9,
      "min": 25.8
     },
     {
@@ -565,24 +558,17 @@
     },
     {
      "player": "P.J. Washington",
-     "rating": -1.2,
-     "o": -1.1,
-     "d": -0.2,
+     "rating": -1.3,
+     "o": -1.0,
+     "d": -0.3,
      "min": 21.6
     },
     {
      "player": "Moussa Cisse",
-     "rating": -0.6,
+     "rating": -0.5,
      "o": -1.8,
      "d": 1.3,
      "min": 17.6
-    },
-    {
-     "player": "Naji Marshall",
-     "rating": -1.5,
-     "o": -0.6,
-     "d": -0.9,
-     "min": 16.0
     },
     {
      "player": "Marcus Sasser",
@@ -592,18 +578,25 @@
      "min": 15.5
     },
     {
+     "player": "Naji Marshall",
+     "rating": -1.5,
+     "o": -0.6,
+     "d": -0.9,
+     "min": 13.0
+    },
+    {
      "player": "Zaccharie Risacher",
-     "rating": -1.9,
-     "o": -1.7,
+     "rating": -1.8,
+     "o": -1.6,
      "d": -0.2,
-     "min": 0.8
+     "min": 3.8
     }
    ]
   },
   "DEN": {
-   "roster": 3.62,
+   "roster": 3.63,
    "market": 2.96,
-   "prior": 3.29,
+   "prior": 3.3,
    "rotation": [
     {
      "player": "Nikola Jokic",
@@ -685,9 +678,9 @@
    ]
   },
   "DET": {
-   "roster": 3.15,
+   "roster": 3.17,
    "market": 2.96,
-   "prior": 3.05,
+   "prior": 3.06,
    "rotation": [
     {
      "player": "Cade Cunningham",
@@ -769,9 +762,9 @@
    ]
   },
   "GSW": {
-   "roster": 1.09,
+   "roster": 1.1,
    "market": -0.37,
-   "prior": 0.36,
+   "prior": 0.37,
    "rotation": [
     {
      "player": "Stephen Curry",
@@ -846,7 +839,7 @@
    ]
   },
   "HOU": {
-   "roster": 4.05,
+   "roster": 4.06,
    "market": 2.41,
    "prior": 3.23,
    "rotation": [
@@ -923,7 +916,7 @@
    ]
   },
   "IND": {
-   "roster": -1.66,
+   "roster": -1.64,
    "market": 1.11,
    "prior": -0.27,
    "rotation": [
@@ -1000,7 +993,7 @@
    ]
   },
   "LAC": {
-   "roster": -3.95,
+   "roster": -3.94,
    "market": -5.37,
    "prior": -4.66,
    "rotation": [
@@ -1084,7 +1077,7 @@
    ]
   },
   "LAL": {
-   "roster": 3.21,
+   "roster": 3.22,
    "market": 1.67,
    "prior": 2.44,
    "rotation": [
@@ -1161,9 +1154,9 @@
    ]
   },
   "MEM": {
-   "roster": -1.7,
+   "roster": -1.69,
    "market": -4.63,
-   "prior": -3.17,
+   "prior": -3.16,
    "rotation": [
     {
      "player": "Cedric Coward",
@@ -1245,7 +1238,7 @@
    ]
   },
   "MIA": {
-   "roster": -0.14,
+   "roster": -0.13,
    "market": 2.04,
    "prior": 0.95,
    "rotation": [
@@ -1329,7 +1322,7 @@
    ]
   },
   "MIL": {
-   "roster": -6.0,
+   "roster": -5.99,
    "market": -5.74,
    "prior": -5.87,
    "rotation": [
@@ -1413,9 +1406,9 @@
    ]
   },
   "MIN": {
-   "roster": 6.14,
+   "roster": 6.15,
    "market": 2.59,
-   "prior": 4.36,
+   "prior": 4.37,
    "rotation": [
     {
      "player": "Anthony Edwards",
@@ -1490,9 +1483,9 @@
    ]
   },
   "NOP": {
-   "roster": -5.23,
+   "roster": -5.22,
    "market": -5.19,
-   "prior": -5.21,
+   "prior": -5.2,
    "rotation": [
     {
      "player": "Trey Murphy III",
@@ -1567,7 +1560,7 @@
    ]
   },
   "NYK": {
-   "roster": 3.62,
+   "roster": 3.63,
    "market": 4.07,
    "prior": 3.85,
    "rotation": [
@@ -1644,9 +1637,9 @@
    ]
   },
   "OKC": {
-   "roster": 7.93,
+   "roster": 7.94,
    "market": 7.22,
-   "prior": 7.57,
+   "prior": 7.58,
    "rotation": [
     {
      "player": "Shai Gilgeous-Alexander",
@@ -1728,7 +1721,7 @@
    ]
   },
   "ORL": {
-   "roster": 1.39,
+   "roster": 1.4,
    "market": 0.93,
    "prior": 1.16,
    "rotation": [
@@ -1805,37 +1798,37 @@
    ]
   },
   "PHI": {
-   "roster": 1.71,
+   "roster": 1.46,
    "market": 3.52,
-   "prior": 2.62,
+   "prior": 2.49,
    "rotation": [
     {
      "player": "Tyrese Maxey",
-     "rating": 2.1,
-     "o": 2.8,
+     "rating": 1.9,
+     "o": 2.6,
      "d": -0.7,
      "min": 35.2
     },
     {
      "player": "Joel Embiid",
-     "rating": 3.6,
-     "o": 2.2,
-     "d": 1.5,
+     "rating": 3.5,
+     "o": 2.1,
+     "d": 1.4,
      "min": 33.0
-    },
-    {
-     "player": "LeBron James",
-     "rating": 1.8,
-     "o": 1.8,
-     "d": 0.0,
-     "min": 32.6
     },
     {
      "player": "Jaylen Brown",
      "rating": 1.8,
      "o": 2.7,
      "d": -0.9,
-     "min": 31.5
+     "min": 32.5
+    },
+    {
+     "player": "LeBron James",
+     "rating": 1.7,
+     "o": 1.7,
+     "d": -0.1,
+     "min": 31.6
     },
     {
      "player": "VJ Edgecombe",
@@ -1846,45 +1839,45 @@
     },
     {
      "player": "Dean Wade",
-     "rating": 0.5,
-     "o": -0.4,
+     "rating": 0.6,
+     "o": -0.3,
      "d": 0.9,
      "min": 24.6
     },
     {
      "player": "Dominick Barlow",
-     "rating": 0.1,
-     "o": -0.5,
+     "rating": -0.1,
+     "o": -0.6,
      "d": 0.6,
      "min": 19.4
     },
     {
      "player": "Jabari Walker",
-     "rating": -0.6,
-     "o": -0.4,
-     "d": -0.2,
+     "rating": -0.4,
+     "o": -0.2,
+     "d": -0.1,
      "min": 15.7
     },
     {
      "player": "Anfernee Simons",
-     "rating": -1.9,
+     "rating": -1.8,
      "o": 0.1,
-     "d": -2.0,
+     "d": -1.9,
      "min": 14.3
     },
     {
      "player": "Kentavious Caldwell-Pope",
-     "rating": -1.3,
-     "o": -1.8,
-     "d": 0.5,
+     "rating": -1.6,
+     "o": -2.0,
+     "d": 0.4,
      "min": 4.4
     }
    ]
   },
   "PHX": {
-   "roster": -2.67,
+   "roster": -2.66,
    "market": -0.19,
-   "prior": -1.43,
+   "prior": -1.42,
    "rotation": [
     {
      "player": "Devin Booker",
@@ -1959,9 +1952,9 @@
    ]
   },
   "POR": {
-   "roster": 2.37,
+   "roster": 2.38,
    "market": 0.56,
-   "prior": 1.46,
+   "prior": 1.47,
    "rotation": [
     {
      "player": "Deni Avdija",
@@ -2036,9 +2029,9 @@
    ]
   },
   "SAC": {
-   "roster": -7.86,
+   "roster": -7.84,
    "market": -7.59,
-   "prior": -7.72,
+   "prior": -7.71,
    "rotation": [
     {
      "player": "Keegan Murray",
@@ -2120,65 +2113,65 @@
    ]
   },
   "SAS": {
-   "roster": 5.68,
+   "roster": 5.9,
    "market": 7.04,
-   "prior": 6.36,
+   "prior": 6.47,
    "rotation": [
     {
      "player": "De'Aaron Fox",
-     "rating": 2.6,
-     "o": 2.1,
-     "d": 0.5,
+     "rating": 2.7,
+     "o": 2.2,
+     "d": 0.6,
      "min": 33.1
     },
     {
      "player": "Victor Wembanyama",
-     "rating": 7.0,
+     "rating": 7.1,
      "o": 4.6,
      "d": 2.5,
      "min": 32.2
     },
     {
-     "player": "Stephon Castle",
-     "rating": 1.5,
-     "o": 1.5,
-     "d": -0.1,
-     "min": 27.9
+     "player": "Devin Vassell",
+     "rating": 1.4,
+     "o": 0.6,
+     "d": 0.8,
+     "min": 29.1
     },
     {
      "player": "Dylan Harper",
-     "rating": 1.7,
-     "o": 2.0,
-     "d": -0.2,
+     "rating": 1.9,
+     "o": 2.2,
+     "d": -0.3,
      "min": 27.9
     },
     {
-     "player": "Devin Vassell",
-     "rating": 1.5,
-     "o": 0.7,
-     "d": 0.8,
-     "min": 27.6
-    },
-    {
      "player": "Julian Champagnie",
-     "rating": 1.5,
+     "rating": 1.6,
      "o": 0.8,
-     "d": 0.7,
+     "d": 0.8,
      "min": 26.9
     },
     {
+     "player": "Stephon Castle",
+     "rating": 1.4,
+     "o": 1.4,
+     "d": -0.0,
+     "min": 26.4
+    },
+    {
      "player": "Tobias Harris",
-     "rating": 0.6,
-     "o": 0.1,
+     "rating": 0.5,
+     "o": 0.0,
      "d": 0.5,
      "min": 25.3
     },
     {
      "player": "Keldon Johnson",
-     "rating": -0.4,
-     "o": -0.4,
-     "d": -0.0,
-     "min": 16.4
+     "rating": -0.3,
+     "o": -0.3,
+     "d": 0.0,
+     "min": 20.4
     },
     {
      "player": "Harrison Barnes",
@@ -2191,20 +2184,20 @@
      "player": "Luke Kornet",
      "rating": -0.4,
      "o": -1.2,
-     "d": 0.9,
-     "min": 6.8
+     "d": 0.8,
+     "min": 2.8
     }
    ]
   },
   "TOR": {
-   "roster": 3.7,
+   "roster": 3.74,
    "market": 1.67,
-   "prior": 2.68,
+   "prior": 2.7,
    "rotation": [
     {
      "player": "Scottie Barnes",
      "rating": 3.0,
-     "o": 1.6,
+     "o": 1.7,
      "d": 1.4,
      "min": 33.4
     },
@@ -2274,7 +2267,7 @@
    ]
   },
   "UTA": {
-   "roster": -4.47,
+   "roster": -4.46,
    "market": -2.04,
    "prior": -3.25,
    "rotation": [
@@ -2358,9 +2351,9 @@
    ]
   },
   "WAS": {
-   "roster": -3.6,
+   "roster": -3.59,
    "market": -2.04,
-   "prior": -2.82,
+   "prior": -2.81,
    "rotation": [
     {
      "player": "Anthony Davis",
