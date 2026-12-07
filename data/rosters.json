@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:00:47-0500",
+ "generated": "2026-12-07T18:45:33-0500",
  "teams": {
   "ATL": [
    {
@@ -2781,12 +2781,6 @@
     "player": "Daeqwon Plowden",
     "position": "G",
     "jersey": "29"
-   },
-   {
-    "player_id": "2488653",
-    "player": "Mason Plumlee",
-    "position": "C",
-    "jersey": "24"
    },
    {
     "player_id": "4898371",

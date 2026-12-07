@@ -1,5 +1,108 @@
 [
  {
+  "kind": "released",
+  "team": "SAC",
+  "player": "Mason Plumlee",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "ATL",
+  "player": "Luguentz Dort",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Shoulder Sprain",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "CHI",
+  "player": "Josh Giddey",
+  "to": "out",
+  "injury": "Hamstring",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "DEN",
+  "player": "Jamal Murray",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "MEM",
+  "player": "Cedric Coward",
+  "to": "day-to-day",
+  "injury": "Calf Soreness",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "MEM",
+  "player": "Ty Jerome",
+  "to": "day-to-day",
+  "injury": "Hamstring",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIA",
+  "player": "Giannis Antetokounmpo",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Toe Soreness",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "NOP",
+  "player": "Karlo Matkovic",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Achilles Soreness",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "NOP",
+  "player": "Bennedict Mathurin",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Foot",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "NYK",
+  "player": "Dalton Knecht",
+  "to": "day-to-day",
+  "injury": "Knee",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "BKN",
+  "player": "Egor Demin",
+  "from": "day-to-day",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MIA",
+  "player": "Pelle Larsson",
+  "from": "day-to-day",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NYK",
+  "player": "Jaden Akins",
+  "from": "day-to-day",
+  "time": "2026-12-07T18:45:33-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "GSW",
   "player": "Gary Payton II",
@@ -7978,105 +8081,5 @@
   "player": "T.J. McConnell",
   "from": "day-to-day",
   "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "cleared",
-  "team": "IND",
-  "player": "Aaron Nesmith",
-  "from": "day-to-day",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MIA",
-  "player": "Giannis Antetokounmpo",
-  "from": "day-to-day",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "cleared",
-  "team": "ORL",
-  "player": "Tristan da Silva",
-  "from": "day-to-day",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "cleared",
-  "team": "ORL",
-  "player": "Jamal Cain",
-  "from": "day-to-day",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "cleared",
-  "team": "ORL",
-  "player": "Jalen Suggs",
-  "from": "out",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CHA",
-  "player": "Brandon Miller",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Groin Soreness",
-  "time": "2026-11-13T02:00:46-0500"
- },
- {
-  "kind": "status_change",
-  "team": "PHI",
-  "player": "LeBron James",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Back",
-  "time": "2026-11-12T23:00:48-0500"
- },
- {
-  "kind": "status_change",
-  "team": "TOR",
-  "player": "Trayce Jackson-Davis",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Illness",
-  "time": "2026-11-12T23:00:48-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "WAS",
-  "player": "Bub Carrington",
-  "to": "day-to-day",
-  "injury": "Chest",
-  "time": "2026-11-12T23:00:48-0500"
- },
- {
-  "kind": "status_change",
-  "team": "POR",
-  "player": "Chris Youngblood",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Foot Bruise",
-  "time": "2026-11-12T20:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "LAC",
-  "player": "Cam Christie",
-  "from": "day-to-day",
-  "time": "2026-11-12T20:45:55-0500"
- },
- {
-  "kind": "signed",
-  "team": "MIN",
-  "player": "Isaiah Evans",
-  "time": "2026-11-12T19:45:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "ATL",
-  "player": "Kingston Flemings",
-  "to": "day-to-day",
-  "injury": "Back",
-  "time": "2026-11-12T18:45:52-0500"
  }
 ]
