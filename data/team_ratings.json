@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:45:50-05:00",
+ "generated": "2026-12-06T23:00:56-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -84,7 +84,7 @@
   "BOS": {
    "roster": 6.15,
    "market": 3.7,
-   "prior": 4.93,
+   "prior": 4.92,
    "rotation": [
     {
      "player": "Jayson Tatum",
@@ -257,7 +257,7 @@
    ]
   },
   "CHA": {
-   "roster": -2.53,
+   "roster": -2.54,
    "market": -0.74,
    "prior": -1.64,
    "rotation": [
@@ -915,7 +915,7 @@
    ]
   },
   "IND": {
-   "roster": -1.65,
+   "roster": -1.66,
    "market": 1.11,
    "prior": -0.27,
    "rotation": [
@@ -1008,7 +1008,7 @@
      "rating": 0.4,
      "o": 0.3,
      "d": 0.1,
-     "min": 31.1
+     "min": 31.2
     },
     {
      "player": "Derrick Jones Jr.",
@@ -1043,7 +1043,7 @@
      "rating": -1.0,
      "o": -0.2,
      "d": -0.7,
-     "min": 20.6
+     "min": 20.5
     },
     {
      "player": "Isaiah Jackson",
@@ -1405,9 +1405,9 @@
    ]
   },
   "MIN": {
-   "roster": 6.14,
+   "roster": 6.15,
    "market": 2.59,
-   "prior": 4.36,
+   "prior": 4.37,
    "rotation": [
     {
      "player": "Anthony Edwards",
@@ -1463,21 +1463,21 @@
      "rating": 0.4,
      "o": -0.2,
      "d": 0.6,
-     "min": 17.8
+     "min": 17.9
     },
     {
      "player": "Bones Hyland",
      "rating": 1.0,
      "o": null,
      "d": null,
-     "min": 17.6
+     "min": 17.7
     },
     {
      "player": "Ayo Dosunmu",
      "rating": -0.0,
      "o": 0.1,
      "d": -0.2,
-     "min": 11.7
+     "min": 11.5
     }
    ]
   },
@@ -1687,7 +1687,7 @@
      "rating": 0.9,
      "o": 1.2,
      "d": -0.3,
-     "min": 22.0
+     "min": 22.1
     },
     {
      "player": "Jaylin Williams",
@@ -1701,21 +1701,21 @@
      "rating": -0.0,
      "o": -0.5,
      "d": 0.5,
-     "min": 14.2
+     "min": 14.3
     },
     {
      "player": "Bennett Stirtz",
      "rating": -0.1,
      "o": 0.5,
      "d": -0.6,
-     "min": 13.8
+     "min": 13.6
     },
     {
      "player": "Aday Mara",
      "rating": -1.6,
      "o": -1.4,
      "d": -0.2,
-     "min": 1.2
+     "min": 1.3
     }
    ]
   },
