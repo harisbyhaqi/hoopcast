@@ -1,5 +1,22 @@
 [
  {
+  "kind": "status_change",
+  "team": "MIA",
+  "player": "Giannis Antetokounmpo",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Toe Soreness",
+  "time": "2026-12-07T23:00:33-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "MIA",
+  "player": "Klay Thompson",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-07T23:00:33-0500"
+ },
+ {
   "kind": "cleared",
   "team": "CHA",
   "player": "Coby White",
@@ -8065,21 +8082,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Ankle Soreness",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "TOR",
-  "player": "Kevin McCullar Jr.",
-  "to": "day-to-day",
-  "injury": "Illness",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "cleared",
-  "team": "ATL",
-  "player": "Kingston Flemings",
-  "from": "day-to-day",
   "time": "2026-11-13T18:45:53-0500"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:45:41-05:00",
+ "generated": "2026-12-07T23:00:37-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -189,7 +189,7 @@
      "rating": 2.0,
      "o": 0.6,
      "d": 1.4,
-     "min": 26.3
+     "min": 26.4
     },
     {
      "player": "Keon Ellis",
@@ -203,7 +203,7 @@
      "rating": -1.0,
      "o": -1.2,
      "d": 0.2,
-     "min": 20.7
+     "min": 20.8
     },
     {
      "player": "Josh Minott",
@@ -217,7 +217,7 @@
      "rating": -1.0,
      "o": -2.1,
      "d": 1.1,
-     "min": 18.5
+     "min": 18.6
     },
     {
      "player": "Noah Clowney",
@@ -231,7 +231,7 @@
      "rating": -1.9,
      "o": -1.0,
      "d": -0.9,
-     "min": 16.3
+     "min": 16.2
     },
     {
      "player": "Moritz Wagner",
@@ -245,19 +245,19 @@
      "rating": -2.2,
      "o": -0.7,
      "d": -1.4,
-     "min": 12.2
+     "min": 12.3
     },
     {
      "player": "Chaney Johnson",
      "rating": -2.0,
      "o": -1.8,
      "d": -0.2,
-     "min": 3.2
+     "min": 3.0
     }
    ]
   },
   "CHA": {
-   "roster": -2.52,
+   "roster": -2.53,
    "market": -0.74,
    "prior": -1.63,
    "rotation": [
@@ -280,7 +280,7 @@
      "rating": 1.2,
      "o": -0.1,
      "d": 1.3,
-     "min": 27.8
+     "min": 27.9
     },
     {
      "player": "Coby White",
@@ -301,7 +301,7 @@
      "rating": 1.0,
      "o": -0.1,
      "d": 1.2,
-     "min": 25.8
+     "min": 25.7
     },
     {
      "player": "Grayson Allen",
@@ -322,7 +322,7 @@
      "rating": -2.8,
      "o": -1.6,
      "d": -1.3,
-     "min": 13.8
+     "min": 13.7
     },
     {
      "player": "Royce O'Neale",
@@ -336,12 +336,12 @@
      "rating": -1.1,
      "o": -1.0,
      "d": -0.1,
-     "min": 0.1
+     "min": 0.2
     }
    ]
   },
   "CHI": {
-   "roster": -5.71,
+   "roster": -5.7,
    "market": -4.63,
    "prior": -5.17,
    "rotation": [
@@ -399,7 +399,7 @@
      "rating": -0.5,
      "o": -1.0,
      "d": 0.5,
-     "min": 18.2
+     "min": 18.3
     },
     {
      "player": "Leonard Miller",
@@ -763,7 +763,7 @@
   "GSW": {
    "roster": 1.12,
    "market": -0.37,
-   "prior": 0.38,
+   "prior": 0.37,
    "rotation": [
     {
      "player": "Stephen Curry",
@@ -798,7 +798,7 @@
      "rating": 0.4,
      "o": 0.8,
      "d": -0.4,
-     "min": 26.0
+     "min": 25.9
     },
     {
      "player": "Moses Moody",
@@ -812,7 +812,7 @@
      "rating": 1.2,
      "o": 0.6,
      "d": 0.6,
-     "min": 23.0
+     "min": 23.1
     },
     {
      "player": "De'Anthony Melton",
@@ -833,7 +833,7 @@
      "rating": -1.0,
      "o": -2.7,
      "d": 1.7,
-     "min": 13.3
+     "min": 13.4
     }
    ]
   },
@@ -915,7 +915,7 @@
    ]
   },
   "IND": {
-   "roster": -1.63,
+   "roster": -1.64,
    "market": 1.11,
    "prior": -0.26,
    "rotation": [
@@ -924,7 +924,7 @@
      "rating": 2.9,
      "o": 2.9,
      "d": 0.0,
-     "min": 33.4
+     "min": 33.3
     },
     {
      "player": "Pascal Siakam",
@@ -959,7 +959,7 @@
      "rating": 0.3,
      "o": -1.2,
      "d": 1.4,
-     "min": 21.2
+     "min": 21.1
     },
     {
      "player": "Jay Huff",
@@ -987,7 +987,14 @@
      "rating": -1.0,
      "o": -0.3,
      "d": -0.7,
-     "min": 16.6
+     "min": 16.9
+    },
+    {
+     "player": "Johnny Furphy",
+     "rating": -0.9,
+     "o": -1.4,
+     "d": 0.5,
+     "min": 0.1
     }
    ]
   },
@@ -1295,7 +1302,7 @@
      "rating": -0.6,
      "o": -1.0,
      "d": 0.4,
-     "min": 15.9
+     "min": 15.8
     },
     {
      "player": "Klay Thompson",
@@ -1309,7 +1316,7 @@
      "rating": -0.7,
      "o": -1.2,
      "d": 0.5,
-     "min": 15.7
+     "min": 15.8
     },
     {
      "player": "Myron Gardner",
@@ -1505,7 +1512,7 @@
      "rating": 0.5,
      "o": -0.8,
      "d": 1.2,
-     "min": 31.0
+     "min": 30.9
     },
     {
      "player": "Derik Queen",
@@ -1554,7 +1561,7 @@
      "rating": -1.6,
      "o": -0.3,
      "d": -1.3,
-     "min": 9.7
+     "min": 9.9
     }
    ]
   },
@@ -1797,7 +1804,7 @@
    ]
   },
   "PHI": {
-   "roster": 1.47,
+   "roster": 1.48,
    "market": 3.52,
    "prior": 2.5,
    "rotation": [
@@ -2105,7 +2112,7 @@
    ]
   },
   "SAS": {
-   "roster": 5.89,
+   "roster": 5.9,
    "market": 7.04,
    "prior": 6.47,
    "rotation": [
@@ -2182,7 +2189,7 @@
    ]
   },
   "TOR": {
-   "roster": 3.75,
+   "roster": 3.76,
    "market": 1.67,
    "prior": 2.71,
    "rotation": [
@@ -2226,7 +2233,7 @@
      "rating": 0.1,
      "o": -0.4,
      "d": 0.5,
-     "min": 21.7
+     "min": 21.8
     },
     {
      "player": "Collin Murray-Boyles",
@@ -2254,7 +2261,7 @@
      "rating": -0.7,
      "o": -0.9,
      "d": 0.2,
-     "min": 6.3
+     "min": 6.2
     }
    ]
   },

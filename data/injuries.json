@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:45:36-0500",
+ "generated": "2026-12-07T23:00:33-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -489,12 +489,23 @@
    "team": "MIA",
    "player_id": "3032977",
    "player": "Giannis Antetokounmpo",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Toe Soreness",
    "return_date": "2026-12-10",
-   "updated": "2026-12-07T23:03Z",
+   "updated": "2026-12-08T02:33Z",
    "comment": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers."
+  },
+  {
+   "team": "MIA",
+   "player_id": "6475",
+   "player": "Klay Thompson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2026-12-10",
+   "updated": "2026-12-08T02:21Z",
+   "comment": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle."
   },
   {
    "team": "MIL",
