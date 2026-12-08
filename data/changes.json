@@ -1,5 +1,19 @@
 [
  {
+  "kind": "cleared",
+  "team": "CHA",
+  "player": "Coby White",
+  "from": "day-to-day",
+  "time": "2026-12-07T19:15:49-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Stephen Curry",
+  "from": "out",
+  "time": "2026-12-07T19:15:49-0500"
+ },
+ {
   "kind": "released",
   "team": "SAC",
   "player": "Mason Plumlee",
@@ -8065,20 +8079,6 @@
   "kind": "cleared",
   "team": "ATL",
   "player": "Kingston Flemings",
-  "from": "day-to-day",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "cleared",
-  "team": "CHI",
-  "player": "Norman Powell",
-  "from": "day-to-day",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "cleared",
-  "team": "IND",
-  "player": "T.J. McConnell",
   "from": "day-to-day",
   "time": "2026-11-13T18:45:53-0500"
  }
