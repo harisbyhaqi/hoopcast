@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:00:42-0500",
+ "generated": "2026-12-08T18:45:42-0500",
  "teams": {
   "ATL": [
    {
@@ -3221,6 +3221,12 @@
     "player": "Alex Sarr",
     "position": "C",
     "jersey": "20"
+   },
+   {
+    "player_id": "5106708",
+    "player": "John Ukomadu",
+    "position": "F",
+    "jersey": "14"
    },
    {
     "player_id": "4997537",
