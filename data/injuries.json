@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T21:15:43-0500",
+ "generated": "2026-12-08T23:00:37-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -872,12 +872,23 @@
   },
   {
    "team": "SAS",
+   "player_id": "5037871",
+   "player": "Dylan Harper",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-09T03:43Z",
+   "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes."
+  },
+  {
+   "team": "SAS",
    "player_id": "3064560",
    "player": "Luke Kornet",
    "status": "out",
    "status_raw": "Out",
    "injury": "Personal",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-11",
    "updated": "2026-12-08T18:19Z",
    "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports."
   },

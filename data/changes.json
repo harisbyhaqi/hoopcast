@@ -1,5 +1,13 @@
 [
  {
+  "kind": "injury_new",
+  "team": "SAS",
+  "player": "Dylan Harper",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-08T23:00:37-0500"
+ },
+ {
   "kind": "released",
   "team": "CLE",
   "player": "Riley Minix",
@@ -8075,11 +8083,5 @@
   "player": "Bennedict Mathurin",
   "from": "day-to-day",
   "time": "2026-11-13T19:45:55-0500"
- },
- {
-  "kind": "signed",
-  "team": "CLE",
-  "player": "Khalifa Diop",
-  "time": "2026-11-13T18:45:53-0500"
  }
 ]
