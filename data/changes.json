@@ -1,5 +1,25 @@
 [
  {
+  "kind": "released",
+  "team": "CLE",
+  "player": "Riley Minix",
+  "time": "2026-12-08T21:15:43-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MEM",
+  "player": "Cedric Coward",
+  "from": "day-to-day",
+  "time": "2026-12-08T21:15:43-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MEM",
+  "player": "Scotty Pippen Jr.",
+  "from": "out",
+  "time": "2026-12-08T21:15:43-0500"
+ },
+ {
   "kind": "signed",
   "team": "WAS",
   "player": "John Ukomadu",
@@ -8060,26 +8080,6 @@
   "kind": "signed",
   "team": "CLE",
   "player": "Khalifa Diop",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "signed",
-  "team": "CLE",
-  "player": "Nae'Qwan Tomlin",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "signed",
-  "team": "MIN",
-  "player": "Johni Broome",
-  "time": "2026-11-13T18:45:53-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CLE",
-  "player": "Nae'Qwan Tomlin",
-  "to": "out",
-  "injury": "Back",
   "time": "2026-11-13T18:45:53-0500"
  }
 ]

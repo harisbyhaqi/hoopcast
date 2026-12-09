@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:45:42-0500",
+ "generated": "2026-12-08T21:15:43-0500",
  "teams": {
   "ATL": [
    {
@@ -587,12 +587,6 @@
     "player": "Sam Merrill",
     "position": "G",
     "jersey": "5"
-   },
-   {
-    "player_id": "5177362",
-    "player": "Riley Minix",
-    "position": "F",
-    "jersey": "12"
    },
    {
     "player_id": "3908809",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T18:45:42-0500",
+ "generated": "2026-12-08T21:15:43-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -432,6 +432,17 @@
   },
   {
    "team": "MEM",
+   "player_id": "2991070",
+   "player": "Jerami Grant",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Strain",
+   "return_date": "2026-12-11",
+   "updated": "2026-12-09T01:36Z",
+   "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs."
+  },
+  {
+   "team": "MEM",
    "player_id": "4065733",
    "player": "Ty Jerome",
    "status": "out",
@@ -440,39 +451,6 @@
    "return_date": "2026-12-11",
    "updated": "2026-12-08T17:55Z",
    "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
-  },
-  {
-   "team": "MEM",
-   "player_id": "4903027",
-   "player": "Cedric Coward",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Calf Soreness",
-   "return_date": "2026-12-08",
-   "updated": "2026-12-07T23:14Z",
-   "comment": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs."
-  },
-  {
-   "team": "MEM",
-   "player_id": "2991070",
-   "player": "Jerami Grant",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Strain",
-   "return_date": "2026-12-08",
-   "updated": "2026-12-07T23:09Z",
-   "comment": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs."
-  },
-  {
-   "team": "MEM",
-   "player_id": "4431785",
-   "player": "Scotty Pippen Jr.",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Back Soreness",
-   "return_date": "2026-12-08",
-   "updated": "2026-12-07T23:08Z",
-   "comment": "Pippen (back) is questionable for Tuesday's game against the Spurs."
   },
   {
    "team": "MEM",
