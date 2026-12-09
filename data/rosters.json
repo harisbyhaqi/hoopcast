@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:00:37-0500",
+ "generated": "2026-12-09T02:00:35-0500",
  "teams": {
   "ATL": [
    {
@@ -3131,12 +3131,6 @@
     "player": "Deandre Ayton",
     "position": "C",
     "jersey": "8"
-   },
-   {
-    "player_id": "4432187",
-    "player": "Reece Beekman",
-    "position": "G",
-    "jersey": "26"
    },
    {
     "player_id": "4845374",

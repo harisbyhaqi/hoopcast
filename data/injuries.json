@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:00:37-0500",
+ "generated": "2026-12-09T02:00:35-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -432,25 +432,25 @@
   },
   {
    "team": "MEM",
+   "player_id": "4065733",
+   "player": "Ty Jerome",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hamstring Strain",
+   "return_date": "2026-12-12",
+   "updated": "2026-12-09T05:33Z",
+   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
+  },
+  {
+   "team": "MEM",
    "player_id": "2991070",
    "player": "Jerami Grant",
    "status": "out",
    "status_raw": "Out",
    "injury": "Calf Strain",
-   "return_date": "2026-12-11",
+   "return_date": "2026-12-12",
    "updated": "2026-12-09T01:36Z",
    "comment": "Grant (calf) has been ruled out for Tuesday's game against the Spurs."
-  },
-  {
-   "team": "MEM",
-   "player_id": "4065733",
-   "player": "Ty Jerome",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring Strain",
-   "return_date": "2026-12-11",
-   "updated": "2026-12-08T17:55Z",
-   "comment": "Jerome (hamstring) has been ruled out for Tuesday's game against the Spurs."
   },
   {
    "team": "MEM",
@@ -624,7 +624,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee",
-   "return_date": "2026-12-08",
+   "return_date": "2026-12-11",
    "updated": "2026-12-07T16:31Z",
    "comment": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes."
   },
@@ -872,25 +872,36 @@
   },
   {
    "team": "SAS",
+   "player_id": "3064560",
+   "player": "Luke Kornet",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Personal",
+   "return_date": "2026-12-11",
+   "updated": "2026-12-09T05:33Z",
+   "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports."
+  },
+  {
+   "team": "SAS",
+   "player_id": "4395723",
+   "player": "Keldon Johnson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hamstring",
+   "return_date": "2026-12-11",
+   "updated": "2026-12-09T05:03Z",
+   "comment": "Johnson (hamstring) won't return to Tuesday's game against Memphis, Michael C. Wright of ESPN.com reports. He'll finish with six points (2-8 FG, 0-2 3Pt, 2-2 FT), two rebounds, one assist and one steal in 16 minutes."
+  },
+  {
+   "team": "SAS",
    "player_id": "5037871",
    "player": "Dylan Harper",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Ankle",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-11",
    "updated": "2026-12-09T03:43Z",
    "comment": "Harper (ankle) will not return to Tuesday's game against the Grizzlies, Vanessa Richardson of ESPN reports. He'll finish with five points (2-3 FG, 0-1 3Pt, 1-1 FT), one rebound and one steal in eight minutes."
-  },
-  {
-   "team": "SAS",
-   "player_id": "3064560",
-   "player": "Luke Kornet",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Personal",
-   "return_date": "2026-12-11",
-   "updated": "2026-12-08T18:19Z",
-   "comment": "Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports."
   },
   {
    "team": "SAS",
@@ -899,7 +910,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Calf Strain",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-11",
    "updated": "2026-12-07T22:59Z",
    "comment": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports."
   },
