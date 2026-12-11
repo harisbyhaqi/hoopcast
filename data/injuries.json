@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:00:44-0500",
+ "generated": "2026-12-11T02:00:34-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -115,22 +115,22 @@
    "team": "CLE",
    "player_id": "5041951",
    "player": "Meleek Thomas",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-12-12",
-   "updated": "2026-12-10T23:15Z",
+   "updated": "2026-12-11T04:14Z",
    "comment": "Thomas (illness) has been ruled out for Thursday's game against the Heat, Chris Fedor of The Cleveland Plain Dealer reports."
   },
   {
    "team": "CLE",
    "player_id": "4701233",
    "player": "Craig Porter Jr.",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-12-12",
-   "updated": "2026-12-09T22:09Z",
+   "updated": "2026-12-11T04:14Z",
    "comment": "Porter has been ruled out for Thursday's game in Miami due to an illness."
   },
   {
@@ -256,13 +256,24 @@
   },
   {
    "team": "GSW",
+   "player_id": "4066436",
+   "player": "De'Anthony Melton",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Back Spasms",
+   "return_date": "2026-12-12",
+   "updated": "2026-12-11T05:54Z",
+   "comment": "Melton isn't available for Thursday's game against Denver due to back spasms, Luca Evans of the San Francisco Chronicle reports."
+  },
+  {
+   "team": "GSW",
    "player_id": "6589",
    "player": "Draymond Green",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Neck Not Specified",
    "return_date": "2026-12-12",
-   "updated": "2026-12-11T03:19Z",
+   "updated": "2026-12-11T05:54Z",
    "comment": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury."
   },
   {
@@ -357,11 +368,11 @@
    "team": "LAL",
    "player_id": "3945274",
    "player": "Luka Doncic",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Calf Bruise",
    "return_date": "2026-12-14",
-   "updated": "2026-12-10T01:16Z",
+   "updated": "2026-12-11T05:55Z",
    "comment": "Doncic (calf) has been ruled out for Thursday's game against the Jazz."
   },
   {
@@ -423,11 +434,11 @@
    "team": "MIL",
    "player_id": "4277843",
    "player": "Gary Trent Jr.",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Groin",
    "return_date": "2026-12-12",
-   "updated": "2026-12-10T20:48Z",
+   "updated": "2026-12-11T04:19Z",
    "comment": "Trent (adductor) is out for Thursday's game against Toronto."
   },
   {
@@ -445,11 +456,11 @@
    "team": "MIN",
    "player_id": "5279133",
    "player": "Joan Beringer",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Knee Soreness",
    "return_date": "2026-12-12",
-   "updated": "2026-12-10T19:51Z",
+   "updated": "2026-12-11T05:53Z",
    "comment": "Beringer (knee) is listed as out for Thursday's game against the Kings."
   },
   {
@@ -624,9 +635,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Surgery",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-05T17:16Z",
-   "comment": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland."
+   "return_date": "2027-01-01",
+   "updated": "2026-12-11T04:48Z",
+   "comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
   },
   {
    "team": "ORL",
@@ -698,11 +709,11 @@
    "team": "PHX",
    "player_id": "3913174",
    "player": "Luke Kennard",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-11T03:27Z",
+   "updated": "2026-12-11T06:03Z",
    "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports."
   },
   {
@@ -720,11 +731,11 @@
    "team": "POR",
    "player_id": "3995",
    "player": "Jrue Holiday",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Shoulder Soreness",
    "return_date": "2026-12-12",
-   "updated": "2026-12-09T22:59Z",
+   "updated": "2026-12-11T04:17Z",
    "comment": "Holiday (shoulder) is out for Thursday's game in Dallas."
   },
   {
@@ -856,8 +867,8 @@
    "status_raw": "Out",
    "injury": "Knee Inflammation",
    "return_date": "2026-12-22",
-   "updated": "2026-12-09T19:14Z",
-   "comment": "Leonard (knee) was assigned to G League's Raptors 905 on Wednesday, Josh Lewenberg of TSN.ca reports."
+   "updated": "2026-12-11T04:28Z",
+   "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports."
   },
   {
    "team": "TOR",
