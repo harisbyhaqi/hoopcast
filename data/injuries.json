@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:15:42-0500",
+ "generated": "2026-12-10T23:00:44-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -201,6 +201,28 @@
   },
   {
    "team": "DET",
+   "player_id": "4278562",
+   "player": "Paul Reed",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-11T03:25Z",
+   "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers."
+  },
+  {
+   "team": "DET",
+   "player_id": "2596112",
+   "player": "Javonte Green",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Groin Strain",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-11T03:25Z",
+   "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers."
+  },
+  {
+   "team": "DET",
    "player_id": "4432166",
    "player": "Cade Cunningham",
    "status": "out",
@@ -223,28 +245,6 @@
   },
   {
    "team": "DET",
-   "player_id": "2596112",
-   "player": "Javonte Green",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Groin Strain",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-09T22:19Z",
-   "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers."
-  },
-  {
-   "team": "DET",
-   "player_id": "4278562",
-   "player": "Paul Reed",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-09T22:14Z",
-   "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers."
-  },
-  {
-   "team": "DET",
    "player_id": "2990962",
    "player": "Taurean Prince",
    "status": "out",
@@ -253,6 +253,17 @@
    "return_date": "2026-12-27",
    "updated": "2026-11-24T18:33Z",
    "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
+  },
+  {
+   "team": "GSW",
+   "player_id": "6589",
+   "player": "Draymond Green",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Neck Not Specified",
+   "return_date": "2026-12-12",
+   "updated": "2026-12-11T03:19Z",
+   "comment": "Green has been ruled out for Thursday's game against the Nuggets due to a neck injury."
   },
   {
    "team": "GSW",
@@ -286,17 +297,6 @@
    "return_date": "2027-01-02",
    "updated": "2026-11-06T21:26Z",
    "comment": "Porzingis announced on his social media that he's stepping away from basketball."
-  },
-  {
-   "team": "IND",
-   "player_id": "5157066",
-   "player": "Johnny Furphy",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-10T16:43Z",
-   "comment": "Furphy (reconditioning) is out for Thursday's game against the Wizards."
   },
   {
    "team": "IND",
@@ -702,7 +702,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-11T03:01Z",
+   "updated": "2026-12-11T03:27Z",
    "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports."
   },
   {
