@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T20:45:35-0500",
+ "generated": "2026-12-10T21:45:40-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -55,6 +55,17 @@
    "return_date": "2027-07-01",
    "updated": "2026-09-21T19:50Z",
    "comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
+  },
+  {
+   "team": "BKN",
+   "player_id": "4702670",
+   "player": "Grant Nelson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-11T02:40Z",
+   "comment": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes."
   },
   {
    "team": "BKN",
@@ -316,9 +327,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Toe Soreness",
-   "return_date": "2026-12-10",
-   "updated": "2026-12-10T01:26Z",
-   "comment": "Niederhauser (toe) is questionable for Thursday's game against the Rockets."
+   "return_date": "2026-12-13",
+   "updated": "2026-12-11T01:50Z",
+   "comment": "Niederhauser (toe) has been ruled out for Thursday's game against the Rockets, Tomer Azarly of ClutchPoints.com reports."
   },
   {
    "team": "LAC",
@@ -691,7 +702,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-11T01:33Z",
+   "updated": "2026-12-11T02:39Z",
    "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports."
   },
   {
