@@ -1,5 +1,19 @@
 [
  {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Gary Payton II",
+  "from": "day-to-day",
+  "time": "2026-12-10T20:45:35-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "UTA",
+  "player": "Lauri Markkanen",
+  "from": "out",
+  "time": "2026-12-10T20:45:35-0500"
+ },
+ {
   "kind": "status_change",
   "team": "PHX",
   "player": "Luke Kennard",
@@ -8063,23 +8077,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Personal",
-  "time": "2026-11-14T19:45:53-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "LAL",
-  "player": "Adou Thiero",
-  "to": "day-to-day",
-  "injury": "Ankle Sprain",
-  "time": "2026-11-14T19:45:53-0500"
- },
- {
-  "kind": "status_change",
-  "team": "LAL",
-  "player": "Austin Reaves",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Heel Bruise",
   "time": "2026-11-14T19:45:53-0500"
  }
 ]

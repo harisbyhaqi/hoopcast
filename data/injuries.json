@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:45:38-0500",
+ "generated": "2026-12-10T20:45:35-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -245,14 +245,25 @@
   },
   {
    "team": "GSW",
-   "player_id": "3134903",
-   "player": "Gary Payton II",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-10",
-   "updated": "2026-12-09T21:32Z",
-   "comment": "Payton (knee) is questionable for Thursday's game against the Nuggets."
+   "player_id": "4432171",
+   "player": "Moses Moody",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Surgery",
+   "return_date": "2027-01-15",
+   "updated": "2026-12-11T01:09Z",
+   "comment": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
+  },
+  {
+   "team": "GSW",
+   "player_id": "6430",
+   "player": "Jimmy Butler III",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Surgery",
+   "return_date": "2027-01-15",
+   "updated": "2026-12-11T01:02Z",
+   "comment": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
   },
   {
    "team": "GSW",
@@ -264,28 +275,6 @@
    "return_date": "2027-01-02",
    "updated": "2026-11-06T21:26Z",
    "comment": "Porzingis announced on his social media that he's stepping away from basketball."
-  },
-  {
-   "team": "GSW",
-   "player_id": "4432171",
-   "player": "Moses Moody",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee Surgery",
-   "return_date": "2026-12-30",
-   "updated": "2026-10-16T16:14Z",
-   "comment": "Moody (knee) is progressing toward a potential return between December and January after rupturing his left patellar tendon in March, Anthony Slater of ESPN reports."
-  },
-  {
-   "team": "GSW",
-   "player_id": "6430",
-   "player": "Jimmy Butler III",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee Surgery",
-   "return_date": "2027-01-02",
-   "updated": "2026-10-16T16:11Z",
-   "comment": "Butler (knee) could return sometime between January and February as he continues recovering from a torn right ACL, Anthony Slater of ESPN reports."
   },
   {
    "team": "IND",
@@ -702,7 +691,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-11T00:19Z",
+   "updated": "2026-12-11T01:33Z",
    "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports."
   },
   {
@@ -869,17 +858,6 @@
    "return_date": "2026-12-22",
    "updated": "2026-12-07T15:38Z",
    "comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports."
-  },
-  {
-   "team": "UTA",
-   "player_id": "4066336",
-   "player": "Lauri Markkanen",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hand Fracture",
-   "return_date": "2026-12-10",
-   "updated": "2026-12-10T01:57Z",
-   "comment": "Markkanen (hand) is listed as questionable for Thursday's game against the Lakers."
   },
   {
    "team": "UTA",
