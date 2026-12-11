@@ -1,526 +1,526 @@
 player,team,dpm,o_dpm,d_dpm,mpg,games,season
-Victor Wembanyama,San Antonio Spurs,7.05926,4.57935,2.47991,33.6092,23,2027
-Nikola Jokic,Denver Nuggets,6.89903,4.54605,2.35298,36.1221,21,2027
-Shai Gilgeous-Alexander,Oklahoma City Thunder,5.97255,5.49006,0.482487,36.6693,22,2027
-Luka Doncic,Los Angeles Lakers,5.69976,5.40624,0.293522,36.9618,21,2027
-Kawhi Leonard,Toronto Raptors,5.55949,4.63363,0.925863,21.559,2,2027
+Victor Wembanyama,San Antonio Spurs,7.05926,4.57935,2.47991,34.1307,23,2027
+Nikola Jokic,Denver Nuggets,6.93279,4.52468,2.4081,36.022,22,2027
+Shai Gilgeous-Alexander,Oklahoma City Thunder,6.19136,5.61031,0.581053,35.3757,23,2027
+Luka Doncic,Los Angeles Lakers,5.69976,5.40624,0.293522,36.1488,21,2027
+Kawhi Leonard,Toronto Raptors,5.54795,4.63583,0.912121,21.4926,2,2027
 Jayson Tatum,Boston Celtics,5.48074,5.32247,0.158271,35.5845,22,2027
-Anthony Edwards,Minnesota Timberwolves,5.25762,5.28418,-0.0265563,30.2838,4,2027
-Cade Cunningham,Detroit Pistons,4.12242,3.87049,0.251925,31.3424,15,2027
-Karl-Anthony Towns,New York Knicks,4.01904,2.50566,1.51338,33.8864,21,2027
-Giannis Antetokounmpo,Miami Heat,4.01206,2.38997,1.62209,30.9014,20,2027
-Jamal Murray,Denver Nuggets,3.62613,3.86841,-0.242282,36.0291,20,2027
-Chet Holmgren,Oklahoma City Thunder,3.62306,1.09176,2.5313,25.2129,3,2027
-Joel Embiid,Philadelphia 76ers,3.53366,2.10354,1.43011,33.3239,17,2027
-Tyrese Haliburton,Indiana Pacers,3.34132,3.2651,0.0762194,26.8524,6,2027
-Donovan Mitchell,Cleveland Cavaliers,3.34082,4.1693,-0.828486,35.3275,22,2027
-OG Anunoby,New York Knicks,3.30598,1.42904,1.87694,31.6951,18,2027
-LaMelo Ball,Minnesota Timberwolves,3.26442,2.63893,0.625491,28.563,19,2027
-Bam Adebayo,Miami Heat,3.1588,2.14705,1.01175,33.9462,22,2027
-Kevin Durant,Houston Rockets,3.14527,2.96896,0.176317,32.9798,23,2027
-Scottie Barnes,Toronto Raptors,3.11577,1.80228,1.31349,36.5951,16,2027
-Alex Caruso,Oklahoma City Thunder,3.01538,0.47576,2.53962,27.6739,17,2027
-Jalen Brunson,New York Knicks,2.93611,4.00231,-1.0662,36.3608,23,2027
-Stephen Curry,Golden State Warriors,2.83767,4.45809,-1.62042,30.3509,11,2027
-Paul Reed,Detroit Pistons,2.77346,0.531511,2.24195,21.0162,21,2027
-Rudy Gobert,Minnesota Timberwolves,2.73035,-1.439,4.16935,30.329,22,2027
-De'Aaron Fox,San Antonio Spurs,2.70409,2.16972,0.534365,30.8953,22,2027
+Anthony Edwards,Minnesota Timberwolves,5.25762,5.28418,-0.0265563,29.564,4,2027
+Giannis Antetokounmpo,Miami Heat,4.28441,2.50365,1.78076,32.127,21,2027
+Cade Cunningham,Detroit Pistons,4.11393,3.87018,0.243752,30.7035,15,2027
+Karl-Anthony Towns,New York Knicks,4.01518,2.63758,1.37761,34.3624,22,2027
+Chet Holmgren,Oklahoma City Thunder,3.70662,1.15188,2.55474,25.2489,3,2027
+Jamal Murray,Denver Nuggets,3.41711,3.86922,-0.45211,35.9878,21,2027
+Donovan Mitchell,Cleveland Cavaliers,3.38823,4.18661,-0.79838,34.322,23,2027
+LaMelo Ball,Minnesota Timberwolves,3.34922,2.58093,0.768292,27.2211,19,2027
+Tyrese Haliburton,Indiana Pacers,3.3486,3.02476,0.323841,27.2475,7,2027
+Bam Adebayo,Miami Heat,3.32185,2.20858,1.11327,32.6415,23,2027
+OG Anunoby,New York Knicks,3.31183,1.42789,1.88394,30.7634,18,2027
+Scottie Barnes,Toronto Raptors,3.20419,1.91731,1.28688,36.4347,17,2027
+Kevin Durant,Houston Rockets,3.18524,3.01581,0.169424,32.5117,24,2027
+Joel Embiid,Philadelphia 76ers,3.15627,1.89574,1.26053,31.8898,18,2027
+Jalen Brunson,New York Knicks,2.87069,3.93383,-1.06314,36.5824,24,2027
+Alex Caruso,Oklahoma City Thunder,2.78908,0.334499,2.45458,27.3116,18,2027
+Stephen Curry,Golden State Warriors,2.77466,4.45882,-1.68415,29.7719,12,2027
+Paul Reed,Detroit Pistons,2.75436,0.503193,2.25116,17.5804,21,2027
+De'Aaron Fox,San Antonio Spurs,2.70409,2.16972,0.534365,32.3521,22,2027
 Paul George,Boston Celtics,2.66824,1.24167,1.42658,31.4619,20,2027
-Alperen Sengun,Houston Rockets,2.60515,1.79543,0.809721,34.0811,21,2027
-Deni Avdija,Portland Trail Blazers,2.49663,2.92587,-0.42924,34.5388,21,2027
-Aaron Gordon,Denver Nuggets,2.49589,1.97004,0.525847,29.1355,20,2027
-Robert Williams III,Portland Trail Blazers,2.48981,0.675058,1.81475,17.1939,17,2027
-Jarrett Allen,Cleveland Cavaliers,2.47425,0.845005,1.62925,30.0431,20,2027
-Ty Jerome,Memphis Grizzlies,2.41736,2.96984,-0.552482,27.0266,19,2027
+Robert Williams III,Portland Trail Blazers,2.63125,0.677309,1.95394,17.4765,18,2027
+Alperen Sengun,Houston Rockets,2.59481,1.76519,0.829619,33.2793,22,2027
+Deni Avdija,Portland Trail Blazers,2.56605,2.93412,-0.368071,33.7907,22,2027
+Rudy Gobert,Minnesota Timberwolves,2.56377,-1.6589,4.22267,31.2063,23,2027
+Jarrett Allen,Cleveland Cavaliers,2.48319,0.795672,1.68752,28.5178,21,2027
+Ty Jerome,Memphis Grizzlies,2.41736,2.96984,-0.552482,27.0276,19,2027
+Anthony Davis,Washington Wizards,2.4037,0.978188,1.42551,35.844,21,2027
 Derrick White,Boston Celtics,2.39007,1.48946,0.900608,31.4304,23,2027
-Anthony Davis,Washington Wizards,2.37867,1.07076,1.30791,35.7193,20,2027
-Kyrie Irving,Dallas Mavericks,2.33525,3.02666,-0.691408,32.9618,18,2027
-Franz Wagner,Orlando Magic,2.24889,2.44612,-0.197228,36.2007,21,2027
-Evan Mobley,Cleveland Cavaliers,2.22078,1.10926,1.11152,26.0598,12,2027
-Isaiah Hartenstein,Oklahoma City Thunder,2.17551,-0.681143,2.85665,28.3101,23,2027
-Jakob Poeltl,Toronto Raptors,2.12175,0.0439142,2.07783,27.8243,20,2027
-Cason Wallace,Oklahoma City Thunder,2.07158,0.480678,1.59091,15.0855,3,2027
-Day'Ron Sharpe,Brooklyn Nets,2.03592,0.491289,1.54463,27.4153,22,2027
+Kyrie Irving,Dallas Mavericks,2.39001,2.99171,-0.601708,33.0052,19,2027
+Aaron Gordon,Denver Nuggets,2.35488,1.92217,0.432713,27.227,21,2027
+Franz Wagner,Orlando Magic,2.23229,2.37403,-0.14174,36.4675,22,2027
+Isaiah Hartenstein,Oklahoma City Thunder,2.19248,-0.750311,2.94279,28.047,24,2027
+Walker Kessler,Los Angeles Lakers,2.10478,0.628364,1.47642,32.1212,23,2027
+Cason Wallace,Oklahoma City Thunder,2.07158,0.480678,1.59091,14.8858,3,2027
 Neemias Queta,Boston Celtics,2.03043,-0.294117,2.32454,24.3747,23,2027
-Jalen Duren,Detroit Pistons,1.96672,1.25923,0.707498,21.9381,2,2027
-Walker Kessler,Los Angeles Lakers,1.96176,0.615712,1.34605,32.7924,22,2027
-Dylan Harper,San Antonio Spurs,1.94571,2.23914,-0.293433,28.1721,20,2027
-Austin Reaves,Los Angeles Lakers,1.92217,3.07021,-1.14804,36.8281,17,2027
-Tyrese Maxey,Philadelphia 76ers,1.89773,2.58625,-0.688514,36.1792,23,2027
+Jakob Poeltl,Toronto Raptors,1.9906,-0.102123,2.09272,26.5358,21,2027
+Jalen Duren,Detroit Pistons,1.96419,1.25886,0.705332,20.317,2,2027
+Dylan Harper,San Antonio Spurs,1.94571,2.23914,-0.293433,30.35,20,2027
+Day'Ron Sharpe,Brooklyn Nets,1.89183,0.312386,1.57945,28.6746,23,2027
+Evan Mobley,Cleveland Cavaliers,1.87637,0.790049,1.08633,29.9407,13,2027
 Onyeka Okongwu,Atlanta Hawks,1.79744,0.49651,1.30093,32.6627,23,2027
-Jaylen Brown,Philadelphia 76ers,1.79678,2.68482,-0.888032,28.2272,16,2027
-Donovan Clingan,Portland Trail Blazers,1.75056,-0.426315,2.17687,29.6616,23,2027
-Amen Thompson,Houston Rockets,1.73433,1.38882,0.345509,33.0221,22,2027
+Jaylen Brown,Philadelphia 76ers,1.79678,2.68482,-0.888032,28.0959,16,2027
+Austin Reaves,Los Angeles Lakers,1.76718,2.97916,-1.21198,35.7801,18,2027
+Donovan Clingan,Portland Trail Blazers,1.76415,-0.385574,2.14973,29.3938,24,2027
 Luka Garza,Boston Celtics,1.72765,1.26507,0.462584,6.53358,23,2027
-LeBron James,Philadelphia 76ers,1.67679,1.74539,-0.0685959,34.0066,18,2027
-Jalen Williams,Oklahoma City Thunder,1.64755,1.22581,0.421737,22.3392,3,2027
-Ja Morant,Portland Trail Blazers,1.63089,2.18623,-0.555339,31.6752,8,2027
-Kristaps Porzingis,Golden State Warriors,1.55607,0.280207,1.27586,16.0173,0,2027
-Stephon Castle,San Antonio Spurs,1.55531,1.44526,0.110047,33.169,24,2027
-Fred VanVleet,Houston Rockets,1.53116,1.06382,0.467344,28.3307,19,2027
-Michael Porter Jr.,Brooklyn Nets,1.52303,2.11253,-0.589497,34.5153,21,2027
-Julian Champagnie,San Antonio Spurs,1.49431,0.756006,0.738307,26.6403,25,2027
-Jimmy Butler,Golden State Warriors,1.4907,1.12107,0.36963,18.7,0,2027
-Ausar Thompson,Detroit Pistons,1.46465,-0.376894,1.84154,33.478,21,2027
-Devin Vassell,San Antonio Spurs,1.46139,0.667473,0.793916,32.0578,23,2027
-Donte DiVincenzo,Minnesota Timberwolves,1.45764,0.145652,1.31199,21.9319,0,2027
-James Harden,Cleveland Cavaliers,1.45317,2.37852,-0.925351,34.3968,21,2027
-Cooper Flagg,Dallas Mavericks,1.45089,1.71525,-0.264358,36.7335,21,2027
-Kon Knueppel,Charlotte Hornets,1.44961,2.24003,-0.790418,18.2766,1,2027
-Steven Adams,Houston Rockets,1.44673,-1.52979,2.97652,10.7288,8,2027
-Joan Beringer,Minnesota Timberwolves,1.44617,0.396803,1.04937,20.6733,24,2027
-Pascal Siakam,Indiana Pacers,1.39499,1.84049,-0.445493,32.0902,22,2027
-Tari Eason,Houston Rockets,1.38697,-0.328997,1.71596,21.4383,23,2027
+Tyrese Maxey,Philadelphia 76ers,1.71388,2.54529,-0.831402,35.5754,24,2027
+Fred VanVleet,Houston Rockets,1.66892,1.15508,0.513838,29.5116,20,2027
+Jalen Williams,Oklahoma City Thunder,1.6475,1.22576,0.421743,22.004,3,2027
+Tari Eason,Houston Rockets,1.60743,-0.219491,1.82693,21.8272,24,2027
+Cooper Flagg,Dallas Mavericks,1.59663,1.95914,-0.362508,36.7856,22,2027
+Steven Adams,Houston Rockets,1.5659,-1.46843,3.03433,12.8156,9,2027
+Stephon Castle,San Antonio Spurs,1.55531,1.44526,0.110047,35.1069,24,2027
+Kristaps Porzingis,Golden State Warriors,1.54449,0.26732,1.27717,16.1405,0,2027
+Ausar Thompson,Detroit Pistons,1.53522,-0.320754,1.85597,31.3247,22,2027
+Michael Porter Jr.,Brooklyn Nets,1.52564,2.10191,-0.576276,35.9785,22,2027
+LeBron James,Philadelphia 76ers,1.51914,1.66188,-0.142735,32.254,19,2027
+Amen Thompson,Houston Rockets,1.51001,1.23214,0.277869,32.307,23,2027
+Jimmy Butler,Golden State Warriors,1.50323,1.12169,0.381545,17.901,0,2027
+Julian Champagnie,San Antonio Spurs,1.49431,0.756006,0.738307,31.8898,25,2027
+Moussa Diabate,Charlotte Hornets,1.48339,0.281263,1.20212,30.5416,19,2027
+Donte DiVincenzo,Minnesota Timberwolves,1.46259,0.15116,1.31143,19.2303,0,2027
+Devin Vassell,San Antonio Spurs,1.46139,0.667473,0.793916,34.0179,23,2027
+James Harden,Cleveland Cavaliers,1.45803,2.32979,-0.871762,33.2737,22,2027
+Kon Knueppel,Charlotte Hornets,1.44961,2.24003,-0.790418,17.6244,1,2027
+Isaiah Joe,Detroit Pistons,1.42954,1.73104,-0.301502,30.819,13,2027
+Devin Booker,Phoenix Suns,1.41499,2.88827,-1.47328,35.6658,23,2027
 Payton Pritchard,Boston Celtics,1.38268,2.40722,-1.02454,29.4778,24,2027
-Devin Booker,Phoenix Suns,1.36421,2.84244,-1.47823,35.5469,22,2027
-Moussa Diabate,Charlotte Hornets,1.35373,0.114983,1.23874,29.16,18,2027
-Dereck Lively II,Dallas Mavericks,1.32897,-0.147034,1.476,8.61184,0,2027
-Derrick Jones Jr.,Los Angeles Clippers,1.29774,-0.119791,1.41753,27.6879,21,2027
-Zion Williamson,New Orleans Pelicans,1.26621,1.90007,-0.633853,31.3535,21,2027
-Justin Champagnie,Washington Wizards,1.23847,0.912028,0.326441,12.0883,4,2027
-Matisse Thybulle,Los Angeles Lakers,1.22454,-0.815776,2.04032,25.6589,23,2027
+Joan Beringer,Minnesota Timberwolves,1.37401,0.394584,0.979422,16.6558,24,2027
+Pascal Siakam,Indiana Pacers,1.34644,1.83802,-0.491584,31.6369,23,2027
+Ja Morant,Portland Trail Blazers,1.30221,2.04917,-0.746955,31.6024,9,2027
+Dereck Lively II,Dallas Mavericks,1.2954,-0.148109,1.44351,8.68506,0,2027
+Ajay Mitchell,Oklahoma City Thunder,1.23732,1.41926,-0.181943,31.699,22,2027
+Gui Santos,Golden State Warriors,1.23458,0.754332,0.48025,23.583,20,2027
+Justin Champagnie,Washington Wizards,1.23287,0.911847,0.321021,12.0476,4,2027
+Oscar Tshiebwe,Houston Rockets,1.23143,0.821762,0.409668,4.06291,12,2027
+Matisse Thybulle,Los Angeles Lakers,1.22666,-0.785277,2.01194,24.6982,24,2027
+Derrick Jones Jr.,Los Angeles Clippers,1.2131,-0.113171,1.32627,27.0678,22,2027
 Mitchell Robinson,Boston Celtics,1.21304,-0.389006,1.60205,19.7117,18,2027
-Wendell Carter Jr.,Orlando Magic,1.20402,-0.690016,1.89403,31.263,21,2027
-Oscar Tshiebwe,Houston Rockets,1.19195,0.77404,0.417911,3.43739,12,2027
-Paolo Banchero,Orlando Magic,1.19147,1.54843,-0.356966,29.7634,2,2027
-Damian Lillard,Portland Trail Blazers,1.18444,2.60228,-1.41785,26.0113,18,2027
-Isaiah Joe,Detroit Pistons,1.17454,1.57783,-0.403295,32.9962,12,2027
-Miles McBride,New York Knicks,1.14516,0.600635,0.544526,18.6503,20,2027
-Immanuel Quickley,Toronto Raptors,1.14322,1.5145,-0.371278,32.9184,19,2027
+Paolo Banchero,Orlando Magic,1.19245,1.54831,-0.355856,29.6018,2,2027
+Zion Williamson,New Orleans Pelicans,1.17926,1.91895,-0.739694,32.8578,22,2027
+Damian Lillard,Portland Trail Blazers,1.1552,2.60721,-1.45201,26.0239,18,2027
 Nickeil Alexander-Walker,Atlanta Hawks,1.13708,1.32562,-0.188537,33.109,23,2027
-Ryan Kalkbrenner,Charlotte Hornets,1.12436,-0.130313,1.25467,13.9577,20,2027
-Gui Santos,Golden State Warriors,1.1191,0.642135,0.476964,21.4921,19,2027
-Lauri Markkanen,Utah Jazz,1.1166,1.61975,-0.503152,24.6287,8,2027
-Jaden McDaniels,Minnesota Timberwolves,1.11523,-0.192197,1.30743,33.6929,23,2027
-Collin Gillespie,Phoenix Suns,1.1052,0.815564,0.289633,27.0962,22,2027
-Grant Williams,Charlotte Hornets,1.08264,0.369632,0.713012,19.8065,8,2027
-Moses Moody,Golden State Warriors,1.06657,0.793187,0.27338,20.8369,0,2027
-Clint Capela,Houston Rockets,1.06614,-2.03047,3.09661,4.38075,8,2027
-Christian Braun,Denver Nuggets,1.06413,0.884771,0.179357,33.0493,20,2027
+Goga Bitadze,Orlando Magic,1.137,-0.789827,1.92683,23.1483,20,2027
+Immanuel Quickley,Toronto Raptors,1.13064,1.53294,-0.402293,32.9489,20,2027
+Wendell Carter Jr.,Orlando Magic,1.09063,-0.773881,1.86451,30.8978,22,2027
+Clint Capela,Houston Rockets,1.08644,-2.0303,3.11674,4.34824,9,2027
+Jonathan Isaac,Orlando Magic,1.06915,-1.72075,2.7899,7.01802,0,2027
+Moses Moody,Golden State Warriors,1.06766,0.791967,0.275693,20.4808,0,2027
 Mouhamed Gueye,Atlanta Hawks,1.06343,-1.03709,2.10053,8.722,0,2027
-Jonathan Isaac,Orlando Magic,1.05641,-1.73532,2.79173,6.60742,0,2027
-Jalen Suggs,Orlando Magic,1.04735,-0.398373,1.44572,27.7535,13,2027
-Nah'Shon Hyland,Minnesota Timberwolves,1.01452,1.55148,-0.536955,25.7709,24,2027
-Marcus Smart,Houston Rockets,1.00542,-0.350121,1.35554,21.9996,17,2027
-Ajay Mitchell,Oklahoma City Thunder,1.004,1.15396,-0.149961,32.8169,21,2027
+Collin Gillespie,Phoenix Suns,1.0573,0.71104,0.346259,29.3524,23,2027
+Desmond Bane,Orlando Magic,1.03746,1.26989,-0.232422,34.2372,21,2027
+Lauri Markkanen,Utah Jazz,1.02553,1.52108,-0.495552,30.5514,9,2027
+Nah'Shon Hyland,Minnesota Timberwolves,1.02325,1.54501,-0.521762,23.6766,25,2027
+Marcus Smart,Houston Rockets,1.02238,-0.365086,1.38747,21.2433,18,2027
+Jalen Suggs,Orlando Magic,1.01813,-0.375673,1.3938,26.6006,14,2027
 Dyson Daniels,Atlanta Hawks,1.00081,-0.562582,1.56339,34.324,23,2027
-Desmond Bane,Orlando Magic,0.982852,1.18645,-0.203603,34.2956,20,2027
+Reed Sheppard,Houston Rockets,1.00063,0.675986,0.324648,20.4024,21,2027
+Grant Williams,Charlotte Hornets,0.983356,0.422033,0.561323,20.0703,9,2027
+Christian Braun,Denver Nuggets,0.970964,0.910399,0.0605649,32.6261,21,2027
 Sam Hauser,Boston Celtics,0.968696,0.897351,0.0713455,18.3696,24,2027
-Jalen Smith,Chicago Bulls,0.967865,0.681922,0.285943,25.6607,19,2027
-Goga Bitadze,Orlando Magic,0.935937,-0.818616,1.75455,24.06,19,2027
-Reed Sheppard,Houston Rockets,0.919916,0.586064,0.333852,20.9576,20,2027
-Jrue Holiday,Portland Trail Blazers,0.901257,1.14713,-0.245877,26.7196,22,2027
-Josh Minott,Brooklyn Nets,0.890722,0.015662,0.87506,4.59602,13,2027
-Oso Ighodaro,Phoenix Suns,0.877592,-1.27712,2.15471,20.7639,20,2027
-Davion Mitchell,Miami Heat,0.876636,0.910271,-0.0336355,35.4689,22,2027
-RJ Barrett,Toronto Raptors,0.871967,1.65625,-0.784284,28.2019,14,2027
-Jaren Jackson Jr.,Utah Jazz,0.858788,0.0993981,0.75939,19.1633,4,2027
-Tristan da Silva,Orlando Magic,0.851625,0.916771,-0.065146,28.3269,19,2027
-Javonte Green,Detroit Pistons,0.830293,-0.856696,1.68699,15.7461,22,2027
-Ivica Zubac,Indiana Pacers,0.823136,-0.163588,0.986724,25.1772,18,2027
-Cedric Coward,Memphis Grizzlies,0.815962,1.13659,-0.320631,30.9482,24,2027
-Sandro Mamukelashvili,Los Angeles Lakers,0.806886,0.523729,0.283157,22.1713,23,2027
-Zach Edey,Memphis Grizzlies,0.800936,-0.963246,1.76418,20.1392,19,2027
-Toumani Camara,Portland Trail Blazers,0.795124,0.04369,0.751434,34.131,23,2027
-Kris Murray,Memphis Grizzlies,0.793615,-0.82538,1.61899,24.3604,21,2027
-Darius Garland,Los Angeles Clippers,0.791806,2.52765,-1.73585,32.2933,22,2027
-Cameron Johnson,Denver Nuggets,0.766018,0.919572,-0.153555,29.0999,18,2027
+Jalen Smith,Chicago Bulls,0.961458,0.675554,0.285904,25.4016,20,2027
+Miles McBride,New York Knicks,0.943494,0.515524,0.42797,22.5407,21,2027
+Jaden McDaniels,Minnesota Timberwolves,0.937411,-0.287154,1.22457,35.6473,24,2027
+Toumani Camara,Portland Trail Blazers,0.915942,0.0550075,0.860934,32.7759,24,2027
+RJ Barrett,Toronto Raptors,0.901939,1.7037,-0.801764,31.1583,15,2027
+Jrue Holiday,Portland Trail Blazers,0.893101,1.14828,-0.255174,26.117,22,2027
+Jaren Jackson Jr.,Utah Jazz,0.858788,0.0993981,0.75939,17.1687,4,2027
+Josh Minott,Brooklyn Nets,0.832753,-0.0494382,0.882191,2.73112,14,2027
+Ivica Zubac,Indiana Pacers,0.831289,-0.200266,1.03156,26.6199,19,2027
+Javonte Green,Detroit Pistons,0.830293,-0.856696,1.68699,12.8117,22,2027
+Cedric Coward,Memphis Grizzlies,0.815962,1.13659,-0.320631,30.9503,24,2027
+Zach Edey,Memphis Grizzlies,0.800936,-0.963246,1.76418,20.1076,19,2027
+Darius Garland,Los Angeles Clippers,0.798254,2.52129,-1.72303,32.5334,23,2027
+Cameron Johnson,Denver Nuggets,0.79692,1.06062,-0.263696,27.2791,19,2027
+Kris Murray,Memphis Grizzlies,0.793615,-0.82538,1.61899,24.3621,21,2027
+Ryan Kalkbrenner,Charlotte Hornets,0.790596,-0.467721,1.25832,14.4888,21,2027
+Sandro Mamukelashvili,Los Angeles Lakers,0.781535,0.54186,0.239675,19.1746,24,2027
 Jalen Johnson,Atlanta Hawks,0.761397,1.07663,-0.315231,35.7079,20,2027
-Jabari Smith Jr.,Houston Rockets,0.718813,0.486183,0.23263,31.693,23,2027
+Oso Ighodaro,Phoenix Suns,0.76073,-1.28814,2.04887,21.1595,21,2027
+Davion Mitchell,Miami Heat,0.742766,0.864558,-0.121793,33.6956,23,2027
+Tristan da Silva,Orlando Magic,0.734458,0.830077,-0.0956188,27.8953,20,2027
+Landry Shamet,New York Knicks,0.728433,0.377382,0.351051,32.7385,24,2027
+Jabari Smith Jr.,Houston Rockets,0.694386,0.426574,0.267811,31.7474,24,2027
 CJ McCollum,Atlanta Hawks,0.678863,0.828227,-0.149365,20.1543,14,2027
-Anthony Black,Orlando Magic,0.641975,-0.662852,1.30483,29.3537,17,2027
-Jaylin Williams,Oklahoma City Thunder,0.637173,-0.350458,0.987631,11.401,9,2027
-Kris Dunn,Los Angeles Clippers,0.618481,-0.622101,1.24058,22.1459,22,2027
-Jarred Vanderbilt,Los Angeles Lakers,0.611054,-1.34878,1.95984,12.129,18,2027
-Caleb Wilson,Chicago Bulls,0.597125,0.446391,0.150734,19.8995,10,2027
-Brandin Podziemski,Golden State Warriors,0.587924,0.583708,0.00421631,33.2387,20,2027
-Duncan Robinson,Detroit Pistons,0.586076,0.87967,-0.293594,31.4237,15,2027
+Kris Dunn,Los Angeles Clippers,0.66078,-0.654367,1.31515,20.8363,23,2027
+Jaylin Williams,Oklahoma City Thunder,0.637173,-0.350458,0.987631,11.3417,9,2027
+Josh Hart,New York Knicks,0.631085,-0.474043,1.10513,31.5899,19,2027
+Brandin Podziemski,Golden State Warriors,0.629662,0.628478,0.00118465,33.3656,21,2027
+Coby White,Charlotte Hornets,0.62572,2.1786,-1.55288,30.6513,15,2027
+Jarred Vanderbilt,Los Angeles Lakers,0.603374,-1.3574,1.96077,7.49861,18,2027
+Brandon Ingram,Los Angeles Clippers,0.588671,0.554794,0.0338765,32.5652,7,2027
 Aaron Wiggins,Atlanta Hawks,0.584808,0.477234,0.107574,27.7065,23,2027
-Landry Shamet,New York Knicks,0.579532,0.210288,0.369243,28.2878,23,2027
-Coby White,Charlotte Hornets,0.578576,2.04696,-1.46838,29.6324,14,2027
-Dean Wade,Philadelphia 76ers,0.576267,-0.316376,0.892643,18.85,15,2027
-Brandon Ingram,Los Angeles Clippers,0.560347,0.479717,0.0806295,32.4913,6,2027
-Tristan Vukcevic,Washington Wizards,0.532322,0.189213,0.343109,10.7888,0,2027
-Tobias Harris,San Antonio Spurs,0.526111,0.0459535,0.480157,21.1074,0,2027
-Herbert Jones,New Orleans Pelicans,0.509587,-0.824874,1.33446,22.1505,22,2027
-Jordan Goodwin,Phoenix Suns,0.479004,-0.174613,0.653617,19.5127,18,2027
-Javon Small,Memphis Grizzlies,0.442831,0.463851,-0.02102,13.31,17,2027
-Trae Young,Washington Wizards,0.436963,2.37896,-1.94199,33.0208,23,2027
-Trey Lyles,Minnesota Timberwolves,0.435645,-0.196032,0.631677,29.8151,24,2027
-Mikal Bridges,New York Knicks,0.430822,0.263173,0.167649,32.1449,23,2027
-Ryan Rollins,Milwaukee Bucks,0.423076,0.442386,-0.0193092,30.0388,22,2027
-Brandon Miller,Charlotte Hornets,0.406851,1.26063,-0.853778,32.2077,19,2027
-Isaiah Crawford,Houston Rockets,0.396899,0.547609,-0.15071,1.51728,14,2027
-VJ Edgecombe,Philadelphia 76ers,0.39131,0.265592,0.125718,34.7821,23,2027
-Trey Murphy III,New Orleans Pelicans,0.387458,1.2396,-0.852146,32.068,15,2027
-Quenton Jackson,Indiana Pacers,0.38275,0.0922854,0.290464,14.5989,21,2027
-Luke Kennard,Phoenix Suns,0.378293,1.27435,-0.89606,15.9919,21,2027
-Jake LaRavia,Los Angeles Lakers,0.365365,-1.36092,1.72628,26.5349,22,2027
-Kevin Porter Jr.,Orlando Magic,0.362354,-0.096145,0.458499,16.2428,2,2027
-Josh Hart,New York Knicks,0.357288,-0.635084,0.992372,33.0996,18,2027
-Collin Murray-Boyles,Toronto Raptors,0.325945,-0.597731,0.923676,19.9752,19,2027
-Daniel Gafford,Dallas Mavericks,0.315995,-0.565306,0.881302,27.4176,22,2027
-Cam Spencer,Memphis Grizzlies,0.309688,1.42231,-1.11262,31.3808,25,2027
-Tyler Herro,Milwaukee Bucks,0.30619,2.13468,-1.82849,32.9511,22,2027
+Trey Lyles,Minnesota Timberwolves,0.567451,-0.219602,0.787053,22.7438,25,2027
+Dean Wade,Philadelphia 76ers,0.554824,-0.316404,0.871228,18.1241,15,2027
+Tristan Vukcevic,Washington Wizards,0.536308,0.191926,0.344381,10.7951,0,2027
+Tobias Harris,San Antonio Spurs,0.526111,0.0459535,0.480157,24.0466,0,2027
+Mikal Bridges,New York Knicks,0.508717,0.359045,0.149672,31.9541,24,2027
+Herbert Jones,New Orleans Pelicans,0.493731,-0.79383,1.28756,24.9084,23,2027
+Kevin Porter Jr.,Orlando Magic,0.489716,0.048116,0.4416,18.8915,3,2027
+Duncan Robinson,Detroit Pistons,0.489411,0.800696,-0.311284,29.9206,16,2027
+Trae Young,Washington Wizards,0.483369,2.43977,-1.9564,33.1137,24,2027
+Jordan Goodwin,Phoenix Suns,0.444652,-0.205683,0.650335,22.3071,19,2027
+Javon Small,Memphis Grizzlies,0.442831,0.463851,-0.02102,13.3109,17,2027
+VJ Edgecombe,Philadelphia 76ers,0.427139,0.210116,0.217023,33.5249,24,2027
+Caleb Wilson,Chicago Bulls,0.421936,0.443299,-0.0213624,19.2953,10,2027
+Daniel Gafford,Dallas Mavericks,0.42187,-0.436692,0.858562,27.0652,23,2027
+Brandon Miller,Charlotte Hornets,0.410647,1.08872,-0.678075,32.0679,20,2027
+Isaiah Crawford,Houston Rockets,0.398876,0.544833,-0.145956,2.63135,15,2027
+Luke Kennard,Phoenix Suns,0.397297,1.27392,-0.876624,15.0639,21,2027
+Quenton Jackson,Indiana Pacers,0.396133,0.0923004,0.303832,14.7413,21,2027
+Jake LaRavia,Los Angeles Lakers,0.387159,-1.46304,1.8502,25.6033,23,2027
+Tyler Herro,Milwaukee Bucks,0.379811,2.191,-1.81119,33.8579,23,2027
+Trey Murphy III,New Orleans Pelicans,0.343903,1.2341,-0.890198,32.5452,16,2027
+Anthony Black,Orlando Magic,0.316304,-0.968544,1.28485,27.5326,18,2027
+Cam Spencer,Memphis Grizzlies,0.309688,1.42231,-1.11262,31.383,25,2027
 Hugo González,Boston Celtics,0.299938,-1.04841,1.34835,12.5919,24,2027
-Pelle Larsson,Miami Heat,0.218974,0.211064,0.00790994,28.5973,19,2027
-Keshad Johnson,Miami Heat,0.205492,-0.0959553,0.301447,2.64913,2,2027
-Isaiah Jackson,Los Angeles Clippers,0.195699,0.0795213,0.116178,16.4974,21,2027
-Norman Powell,Chicago Bulls,0.178927,1.26581,-1.08688,22.668,13,2027
-Jaxson Hayes,Utah Jazz,0.175231,-0.96522,1.14045,23.3221,20,2027
-Ayo Dosunmu,Minnesota Timberwolves,0.173647,0.164934,0.00871302,35.3949,24,2027
-Jay Huff,Indiana Pacers,0.167656,-0.886631,1.05429,5.24304,18,2027
-Bennett Stirtz,Oklahoma City Thunder,0.150668,0.926521,-0.775853,16.1483,23,2027
-Ziaire Williams,Los Angeles Lakers,0.140013,-0.0776464,0.21766,25.9101,20,2027
-Taylor Hendricks,Memphis Grizzlies,0.13969,0.15858,-0.0188904,22.8206,20,2027
-Grayson Allen,Charlotte Hornets,0.128627,0.579066,-0.45044,30.4959,17,2027
-Julius Randle,Brooklyn Nets,0.107651,1.11199,-1.00434,34.6355,22,2027
-Jordan Miller,Los Angeles Clippers,0.099007,0.516331,-0.417324,13.6613,0,2027
-Shaedon Sharpe,Portland Trail Blazers,0.0959591,1.19041,-1.09445,20.3353,0,2027
-Jalen Slawson,Indiana Pacers,0.0891871,-1.20207,1.29126,8.23787,20,2027
-Deandre Ayton,Washington Wizards,0.0762813,-1.09801,1.17429,10.0967,22,2027
-De'Anthony Melton,Golden State Warriors,0.0644383,-0.670496,0.734935,21.293,22,2027
-Dylan Cardwell,Sacramento Kings,0.0325463,-1.48253,1.51508,10.2633,15,2027
-Charles Bassey,Golden State Warriors,0.0289333,-0.322155,0.351088,17.5928,20,2027
-Cameron Boozer,Memphis Grizzlies,0.0275154,-0.233401,0.260917,23.494,16,2027
-Allen Graves,Toronto Raptors,0.0113661,-0.684532,0.695898,24.7572,22,2027
-Kyle Filipowski,Utah Jazz,-0.0168103,0.0902289,-0.107039,14.3938,17,2027
-DaRon Holmes II,Denver Nuggets,-0.021924,-0.184788,0.162864,2.30755,6,2027
-Cormac Ryan,Milwaukee Bucks,-0.024378,0.376933,-0.401311,3.42461,0,2027
-Josh Okogie,Utah Jazz,-0.0277734,-1.75049,1.72272,14.7894,23,2027
-Mark Williams,Phoenix Suns,-0.0356029,0.191899,-0.227502,16.6196,0,2027
+Collin Murray-Boyles,Toronto Raptors,0.24469,-0.638074,0.882764,21.425,20,2027
+Ryan Rollins,Milwaukee Bucks,0.241955,0.32061,-0.0786549,26.7673,23,2027
+Pelle Larsson,Miami Heat,0.199022,0.176341,0.0226815,26.5062,20,2027
+Julius Randle,Brooklyn Nets,0.181453,1.18146,-1.0,35.8843,23,2027
+Bennett Stirtz,Oklahoma City Thunder,0.175157,0.949416,-0.774258,18.495,24,2027
+Shaedon Sharpe,Portland Trail Blazers,0.159481,1.17599,-1.01651,17.9684,0,2027
+Jaxson Hayes,Utah Jazz,0.145312,-1.00314,1.14845,23.4322,21,2027
+Taylor Hendricks,Memphis Grizzlies,0.13969,0.15858,-0.0188904,22.8222,20,2027
+Dominick Barlow,Philadelphia 76ers,0.133158,-0.459447,0.592605,22.8982,7,2027
+Charles Bassey,Golden State Warriors,0.129713,-0.271785,0.401498,19.4104,21,2027
+Norman Powell,Chicago Bulls,0.126799,1.24954,-1.12274,28.9838,14,2027
+Kyle Filipowski,Utah Jazz,0.101082,0.117081,-0.0159986,9.32246,18,2027
+Isaiah Jackson,Los Angeles Clippers,0.099785,0.118271,-0.0184856,14.0133,22,2027
+Jordan Miller,Los Angeles Clippers,0.099007,0.516331,-0.417324,13.2957,0,2027
+Baba Miller,Los Angeles Clippers,0.0965215,-1.08536,1.18188,8.02633,18,2027
+Santi Aldama,Dallas Mavericks,0.093916,0.457546,-0.36363,18.1422,14,2027
+Ronald Holland II,Detroit Pistons,0.0840267,-1.30831,1.39234,17.8026,20,2027
+Jay Huff,Indiana Pacers,0.0837687,-0.878078,0.961846,11.3157,19,2027
+Deandre Ayton,Washington Wizards,0.0823257,-1.10342,1.18575,7.04171,22,2027
+Tolu Smith,Detroit Pistons,0.0727912,-0.76243,0.835221,13.6523,13,2027
+Dylan Cardwell,Sacramento Kings,0.0507405,-1.48173,1.53247,6.72167,15,2027
+De'Anthony Melton,Golden State Warriors,0.0426888,-0.695717,0.738405,19.4133,22,2027
+A.J. Green,Milwaukee Bucks,0.0373054,0.517327,-0.480022,15.6853,24,2027
+Keshad Johnson,Miami Heat,0.0348864,-0.453215,0.488102,3.25199,3,2027
+Cameron Boozer,Memphis Grizzlies,0.0275154,-0.233401,0.260917,23.4943,16,2027
+Norchad Omier,Cleveland Cavaliers,0.00969797,-0.582705,0.592403,9.40666,8,2027
+Mark Williams,Phoenix Suns,-0.00997359,0.19274,-0.202714,17.2771,0,2027
+Cormac Ryan,Milwaukee Bucks,-0.0104457,0.390082,-0.400528,3.41153,0,2027
+Grayson Allen,Charlotte Hornets,-0.017747,0.720415,-0.738162,31.2789,18,2027
+DaRon Holmes II,Denver Nuggets,-0.0221084,-0.185032,0.162924,1.98503,6,2027
+Ayo Dosunmu,Minnesota Timberwolves,-0.0289281,0.0341848,-0.0631129,34.7768,25,2027
+Sam Merrill,Cleveland Cavaliers,-0.0431669,0.244408,-0.287575,21.1564,18,2027
 Baylor Scheierman,Boston Celtics,-0.0531064,-0.275164,0.222058,17.886,24,2027
-Dominick Barlow,Philadelphia 76ers,-0.0549994,-0.625386,0.570386,23.0651,6,2027
-Norchad Omier,Cleveland Cavaliers,-0.0582687,-0.695462,0.637193,2.81404,7,2027
-Thomas Bryant,Cleveland Cavaliers,-0.0594861,0.147904,-0.20739,11.1538,17,2027
-Jaylen Clark,Minnesota Timberwolves,-0.06139,-0.688527,0.627137,12.7983,12,2027
-Scotty Pippen Jr.,Memphis Grizzlies,-0.0618168,-0.271228,0.209411,17.7264,6,2027
-A.J. Green,Milwaukee Bucks,-0.0619381,0.491461,-0.553399,16.4449,23,2027
-Sam Merrill,Cleveland Cavaliers,-0.0785602,0.224161,-0.302722,21.8417,17,2027
-Ronald Holland II,Detroit Pistons,-0.0788944,-1.45723,1.37833,19.0204,19,2027
-Malevy Leons,Golden State Warriors,-0.105754,-1.22019,1.11444,1.2885,12,2027
-Julian Phillips,Houston Rockets,-0.119562,-0.102148,-0.0174147,4.04221,0,2027
-Jonathan Kuminga,Minnesota Timberwolves,-0.143327,-0.601423,0.458096,34.9083,23,2027
-Santi Aldama,Dallas Mavericks,-0.14495,0.354627,-0.499576,19.5048,13,2027
-Gary Payton II,Golden State Warriors,-0.164009,-0.667742,0.503734,11.3445,19,2027
-Kenrich Williams,Oklahoma City Thunder,-0.165228,-0.705546,0.540318,22.2143,23,2027
-Obi Toppin,Indiana Pacers,-0.167591,1.04444,-1.21203,19.9008,20,2027
-Jose Alvarado,New York Knicks,-0.172351,-0.544435,0.372084,12.4852,16,2027
-Keon Ellis,Brooklyn Nets,-0.175465,-0.876618,0.701153,20.2624,21,2027
-Keegan Murray,Sacramento Kings,-0.179246,-0.439138,0.259892,32.4507,15,2027
-Brandon Williams,Golden State Warriors,-0.191445,0.620871,-0.812316,15.2493,15,2027
-Rocco Zikarsky,Minnesota Timberwolves,-0.203294,-1.6755,1.47221,2.45746,1,2027
-Jamir Watkins,Washington Wizards,-0.21263,-0.712078,0.499448,9.1328,0,2027
-Myles Turner,Milwaukee Bucks,-0.24788,-1.53663,1.28875,21.0925,19,2027
-Baba Miller,Los Angeles Clippers,-0.265753,-1.38701,1.12126,3.93845,17,2027
-Josh Green,Utah Jazz,-0.27727,-0.814243,0.536973,13.7483,20,2027
+Thomas Bryant,Cleveland Cavaliers,-0.061249,0.148007,-0.209256,5.06498,17,2027
+Scotty Pippen Jr.,Memphis Grizzlies,-0.0618168,-0.271228,0.209411,17.7276,6,2027
+Jose Alvarado,New York Knicks,-0.133998,-0.50797,0.373971,12.9203,17,2027
+Ziaire Williams,Los Angeles Lakers,-0.137672,-0.224056,0.0863843,22.4911,21,2027
+Jaylen Clark,Minnesota Timberwolves,-0.147201,-0.691074,0.543872,10.5691,12,2027
+Rocco Zikarsky,Minnesota Timberwolves,-0.147522,-1.67408,1.52655,2.11232,1,2027
+Julian Phillips,Houston Rockets,-0.15188,-0.14012,-0.01176,4.32912,0,2027
+Gary Payton II,Golden State Warriors,-0.165084,-0.699925,0.534841,13.7396,20,2027
+Jonathan Kuminga,Minnesota Timberwolves,-0.16807,-0.630003,0.461933,33.028,24,2027
+Josh Okogie,Utah Jazz,-0.1789,-2.0218,1.8429,11.0274,24,2027
+Keegan Murray,Sacramento Kings,-0.202634,-0.356058,0.153424,33.0296,16,2027
+Kenrich Williams,Oklahoma City Thunder,-0.208991,-0.709503,0.500513,22.1116,24,2027
+Jamir Watkins,Washington Wizards,-0.213536,-0.715925,0.502389,9.08133,0,2027
+Simone Fontecchio,Miami Heat,-0.257867,-0.00286895,-0.254998,7.06593,13,2027
+Josh Green,Utah Jazz,-0.27727,-0.814243,0.536973,12.18,20,2027
+Brandon Williams,Golden State Warriors,-0.281277,0.557693,-0.83897,16.7751,16,2027
+Allen Graves,Toronto Raptors,-0.286326,-0.704101,0.417774,21.5303,23,2027
+Obi Toppin,Indiana Pacers,-0.309228,0.855358,-1.16459,19.2891,21,2027
 Jordan Walsh,Boston Celtics,-0.311493,-0.66355,0.352058,14.6163,22,2027
-Ryan Dunn,Phoenix Suns,-0.352604,-1.37295,1.02034,14.9229,22,2027
-Jabari Walker,Philadelphia 76ers,-0.380025,-0.202146,-0.177879,14.8025,20,2027
-Jonathan Mogbo,Sacramento Kings,-0.382596,-2.24302,1.86042,3.16719,5,2027
-Josh Giddey,Chicago Bulls,-0.385855,0.409534,-0.795389,28.6202,20,2027
-Luke Kornet,San Antonio Spurs,-0.388052,-1.19229,0.804236,11.4112,24,2027
-Nae'Qwan Tomlin,Cleveland Cavaliers,-0.391659,-0.449384,0.0577249,4.06518,0,2027
-Kevin Huerter,Detroit Pistons,-0.414088,-0.738205,0.324117,29.982,21,2027
-Olivier-Maxence Prosper,Memphis Grizzlies,-0.424165,0.194833,-0.618998,9.37852,18,2027
-Miles Bridges,Phoenix Suns,-0.428517,0.512869,-0.941387,29.6726,22,2027
-Tre Jones,Chicago Bulls,-0.433,0.49925,-0.93225,22.1292,22,2027
-Precious Achiuwa,Sacramento Kings,-0.436521,-0.504804,0.0682832,25.1125,19,2027
-Svi Mykhailiuk,Utah Jazz,-0.458184,0.0692121,-0.527396,16.9347,20,2027
-Dejounte Murray,Phoenix Suns,-0.460049,0.0990852,-0.559134,20.2412,9,2027
-Bryce McGowens,New Orleans Pelicans,-0.461069,-0.0360627,-0.425007,10.2675,12,2027
-Ja'Kobe Walter,Toronto Raptors,-0.48074,-0.574907,0.0941677,30.1442,22,2027
-Quentin Grimes,Los Angeles Lakers,-0.481141,-0.00660809,-0.474533,28.5591,21,2027
-Simone Fontecchio,Miami Heat,-0.501933,-0.193622,-0.30831,11.8818,12,2027
-Keldon Johnson,San Antonio Spurs,-0.509084,-0.452389,-0.0566944,20.3966,25,2027
-Will Richard,Golden State Warriors,-0.513314,-0.50704,-0.00627358,10.8054,21,2027
+Myles Turner,Milwaukee Bucks,-0.313664,-1.58968,1.27601,19.5937,19,2027
+Ryan Dunn,Phoenix Suns,-0.313993,-1.24521,0.931219,16.8486,23,2027
+Grant Nelson,Brooklyn Nets,-0.314865,-1.67124,1.35637,14.714,8,2027
+Josh Giddey,Chicago Bulls,-0.336492,0.516306,-0.852798,30.6387,21,2027
+Derik Queen,New Orleans Pelicans,-0.356091,-0.328631,-0.0274591,20.8985,25,2027
+Tre Jones,Chicago Bulls,-0.365356,0.596699,-0.962055,20.646,23,2027
+Jalen Slawson,Indiana Pacers,-0.371418,-1.3771,1.00569,10.4118,21,2027
+Nae'Qwan Tomlin,Cleveland Cavaliers,-0.376535,-0.431942,0.0554076,4.66968,0,2027
+Will Richard,Golden State Warriors,-0.378608,-0.423756,0.0451483,15.4262,22,2027
+Keon Ellis,Brooklyn Nets,-0.379236,-0.995146,0.615911,17.7471,22,2027
+Malevy Leons,Golden State Warriors,-0.38034,-1.54052,1.16018,1.61196,13,2027
+Luke Kornet,San Antonio Spurs,-0.388052,-1.19229,0.804236,17.2248,24,2027
+Dejounte Murray,Phoenix Suns,-0.392177,0.15702,-0.549197,22.4084,10,2027
+Quentin Grimes,Los Angeles Lakers,-0.393172,0.119724,-0.512895,32.9299,22,2027
+Jonathan Mogbo,Sacramento Kings,-0.395808,-2.24339,1.84758,2.55949,5,2027
+Ja'Kobe Walter,Toronto Raptors,-0.402843,-0.606694,0.203852,26.6489,23,2027
+Olivier-Maxence Prosper,Memphis Grizzlies,-0.424165,0.194833,-0.618998,9.37917,18,2027
+Svi Mykhailiuk,Utah Jazz,-0.43622,0.0555293,-0.491749,16.0244,20,2027
+Moussa Cisse,Dallas Mavericks,-0.44215,-1.78951,1.34736,2.09179,13,2027
+Bryce McGowens,New Orleans Pelicans,-0.453572,-0.0319096,-0.421662,5.87712,12,2027
+Jusuf Nurkic,Utah Jazz,-0.459877,-2.11,1.65013,21.2295,6,2027
+Tacko Fall,Philadelphia 76ers,-0.462976,-2.43261,1.96963,3.09966,9,2027
+Jamal Shead,Toronto Raptors,-0.464174,-0.669699,0.205525,21.8511,23,2027
+Jamison Battle,Toronto Raptors,-0.471877,0.616848,-1.08872,19.6734,23,2027
+Precious Achiuwa,Sacramento Kings,-0.474105,-0.536245,0.0621399,21.5773,20,2027
+Kevin Huerter,Detroit Pistons,-0.474439,-0.762524,0.288085,27.5698,22,2027
+Miles Bridges,Phoenix Suns,-0.474561,0.53552,-1.01008,29.1184,23,2027
+LJ Cryer,Golden State Warriors,-0.483367,0.818404,-1.30177,3.40544,16,2027
+Keldon Johnson,San Antonio Spurs,-0.509084,-0.452389,-0.0566944,23.8562,25,2027
+Brayden Burries,Milwaukee Bucks,-0.511979,0.0721021,-0.584081,23.1285,25,2027
 Devin Carter,Boston Celtics,-0.519254,-0.580383,0.0611289,4.5553,2,2027
-Tolu Smith,Detroit Pistons,-0.520164,-1.18195,0.661788,6.70658,12,2027
-Moussa Cisse,Dallas Mavericks,-0.529489,-1.79683,1.26734,2.88564,12,2027
-Jaylen Wells,Memphis Grizzlies,-0.538325,0.211259,-0.749584,26.8992,25,2027
-Jusuf Nurkic,Utah Jazz,-0.547959,-2.20737,1.65941,20.5113,5,2027
-Leonard Miller,Chicago Bulls,-0.55743,-0.165949,-0.391482,5.41923,14,2027
-Vit Krejci,Portland Trail Blazers,-0.559471,-0.527354,-0.0321173,9.85588,7,2027
-Harrison Barnes,San Antonio Spurs,-0.559608,-0.261781,-0.297827,10.6824,22,2027
-Brayden Burries,Milwaukee Bucks,-0.559819,0.00486341,-0.564683,21.6073,24,2027
-Derik Queen,New Orleans Pelicans,-0.575091,-0.386285,-0.188806,19.5504,24,2027
+Karlo Matkovic,New Orleans Pelicans,-0.529352,-1.08046,0.551112,4.5032,20,2027
+Jaylen Wells,Memphis Grizzlies,-0.538325,0.211259,-0.749584,26.9011,25,2027
+Leonard Miller,Chicago Bulls,-0.556005,-0.162344,-0.393661,3.45837,14,2027
+Vit Krejci,Portland Trail Blazers,-0.559471,-0.527354,-0.0321173,7.30408,7,2027
+Harrison Barnes,San Antonio Spurs,-0.559608,-0.261781,-0.297827,18.9915,22,2027
+Nikola Jovic,Miami Heat,-0.563231,-0.951385,0.388153,14.9543,14,2027
 Asa Newell,Atlanta Hawks,-0.588929,-0.663483,0.0745544,6.53069,5,2027
-Jamal Shead,Toronto Raptors,-0.58995,-0.776791,0.186841,23.0967,22,2027
-Kelly Oubre Jr.,Indiana Pacers,-0.592498,0.201691,-0.794189,26.2122,21,2027
-Sidy Cissoko,Portland Trail Blazers,-0.602179,-1.12509,0.522909,28.8197,23,2027
-John Collins,Detroit Pistons,-0.614587,-0.931585,0.316999,27.3302,22,2027
-Elijah Harkless,Detroit Pistons,-0.618315,-0.960306,0.34199,16.3261,10,2027
-Domantas Sabonis,Sacramento Kings,-0.618341,-0.534537,-0.0838048,31.2608,21,2027
-Karlo Matkovic,New Orleans Pelicans,-0.633038,-1.08393,0.450894,4.1655,20,2027
-Jamison Battle,Toronto Raptors,-0.636015,0.440004,-1.07602,19.8292,22,2027
-Tacko Fall,Philadelphia 76ers,-0.642006,-2.64511,2.0031,2.86384,8,2027
-Darryn Peterson,Utah Jazz,-0.650405,-0.29352,-0.356885,32.7051,24,2027
-Micah Potter,Portland Trail Blazers,-0.654591,-0.590022,-0.0645686,14.018,14,2027
-Jamaree Bouyea,Phoenix Suns,-0.662691,-1.04019,0.377498,4.05674,9,2027
-Nikola Jovic,Miami Heat,-0.670037,-1.02866,0.358627,18.7047,13,2027
+John Collins,Detroit Pistons,-0.612248,-0.853414,0.241166,25.1798,23,2027
+Micah Potter,Portland Trail Blazers,-0.62148,-0.577766,-0.0437143,13.4807,15,2027
+Dru Smith,Miami Heat,-0.631107,-1.14873,0.517625,11.4272,9,2027
+Domantas Sabonis,Sacramento Kings,-0.635509,-0.559638,-0.0758712,30.8728,22,2027
+Elijah Harkless,Detroit Pistons,-0.647983,-0.992493,0.34451,6.01876,10,2027
+Kelly Oubre Jr.,Indiana Pacers,-0.650925,0.177506,-0.82843,26.9593,22,2027
+Kyshawn George,Washington Wizards,-0.65142,-0.214971,-0.43645,34.5563,24,2027
+Jamaree Bouyea,Phoenix Suns,-0.652755,-1.04306,0.390308,4.64995,10,2027
+Aaron Nesmith,Indiana Pacers,-0.66194,-0.214047,-0.447893,30.0039,21,2027
+Yves Missi,New Orleans Pelicans,-0.672369,-1.66554,0.993169,19.0387,13,2027
 Jock Landale,Atlanta Hawks,-0.682311,-0.673961,-0.00834971,4.37261,10,2027
-Danny Wolf,Brooklyn Nets,-0.684241,-0.923531,0.239289,25.7898,17,2027
-LJ Cryer,Golden State Warriors,-0.695858,0.694602,-1.39046,3.47024,15,2027
-Yves Missi,New Orleans Pelicans,-0.696033,-1.67801,0.981975,16.9138,12,2027
-Jevon Carter,Orlando Magic,-0.703176,-0.68425,-0.0189256,6.16523,16,2027
-Alexandre Sarr,Washington Wizards,-0.704208,-0.804052,0.0998446,25.2323,22,2027
-Trayce Jackson-Davis,Toronto Raptors,-0.707657,-0.93611,0.228453,3.26579,15,2027
-Ben Simmons,Sacramento Kings,-0.715357,-2.50321,1.78785,7.62681,0,2027
-Kyshawn George,Washington Wizards,-0.716611,-0.343786,-0.372825,34.3181,23,2027
-Georges Niang,Golden State Warriors,-0.729855,-0.789442,0.0595875,17.5131,22,2027
-Justin Edwards,Philadelphia 76ers,-0.751958,-0.262199,-0.489759,6.58174,11,2027
-Jalen Green,New Orleans Pelicans,-0.773295,0.571084,-1.34438,25.2863,21,2027
-Saddiq Bey,New Orleans Pelicans,-0.775818,0.391333,-1.16715,27.3097,24,2027
-PJ Hall,Charlotte Hornets,-0.788971,-1.10409,0.315119,1.51445,2,2027
-Jaime Jaquez Jr.,Milwaukee Bucks,-0.792011,0.0431952,-0.835206,27.3586,22,2027
-Naz Reid,Charlotte Hornets,-0.801531,-0.848652,0.0471204,34.4262,21,2027
-Dru Smith,Miami Heat,-0.803757,-1.169,0.365248,2.9137,8,2027
-Myron Gardner,Miami Heat,-0.810028,-0.55973,-0.250298,14.6145,16,2027
+Alexandre Sarr,Washington Wizards,-0.690255,-0.960516,0.270262,26.0719,23,2027
+Jared McCain,Oklahoma City Thunder,-0.696191,0.312683,-1.00887,31.1314,24,2027
+Brook Lopez,Los Angeles Clippers,-0.723556,-1.99443,1.27087,24.6114,23,2027
+Jaime Jaquez Jr.,Milwaukee Bucks,-0.758717,0.0923079,-0.851025,29.1892,23,2027
+Saddiq Bey,New Orleans Pelicans,-0.762651,0.402381,-1.16503,28.0686,25,2027
+Justin Edwards,Philadelphia 76ers,-0.766491,-0.363447,-0.403044,4.47117,12,2027
+Ben Simmons,Sacramento Kings,-0.767309,-2.53349,1.76618,6.22459,0,2027
+Jevon Carter,Orlando Magic,-0.767333,-0.724532,-0.0428017,6.80281,17,2027
+Trayce Jackson-Davis,Toronto Raptors,-0.768951,-1.00498,0.236026,3.29201,15,2027
+PJ Hall,Charlotte Hornets,-0.783657,-1.10412,0.320464,1.34172,2,2027
+Daniss Jenkins,Detroit Pistons,-0.793193,-0.487951,-0.305242,31.9382,23,2027
+Branden Carlson,Portland Trail Blazers,-0.80622,-1.58806,0.781838,4.26503,17,2027
+Myron Gardner,Miami Heat,-0.809788,-0.55767,-0.252118,8.81058,17,2027
+Jalen Green,New Orleans Pelicans,-0.813311,0.512242,-1.32555,26.8642,22,2027
 Corey Kispert,Atlanta Hawks,-0.815796,0.366406,-1.1822,18.9703,16,2027
-Leaky Black,Sacramento Kings,-0.818651,-1.80732,0.988671,16.0672,18,2027
-Aaron Nesmith,Indiana Pacers,-0.822371,-0.259107,-0.563264,30.1815,20,2027
 Ron Harper Jr.,Boston Celtics,-0.822668,-0.617413,-0.205255,2.96905,14,2027
-Grant Nelson,Brooklyn Nets,-0.827616,-1.85996,1.03234,14.8201,7,2027
-Harrison Ingram,Utah Jazz,-0.829485,-0.733596,-0.0958889,1.99342,1,2027
-Colin Castleton,Orlando Magic,-0.850987,-1.47558,0.62459,1.4601,4,2027
-Zeke Nnaji,Denver Nuggets,-0.863276,-2.27622,1.41295,2.05091,5,2027
-Pete Nance,Milwaukee Bucks,-0.864269,-0.91345,0.0491809,16.4177,7,2027
-Alijah Martin,Toronto Raptors,-0.868447,-1.45342,0.584972,12.4756,20,2027
-Noah Penda,Orlando Magic,-0.883616,-1.19581,0.31219,5.34921,0,2027
-Dalton Knecht,New York Knicks,-0.892798,-0.0258082,-0.866989,2.8031,4,2027
-Andrew Nembhard,Indiana Pacers,-0.903693,0.478947,-1.38264,31.9749,19,2027
-Daniss Jenkins,Detroit Pistons,-0.908045,-0.612835,-0.29521,35.5028,22,2027
+Harrison Ingram,Utah Jazz,-0.829485,-0.733596,-0.0958889,1.59161,1,2027
+Alijah Martin,Toronto Raptors,-0.837153,-1.41043,0.573275,7.45473,21,2027
+Buddy Hield,Chicago Bulls,-0.842475,-0.35694,-0.485535,20.5239,21,2027
+Colin Castleton,Orlando Magic,-0.850101,-1.47454,0.62444,1.4995,4,2027
+Jabari Walker,Philadelphia 76ers,-0.86887,-0.643599,-0.225271,11.48,21,2027
+Yaxel Lendeborg,Golden State Warriors,-0.869356,0.390182,-1.25954,32.1812,23,2027
+Noah Penda,Orlando Magic,-0.881113,-1.19289,0.311779,5.30683,0,2027
+Dillon Brooks,Phoenix Suns,-0.885865,0.140535,-1.0264,32.5741,23,2027
+Pete Nance,Milwaukee Bucks,-0.900463,-0.779638,-0.120825,18.9003,8,2027
+Zyon Pullin,Minnesota Timberwolves,-0.902607,-0.0416785,-0.860929,13.6084,10,2027
+Klay Thompson,Miami Heat,-0.904489,0.130324,-1.03481,24.6887,22,2027
+Danny Wolf,Brooklyn Nets,-0.906144,-1.1561,0.249959,27.9488,18,2027
 Mike Conley,Boston Celtics,-0.913053,-1.66878,0.755727,4.6151,9,2027
-Bogdan Bogdanovic,Houston Rockets,-0.937014,-0.311513,-0.625501,3.5556,21,2027
-Dillon Brooks,Phoenix Suns,-0.942611,0.130598,-1.07321,31.2644,22,2027
-Johnny Furphy,Indiana Pacers,-0.944861,-1.42405,0.47919,7.4802,0,2027
-Buddy Hield,Chicago Bulls,-0.945979,-0.389004,-0.556975,23.0432,20,2027
-Peyton Watson,Cleveland Cavaliers,-0.955959,-0.777692,-0.178267,27.3527,19,2027
-Jaylon Tyson,Cleveland Cavaliers,-0.966029,-0.504717,-0.461312,22.8888,14,2027
+Andrew Wiggins,Miami Heat,-0.923503,-0.407435,-0.516068,22.9011,23,2027
+Georges Niang,Golden State Warriors,-0.929601,-0.889266,-0.0403349,19.3923,23,2027
+Bogdan Bogdanovic,Houston Rockets,-0.934605,-0.271357,-0.663248,8.46114,22,2027
+Johnny Furphy,Indiana Pacers,-0.944861,-1.42405,0.47919,7.9431,0,2027
 Luguentz Dort,Atlanta Hawks,-0.968016,-0.987578,0.0195625,19.8411,22,2027
-Brook Lopez,Los Angeles Clippers,-0.985142,-1.99669,1.01155,24.911,22,2027
-Matas Buzelis,Chicago Bulls,-0.993873,0.0177675,-1.01164,28.8727,22,2027
-Bobby Portis,Miami Heat,-0.994604,-0.0988787,-0.895726,20.7508,22,2027
-Max Christie,Dallas Mavericks,-1.00091,-0.275529,-0.725379,18.1713,19,2027
-Rui Hachimura,Los Angeles Clippers,-1.00603,-0.276784,-0.729244,29.6939,19,2027
-Marcus Sasser,Dallas Mavericks,-1.00746,-0.477588,-0.52987,4.41688,13,2027
-Branden Carlson,Portland Trail Blazers,-1.01929,-1.64278,0.623495,5.02505,16,2027
-Yaxel Lendeborg,Golden State Warriors,-1.02155,0.00909759,-1.03065,30.7032,22,2027
-Scoot Henderson,Portland Trail Blazers,-1.02194,-0.622377,-0.399565,30.6236,23,2027
-Klay Thompson,Miami Heat,-1.02716,0.0880305,-1.11519,25.5933,21,2027
-Tidjane Salaün,Charlotte Hornets,-1.02861,-0.949003,-0.0796073,6.14196,19,2027
-Draymond Green,Golden State Warriors,-1.03042,-2.77752,1.7471,25.7991,19,2027
-Collin Sexton,Los Angeles Lakers,-1.04844,0.0450623,-1.0935,18.9725,22,2027
-Jalen Pickett,Los Angeles Clippers,-1.07033,-0.689455,-0.380879,1.45455,6,2027
-Kel'el Ware,Milwaukee Bucks,-1.07163,-0.434855,-0.636775,28.3095,24,2027
-Jordan Clarkson,New York Knicks,-1.07393,-0.301398,-0.772532,5.27697,13,2027
-Andrew Wiggins,Miami Heat,-1.07815,-0.470675,-0.60748,23.6062,22,2027
-Al Horford,Golden State Warriors,-1.08484,-1.94885,0.864013,11.7225,19,2027
-Jaden Bradley,Toronto Raptors,-1.08854,-1.64561,0.557073,1.99717,10,2027
-Zach Collins,Chicago Bulls,-1.1096,-1.72812,0.618524,5.99034,14,2027
-Malachi Smith,Toronto Raptors,-1.11551,-0.768726,-0.34678,3.13671,5,2027
-Jerami Grant,Memphis Grizzlies,-1.13943,-0.72244,-0.416987,16.1718,15,2027
-Trendon Watford,New Orleans Pelicans,-1.14088,-2.07148,0.930597,14.145,11,2027
-Chris Mañon,Los Angeles Lakers,-1.14725,-1.28563,0.138376,3.58073,2,2027
-Jaylin Sellers,Chicago Bulls,-1.15621,-0.980873,-0.175338,16.6979,8,2027
-Brooks Barnhizer,Oklahoma City Thunder,-1.16115,-1.6139,0.452753,2.18472,14,2027
-Pacôme Dadiet,New York Knicks,-1.17286,-0.658783,-0.51408,5.092,10,2027
-Graham Ike,Golden State Warriors,-1.17706,-1.83179,0.654732,2.87832,14,2027
-Kasparas Jakučionis,Milwaukee Bucks,-1.19351,0.125546,-1.31905,6.77707,19,2027
-Tyler Kolek,New York Knicks,-1.21318,-0.778549,-0.434636,5.13651,19,2027
-Mo Bamba,Utah Jazz,-1.27624,-2.31743,1.0412,6.73681,17,2027
-Jared McCain,Oklahoma City Thunder,-1.27887,0.0556469,-1.33451,30.7313,23,2027
-Andre Drummond,New York Knicks,-1.28201,-2.90182,1.61981,14.3268,19,2027
-Adou Thiero,Los Angeles Lakers,-1.28326,-2.56062,1.27736,8.11146,8,2027
-Keyonte George,Utah Jazz,-1.28765,0.959804,-2.24746,35.4898,23,2027
-P.J. Washington,Dallas Mavericks,-1.28834,-0.995902,-0.292433,30.1345,20,2027
-Meleek Thomas,Cleveland Cavaliers,-1.29693,-0.769771,-0.527164,12.6491,19,2027
-Adem Bona,Philadelphia 76ers,-1.30624,-2.20492,0.898675,14.005,16,2027
-Mohamed Diawara,New York Knicks,-1.31531,-1.83753,0.522217,18.417,13,2027
-Brice Sensabaugh,Utah Jazz,-1.319,0.504045,-1.82304,29.6904,24,2027
-Tobe Awaka,Chicago Bulls,-1.32605,-2.09534,0.769287,1.75531,4,2027
-Ryan Conwell,Miami Heat,-1.32608,-0.902956,-0.423126,23.3512,20,2027
+Darryn Peterson,Utah Jazz,-0.983178,-0.84503,-0.138149,32.548,25,2027
+Collin Sexton,Los Angeles Lakers,-0.990984,0.18555,-1.17653,17.9413,23,2027
+Zeke Nnaji,Denver Nuggets,-0.993262,-2.26117,1.26791,1.59089,6,2027
+Marcus Sasser,Dallas Mavericks,-0.994099,-0.477334,-0.516765,2.25131,13,2027
+Mikel Brown Jr.,Brooklyn Nets,-1.0006,-0.00956617,-0.991034,30.6359,19,2027
+Draymond Green,Golden State Warriors,-1.01438,-2.75476,1.74038,24.1276,19,2027
+Rui Hachimura,Los Angeles Clippers,-1.01598,-0.279352,-0.736631,30.2839,20,2027
+Trendon Watford,New Orleans Pelicans,-1.01703,-1.96796,0.950933,13.0948,12,2027
+Matas Buzelis,Chicago Bulls,-1.01809,-0.0387001,-0.979386,29.1092,23,2027
+Naz Reid,Charlotte Hornets,-1.05221,-0.828742,-0.223468,34.2636,22,2027
+Kel'el Ware,Milwaukee Bucks,-1.05668,-0.417943,-0.63874,28.2802,25,2027
+Adem Bona,Philadelphia 76ers,-1.05809,-1.9688,0.910705,13.6964,17,2027
+Scoot Henderson,Portland Trail Blazers,-1.06161,-0.648713,-0.412896,26.6541,24,2027
+Jalen Pickett,Los Angeles Clippers,-1.06514,-0.682811,-0.382332,1.77743,6,2027
+Jaylon Tyson,Cleveland Cavaliers,-1.06662,-0.638174,-0.428447,23.6312,15,2027
+Jordan Clarkson,New York Knicks,-1.06721,-0.301204,-0.766008,5.36063,13,2027
+Ryan Conwell,Miami Heat,-1.07732,-0.605697,-0.471618,20.2849,21,2027
+Chris Mañon,Los Angeles Lakers,-1.0846,-1.22803,0.143424,2.09124,2,2027
+Jaylin Sellers,Chicago Bulls,-1.08527,-0.915417,-0.169854,11.7825,8,2027
+Dalton Knecht,New York Knicks,-1.09468,-0.186455,-0.908223,2.86988,5,2027
+Pacôme Dadiet,New York Knicks,-1.0948,-0.74521,-0.349588,4.66304,11,2027
+Max Christie,Dallas Mavericks,-1.09861,-0.344658,-0.753951,15.7255,20,2027
+Zach Collins,Chicago Bulls,-1.09957,-1.71152,0.611945,3.07904,14,2027
+Al Horford,Golden State Warriors,-1.09966,-1.93645,0.836791,16.0855,20,2027
+Bobby Portis,Miami Heat,-1.10068,-0.196079,-0.904604,17.7589,23,2027
+Tidjane Salaün,Charlotte Hornets,-1.10102,-0.979082,-0.121934,4.58611,19,2027
+Malachi Smith,Toronto Raptors,-1.10318,-0.768347,-0.334828,2.74346,5,2027
+Brice Sensabaugh,Utah Jazz,-1.1041,0.66073,-1.76483,24.4259,25,2027
+Andrew Nembhard,Indiana Pacers,-1.10805,0.222287,-1.33034,31.0271,20,2027
+P.J. Washington,Dallas Mavericks,-1.10988,-0.974302,-0.135581,30.7307,21,2027
+Jaden Bradley,Toronto Raptors,-1.11229,-1.5529,0.440618,2.09125,10,2027
+Leaky Black,Sacramento Kings,-1.11518,-2.0237,0.908517,17.3895,19,2027
+Brooks Barnhizer,Oklahoma City Thunder,-1.13064,-1.61851,0.487879,1.88806,15,2027
+Jerami Grant,Memphis Grizzlies,-1.13943,-0.72244,-0.416987,16.172,15,2027
+Graham Ike,Golden State Warriors,-1.17595,-1.83055,0.654602,3.18267,14,2027
+Sidy Cissoko,Portland Trail Blazers,-1.18133,-1.3613,0.179972,26.62,24,2027
+Kasparas Jakučionis,Milwaukee Bucks,-1.19299,0.129212,-1.3222,5.69279,19,2027
+Tyler Kolek,New York Knicks,-1.21677,-0.778552,-0.438219,4.47299,19,2027
+Peyton Watson,Cleveland Cavaliers,-1.2386,-0.950558,-0.288043,25.7017,20,2027
+Darius Acuff Jr.,Sacramento Kings,-1.251,0.683017,-1.93402,37.4431,23,2027
+Mo Bamba,Utah Jazz,-1.26868,-2.29296,1.02428,4.76084,17,2027
+Kobe Sanders,Los Angeles Clippers,-1.27225,-0.867054,-0.405201,12.654,22,2027
+Trevon Brazile,Denver Nuggets,-1.2878,-1.27005,-0.0177554,17.4039,22,2027
+Meleek Thomas,Cleveland Cavaliers,-1.29904,-0.769751,-0.529284,13.216,19,2027
+Andre Drummond,New York Knicks,-1.30418,-2.95564,1.65146,13.3255,20,2027
+Rasheer Fleming,Phoenix Suns,-1.32353,-1.73621,0.41268,2.51048,8,2027
+Tobe Awaka,Chicago Bulls,-1.32563,-2.0949,0.769272,2.0552,4,2027
 Dorian Finney-Smith,Atlanta Hawks,-1.33563,-2.3537,1.01807,1.95074,6,2027
-Duop Reath,Phoenix Suns,-1.34272,-1.07287,-0.269848,2.05148,8,2027
-John Tonje,Portland Trail Blazers,-1.35908,-1.07732,-0.281754,3.79703,6,2027
-Kobe Brown,Indiana Pacers,-1.37085,-0.34258,-1.02827,3.48381,9,2027
+Duop Reath,Phoenix Suns,-1.34272,-1.07287,-0.269848,2.8203,8,2027
+Ariel Hukporti,Philadelphia 76ers,-1.34571,-2.59379,1.24808,2.94766,0,2027
+Khaman Maluach,Phoenix Suns,-1.35051,-1.75219,0.40168,24.2605,23,2027
+Kobe Brown,Indiana Pacers,-1.36107,-0.33259,-1.02848,3.01118,9,2027
 RayJ Dennis,Atlanta Hawks,-1.37554,-1.31776,-0.0577851,2.55734,5,2027
-Craig Porter,Cleveland Cavaliers,-1.3803,-1.85434,0.474042,2.07398,16,2027
-Rasheer Fleming,Phoenix Suns,-1.38757,-1.72036,0.332792,1.87121,7,2027
-Jeremiah Fears,New Orleans Pelicans,-1.39118,-0.253659,-1.13752,30.6184,24,2027
-Max Strus,Los Angeles Clippers,-1.39203,-0.656492,-0.735539,22.6753,16,2027
-Kyle Anderson,Toronto Raptors,-1.39253,-3.02475,1.63222,1.78605,11,2027
-Ariel Hukporti,Philadelphia 76ers,-1.39974,-2.64377,1.24403,3.30151,0,2027
-Ace Bailey,Utah Jazz,-1.40683,-0.435232,-0.971603,32.3126,24,2027
-T.J. McConnell,Indiana Pacers,-1.40754,-0.597774,-0.809762,16.3564,10,2027
-Cam Whitmore,Denver Nuggets,-1.41022,-0.469879,-0.940345,4.91243,3,2027
-Ben Sheppard,Indiana Pacers,-1.42898,-0.962689,-0.466293,9.66149,1,2027
-Julian Strawther,Denver Nuggets,-1.43809,-0.269579,-1.16851,15.3243,5,2027
-Terrence Shannon Jr.,Minnesota Timberwolves,-1.45516,0.0712684,-1.52643,32.0765,21,2027
-Kevon Looney,Los Angeles Lakers,-1.45617,-2.15183,0.69566,1.84506,7,2027
-Kobe Sanders,Los Angeles Clippers,-1.46921,-1.11251,-0.356703,8.68382,21,2027
-Tobi Lawal,Dallas Mavericks,-1.47196,-1.01688,-0.455079,2.95332,8,2027
-Taurean Prince,Detroit Pistons,-1.49504,-0.859229,-0.635814,6.51586,3,2027
-Khaman Maluach,Phoenix Suns,-1.49766,-1.81963,0.321972,22.223,22,2027
-Braden Smith,Indiana Pacers,-1.50315,-1.32257,-0.180578,8.2679,15,2027
-Darius Acuff Jr.,Sacramento Kings,-1.50331,0.530358,-2.03367,36.4745,22,2027
-Malik Monk,Sacramento Kings,-1.50427,-0.00268671,-1.50158,7.3033,18,2027
-Pat Spencer,Phoenix Suns,-1.5078,-1.21644,-0.291361,1.66026,5,2027
-Thomas Sorber,Oklahoma City Thunder,-1.51203,-1.02201,-0.490011,7.11656,0,2027
-Naji Marshall,Dallas Mavericks,-1.51813,-0.630733,-0.887393,18.6574,19,2027
-Hannes Steinbach,Charlotte Hornets,-1.51993,-1.55083,0.0308932,2.98427,8,2027
-Gradey Dick,Los Angeles Clippers,-1.52348,-1.40592,-0.117558,4.71452,17,2027
-Larry Nance Jr.,Indiana Pacers,-1.52796,-2.73953,1.21157,12.3597,22,2027
-Marvin Bagley III,Denver Nuggets,-1.53657,-0.866789,-0.669778,13.631,21,2027
-Trevon Brazile,Denver Nuggets,-1.54138,-1.50861,-0.0327652,15.8534,21,2027
-Noa Essengue,Chicago Bulls,-1.55389,-1.60002,0.0461345,16.351,21,2027
-GG Jackson,Memphis Grizzlies,-1.5871,-0.669464,-0.917639,8.57528,12,2027
-Kentavious Caldwell-Pope,Philadelphia 76ers,-1.59443,-1.97853,0.384104,23.5602,24,2027
-Caleb Martin,Dallas Mavericks,-1.60304,-2.40685,0.803809,19.3726,15,2027
-Royce O'Neale,Charlotte Hornets,-1.605,-1.89361,0.28861,4.7836,18,2027
+Keyonte George,Utah Jazz,-1.38273,0.979858,-2.36259,35.5637,24,2027
+Kyle Anderson,Toronto Raptors,-1.39163,-3.02469,1.63306,1.87181,11,2027
+Cam Whitmore,Denver Nuggets,-1.40869,-0.468222,-0.940465,4.57937,3,2027
+Craig Porter,Cleveland Cavaliers,-1.40938,-1.88758,0.478205,2.13229,16,2027
+Noa Essengue,Chicago Bulls,-1.41582,-1.37089,-0.0449241,14.7585,22,2027
+Ben Sheppard,Indiana Pacers,-1.42812,-0.962784,-0.46534,9.25751,1,2027
+Jett Howard,Dallas Mavericks,-1.44364,-0.374352,-1.06928,1.88917,8,2027
+Carson Cooper,Los Angeles Lakers,-1.46942,-2.18478,0.715356,6.10075,4,2027
+Adou Thiero,Los Angeles Lakers,-1.47494,-2.66736,1.19242,7.3784,9,2027
+Nick Richards,Miami Heat,-1.48285,-2.1358,0.652952,3.00091,9,2027
+Tobi Lawal,Dallas Mavericks,-1.48798,-1.01748,-0.470502,1.67542,8,2027
+Kevon Looney,Los Angeles Lakers,-1.49273,-2.18595,0.693226,1.10704,7,2027
+Taurean Prince,Detroit Pistons,-1.49486,-0.859216,-0.635641,3.14518,3,2027
+Mohamed Diawara,New York Knicks,-1.49558,-1.94428,0.448697,12.472,14,2027
+Zaccharie Risacher,Dallas Mavericks,-1.50117,-1.48788,-0.0132905,19.6749,23,2027
+Braden Smith,Indiana Pacers,-1.50139,-1.32108,-0.18031,4.86249,15,2027
+Thomas Sorber,Oklahoma City Thunder,-1.51202,-1.02201,-0.490011,6.46222,0,2027
+Malik Monk,Sacramento Kings,-1.51276,-0.0717653,-1.44099,10.9908,19,2027
+Caleb Martin,Dallas Mavericks,-1.51855,-2.31683,0.798279,19.6003,16,2027
+Hannes Steinbach,Charlotte Hornets,-1.52014,-1.55,0.0298577,2.55166,8,2027
+T.J. McConnell,Indiana Pacers,-1.52112,-0.718363,-0.802752,15.5886,11,2027
+Marvin Bagley III,Denver Nuggets,-1.52332,-0.791409,-0.731913,13.4939,22,2027
+Ace Bailey,Utah Jazz,-1.53091,-0.449212,-1.0817,32.8079,25,2027
+Larry Nance Jr.,Indiana Pacers,-1.54604,-2.76084,1.2148,5.86256,22,2027
+Naji Marshall,Dallas Mavericks,-1.54938,-0.675123,-0.874255,19.2208,20,2027
+Max Strus,Los Angeles Clippers,-1.55454,-0.821461,-0.73308,22.2574,17,2027
+Sion James,Charlotte Hornets,-1.55624,-1.99323,0.436985,17.1586,22,2027
+Julian Strawther,Denver Nuggets,-1.57231,-0.154239,-1.41807,19.1634,6,2027
+Gradey Dick,Los Angeles Clippers,-1.58602,-1.44235,-0.143668,4.5985,17,2027
+Pat Spencer,Phoenix Suns,-1.58616,-1.23052,-0.355635,2.36298,6,2027
+GG Jackson,Memphis Grizzlies,-1.5871,-0.669464,-0.917639,8.57539,12,2027
+Kentavious Caldwell-Pope,Philadelphia 76ers,-1.59845,-1.98671,0.388256,22.4767,25,2027
+Terrence Shannon Jr.,Minnesota Timberwolves,-1.60435,0.0593165,-1.66366,28.9501,22,2027
 Zuby Ejiofor,Atlanta Hawks,-1.60693,-1.47039,-0.136536,14.245,17,2027
-Jordan McLaughlin,San Antonio Spurs,-1.61547,-1.72923,0.113761,6.27365,17,2027
-Sion James,Charlotte Hornets,-1.61548,-2.04307,0.427588,17.5082,21,2027
-James Wiseman,New York Knicks,-1.64539,-2.31539,0.670004,6.2778,13,2027
-Isaiah Stewart,Memphis Grizzlies,-1.64637,-1.92547,0.279097,18.6689,19,2027
-Yang Hansen,Portland Trail Blazers,-1.6563,-2.34607,0.689773,3.4637,11,2027
-Jericho Sims,Milwaukee Bucks,-1.66559,-1.82466,0.159075,2.46123,13,2027
-Jett Howard,Dallas Mavericks,-1.66799,-0.548114,-1.11988,3.11298,8,2027
-Cam Christie,Los Angeles Clippers,-1.67009,-1.45263,-0.217456,1.9439,9,2027
-Zyon Pullin,Minnesota Timberwolves,-1.67672,-0.734928,-0.941796,14.8157,9,2027
-Bradley Beal,Los Angeles Clippers,-1.67838,-0.760184,-0.918199,9.47936,0,2027
-Josh Dix,Oklahoma City Thunder,-1.68089,-1.62791,-0.0529806,3.24761,11,2027
-Tim Hardaway Jr.,Miami Heat,-1.68457,-0.253466,-1.43111,4.3227,13,2027
-Maxime Raynaud,Sacramento Kings,-1.69855,-0.758781,-0.939767,15.6731,2,2027
-Yanic Konan Niederhäuser,Los Angeles Clippers,-1.71111,-2.50259,0.791478,7.11927,5,2027
-Moritz Wagner,Brooklyn Nets,-1.73178,-0.879228,-0.852549,10.2503,17,2027
-Noah Clowney,Brooklyn Nets,-1.73796,-1.07654,-0.661426,25.9108,22,2027
-DeAndre Jordan,New Orleans Pelicans,-1.75715,-3.07162,1.31447,1.01307,6,2027
-Bronny James,Los Angeles Lakers,-1.77449,-1.3957,-0.378791,4.85691,7,2027
-Bilal Coulibaly,Washington Wizards,-1.79114,-1.25673,-0.534409,22.7772,22,2027
-Kam Jones,Milwaukee Bucks,-1.80658,-0.996905,-0.809675,1.43668,0,2027
-Emanuel Sharp,Sacramento Kings,-1.82233,-1.76817,-0.0541641,15.1529,22,2027
-Quinten Post,Memphis Grizzlies,-1.82715,-1.46353,-0.363625,2.92825,16,2027
-Zaccharie Risacher,Dallas Mavericks,-1.82778,-1.58267,-0.245114,26.4901,22,2027
-Patrick Williams,Chicago Bulls,-1.83058,-1.94109,0.110511,17.3665,15,2027
-Isaac Okoro,Chicago Bulls,-1.83106,-0.725555,-1.1055,24.0324,22,2027
-Anfernee Simons,Philadelphia 76ers,-1.83823,0.106191,-1.94442,19.9242,24,2027
-Nicolas Claxton,Chicago Bulls,-1.84271,-1.92735,0.0846328,18.6989,12,2027
-Cameron Carr,Los Angeles Lakers,-1.84603,-0.87796,-0.968066,6.73413,8,2027
-Aday Mara,Oklahoma City Thunder,-1.84947,-1.43419,-0.415284,22.994,18,2027
-Quadir Copeland,Houston Rockets,-1.86652,-1.55037,-0.316152,1.36706,0,2027
-AJ Dybantsa,Washington Wizards,-1.86974,-0.560071,-1.30967,35.2216,19,2027
-Zach LaVine,Sacramento Kings,-1.88623,0.303733,-2.18997,24.4804,16,2027
-Anthony Gill,Washington Wizards,-1.89533,-1.53644,-0.358884,2.62771,8,2027
-Egor Dëmin,Brooklyn Nets,-1.89619,-1.01299,-0.883192,22.2547,16,2027
-Karim Lopez,Memphis Grizzlies,-1.90394,-1.5857,-0.318236,1.51009,7,2027
-Chaz Lanier,Detroit Pistons,-1.91324,-1.00706,-0.906182,10.4494,11,2027
-Jae'Sean Tate,Houston Rockets,-1.91839,-2.18489,0.266506,1.47132,12,2027
-Mario Hezonja,Cleveland Cavaliers,-1.91941,-1.0083,-0.911112,9.0516,22,2027
-Chris Youngblood,Portland Trail Blazers,-1.9232,-1.01828,-0.904919,11.6245,8,2027
-De'Andre Hunter,Sacramento Kings,-1.93884,-1.03807,-0.900762,34.8823,20,2027
-Alpha Diallo,Denver Nuggets,-1.93983,-1.78763,-0.152194,3.29203,7,2027
-Cam Thomas,Utah Jazz,-1.94589,0.435812,-2.3817,15.7424,3,2027
-Jordan Poole,New Orleans Pelicans,-1.94728,-0.525773,-1.4215,18.9012,18,2027
-Keaton Wagler,Los Angeles Clippers,-1.95381,-0.542693,-1.41112,18.8928,22,2027
-Caris LeVert,Milwaukee Bucks,-1.95481,-2.36909,0.414283,2.55413,8,2027
-Drew Timme,Phoenix Suns,-1.97835,-2.16017,0.181813,4.6429,0,2027
-Nikola Vucevic,Orlando Magic,-1.99084,-2.16776,0.176922,11.1407,18,2027
-Daeqwon Plowden,Sacramento Kings,-2.04187,-0.737181,-1.30469,11.1223,15,2027
-Zack Austin,Cleveland Cavaliers,-2.05637,-1.27632,-0.780053,1.80716,2,2027
-Nikola Topić,Oklahoma City Thunder,-2.07518,-1.25564,-0.819543,3.84078,3,2027
-Chaney Johnson,Brooklyn Nets,-2.09131,-1.83612,-0.255185,4.72277,15,2027
-Nick Richards,Miami Heat,-2.09143,-2.51304,0.421617,1.69798,8,2027
-Mikel Brown Jr.,Brooklyn Nets,-2.09652,-0.9735,-1.12302,30.0802,18,2027
-Christian Anderson,Charlotte Hornets,-2.09852,-1.09453,-1.00399,14.2603,20,2027
-Jase Richardson,Orlando Magic,-2.10372,-1.28526,-0.818462,2.47342,15,2027
-Jaden Hardy,Los Angeles Lakers,-2.10861,-0.590945,-1.51766,4.93829,8,2027
-Maliq Brown,San Antonio Spurs,-2.134,-1.91276,-0.221239,1.50749,2,2027
-Jahmai Mashack,Memphis Grizzlies,-2.14391,-2.83421,0.690305,12.2744,14,2027
-Tarik Biberovic,Dallas Mavericks,-2.14499,-1.64763,-0.497358,2.61472,0,2027
-Liam McNeeley,Charlotte Hornets,-2.14711,-1.54546,-0.601659,2.39605,10,2027
-John Ukomadu,Washington Wizards,-2.15776,-1.67861,-0.479151,5.8955,0,2027
-Kylan Boswell,Charlotte Hornets,-2.15936,-1.60089,-0.558474,1.44786,0,2027
-Tyrese Proctor,Cleveland Cavaliers,-2.17687,-1.02906,-1.14781,16.6949,22,2027
-Bogoljub Marković,Milwaukee Bucks,-2.20242,-2.81943,0.617009,1.0009,3,2027
-Michael Ajayi,Charlotte Hornets,-2.21248,-1.63021,-0.582274,1.76035,0,2027
-Arthur Kaluma,Los Angeles Lakers,-2.22804,-1.74299,-0.48505,2.85503,0,2027
-Nolan Traore,Brooklyn Nets,-2.2423,-1.185,-1.0573,16.7173,14,2027
-Kevin McCullar Jr.,Toronto Raptors,-2.24519,-2.18218,-0.0630121,1.63529,0,2027
-Alex Morales,Orlando Magic,-2.25141,-2.40689,0.155486,2.16562,11,2027
-Richie Saunders,Memphis Grizzlies,-2.2639,-1.48665,-0.777246,3.68774,0,2027
-Spencer Jones,Denver Nuggets,-2.26655,-2.23809,-0.0284622,12.0902,11,2027
-Izaiyah Nelson,Orlando Magic,-2.26746,-1.99133,-0.276123,1.83905,0,2027
+Jordan McLaughlin,San Antonio Spurs,-1.61547,-1.72923,0.113761,17.0441,17,2027
+Yang Hansen,Portland Trail Blazers,-1.64032,-2.34605,0.705732,3.08291,11,2027
+Royce O'Neale,Charlotte Hornets,-1.64234,-1.89894,0.256601,3.25002,18,2027
+Isaiah Stewart,Memphis Grizzlies,-1.64637,-1.92547,0.279097,18.6702,19,2027
+Jericho Sims,Milwaukee Bucks,-1.66594,-1.82463,0.158684,2.07492,13,2027
+Cam Christie,Los Angeles Clippers,-1.66965,-1.45267,-0.216974,1.93537,9,2027
+James Wiseman,New York Knicks,-1.67104,-2.40992,0.738874,5.07926,13,2027
+Nate Ament,Milwaukee Bucks,-1.67116,-1.34116,-0.33,18.4099,23,2027
+Noah Clowney,Brooklyn Nets,-1.68273,-1.0421,-0.640626,26.1049,23,2027
+Patrick Williams,Chicago Bulls,-1.6844,-2.0183,0.333901,17.473,16,2027
+Tim Hardaway Jr.,Miami Heat,-1.68457,-0.253466,-1.43111,2.67524,13,2027
+Zack Austin,Cleveland Cavaliers,-1.69556,-1.03046,-0.665103,4.52808,3,2027
+John Tonje,Portland Trail Blazers,-1.70203,-1.13458,-0.567445,2.60407,7,2027
+Moritz Wagner,Brooklyn Nets,-1.70305,-0.879191,-0.823861,9.38087,17,2027
+Bradley Beal,Los Angeles Clippers,-1.70612,-0.78067,-0.925449,9.5951,0,2027
+Emanuel Sharp,Sacramento Kings,-1.70822,-1.70752,-0.000704174,14.734,23,2027
+Yanic Konan Niederhäuser,Los Angeles Clippers,-1.71225,-2.50248,0.790235,6.90136,5,2027
+Nikola Topić,Oklahoma City Thunder,-1.72336,-1.19802,-0.525338,3.22012,4,2027
+Isaac Okoro,Chicago Bulls,-1.7236,-0.708747,-1.01485,26.5987,23,2027
+Bronny James,Los Angeles Lakers,-1.74518,-1.36462,-0.380563,2.39129,7,2027
+Cam Thomas,Utah Jazz,-1.75557,0.531007,-2.28658,15.8596,4,2027
+DeAndre Jordan,New Orleans Pelicans,-1.75746,-3.07164,1.31418,0.816643,6,2027
+Kam Jones,Milwaukee Bucks,-1.75801,-0.995543,-0.76247,1.63217,0,2027
+Aday Mara,Oklahoma City Thunder,-1.79619,-1.27285,-0.523337,22.5833,19,2027
+Josh Dix,Oklahoma City Thunder,-1.80108,-1.63103,-0.170058,2.91026,11,2027
+De'Andre Hunter,Sacramento Kings,-1.80541,-0.971606,-0.833806,34.7235,21,2027
+Nicolas Claxton,Chicago Bulls,-1.80803,-2.01202,0.20399,19.7685,13,2027
+Jordan Poole,New Orleans Pelicans,-1.8131,-0.444477,-1.36862,17.9081,19,2027
+Bilal Coulibaly,Washington Wizards,-1.82158,-1.32591,-0.495672,22.7259,23,2027
+Quinten Post,Memphis Grizzlies,-1.82715,-1.46353,-0.363625,2.92845,16,2027
+Cameron Carr,Los Angeles Lakers,-1.8318,-0.860266,-0.971534,3.44635,8,2027
+Zach LaVine,Sacramento Kings,-1.86365,0.32969,-2.19334,24.3617,16,2027
+Egor Dëmin,Brooklyn Nets,-1.86435,-1.02253,-0.841822,19.4521,17,2027
+Quadir Copeland,Houston Rockets,-1.86652,-1.55037,-0.316151,1.53666,0,2027
+Anfernee Simons,Philadelphia 76ers,-1.8792,0.0762701,-1.95547,21.8462,25,2027
+Maxime Raynaud,Sacramento Kings,-1.89459,-0.778994,-1.1156,18.1593,3,2027
+Karim Lopez,Memphis Grizzlies,-1.90394,-1.5857,-0.318236,1.51011,7,2027
+Anthony Gill,Washington Wizards,-1.91121,-1.55452,-0.356689,2.16846,8,2027
+Caris LeVert,Milwaukee Bucks,-1.92663,-2.35233,0.425697,2.39491,8,2027
+Jae'Sean Tate,Houston Rockets,-1.92982,-2.18039,0.25057,1.9393,13,2027
+Drew Timme,Phoenix Suns,-1.979,-2.16017,0.181168,4.88381,0,2027
+Chaz Lanier,Detroit Pistons,-2.0258,-1.18744,-0.83836,3.69377,12,2027
+Daeqwon Plowden,Sacramento Kings,-2.03504,-0.729271,-1.30577,5.10516,15,2027
+Nikola Vucevic,Orlando Magic,-2.03508,-2.12343,0.0883526,11.3971,19,2027
+Walter Clayton Jr.,Dallas Mavericks,-2.04405,-1.16907,-0.874982,7.38917,22,2027
+Jaden Hardy,Los Angeles Lakers,-2.05561,-0.567755,-1.48786,2.52726,8,2027
+Arthur Kaluma,Los Angeles Lakers,-2.06498,-1.59319,-0.471795,1.8715,0,2027
+Jeremiah Fears,New Orleans Pelicans,-2.06976,-0.819553,-1.25021,30.1859,25,2027
+Jase Richardson,Orlando Magic,-2.08722,-1.26618,-0.821031,2.28693,15,2027
+Chaney Johnson,Brooklyn Nets,-2.09297,-1.83629,-0.256686,3.45702,15,2027
+Mario Hezonja,Cleveland Cavaliers,-2.09626,-1.1482,-0.948057,12.7526,23,2027
+Tarik Biberovic,Dallas Mavericks,-2.10689,-1.62623,-0.480663,1.82974,0,2027
+Maliq Brown,San Antonio Spurs,-2.134,-1.91276,-0.221239,4.62147,2,2027
+Jahmai Mashack,Memphis Grizzlies,-2.14391,-2.83421,0.690305,12.2753,14,2027
+Liam McNeeley,Charlotte Hornets,-2.15224,-1.54546,-0.606776,2.13818,10,2027
+John Ukomadu,Washington Wizards,-2.15776,-1.67861,-0.479151,2.51267,0,2027
+Kylan Boswell,Charlotte Hornets,-2.15936,-1.60089,-0.558473,1.51156,0,2027
+Jayson Kent,Portland Trail Blazers,-2.19375,-1.81976,-0.37399,7.29512,13,2027
+Keaton Wagler,Los Angeles Clippers,-2.20235,-0.587966,-1.61438,18.4703,23,2027
+Bogoljub Marković,Milwaukee Bucks,-2.20245,-2.81947,0.61702,1.19339,3,2027
+Michael Ajayi,Charlotte Hornets,-2.21249,-1.63021,-0.582276,1.53401,0,2027
+Nolan Traore,Brooklyn Nets,-2.21498,-1.16167,-1.05331,15.6158,14,2027
+Kevin McCullar Jr.,Toronto Raptors,-2.22266,-2.16369,-0.0589721,1.3545,0,2027
+Chris Youngblood,Portland Trail Blazers,-2.23936,-1.34475,-0.894615,12.079,9,2027
+Drake Powell,Brooklyn Nets,-2.24398,-1.5588,-0.685181,2.7132,5,2027
+Alex Morales,Orlando Magic,-2.25365,-2.40689,0.153235,2.05641,11,2027
+Christian Anderson,Charlotte Hornets,-2.2596,-1.04985,-1.20975,12.2672,21,2027
+Izaiyah Nelson,Orlando Magic,-2.26125,-1.98563,-0.275616,1.51626,0,2027
+Richie Saunders,Memphis Grizzlies,-2.2639,-1.48665,-0.777246,3.68778,0,2027
 Amari Williams,Boston Celtics,-2.27631,-2.96614,0.689829,1.22631,0,2027
 Dillon Mitchell,Boston Celtics,-2.288,-1.8563,-0.431706,1.50041,1,2027
+Jaden Akins,New York Knicks,-2.29102,-1.59471,-0.696311,1.68896,2,2027
+Spencer Jones,Denver Nuggets,-2.29948,-2.26958,-0.0299032,11.9579,11,2027
 Jalen Wilson,Atlanta Hawks,-2.30772,-1.79878,-0.508945,2.3749,0,2027
-Ryan Nembhard,Denver Nuggets,-2.3114,-1.28393,-1.02747,15.9631,8,2027
-Drake Powell,Brooklyn Nets,-2.31372,-1.60871,-0.705018,3.99357,5,2027
-Ja'Kobi Gillespie,San Antonio Spurs,-2.31718,-1.4331,-0.884082,2.57872,5,2027
-Walter Clayton Jr.,Dallas Mavericks,-2.33123,-1.43339,-0.897834,12.8027,21,2027
-Johni Broome,Minnesota Timberwolves,-2.33337,-2.09212,-0.24125,3.43568,1,2027
-Nique Clifford,Oklahoma City Thunder,-2.33804,-1.9955,-0.342549,6.53196,20,2027
-Gabe Vincent,Sacramento Kings,-2.35191,-1.34966,-1.00225,12.898,5,2027
-Jaden Akins,New York Knicks,-2.35272,-1.61674,-0.735973,1.54316,2,2027
-Jordan Hawkins,Chicago Bulls,-2.36246,-0.787419,-1.57504,14.2277,14,2027
-Rayan Rupert,Philadelphia 76ers,-2.40408,-1.90687,-0.49721,3.76352,5,2027
-Isaiah Evans,Minnesota Timberwolves,-2.4057,-2.11174,-0.293964,4.36333,8,2027
-Jamal Cain,Orlando Magic,-2.42676,-1.64576,-0.781004,2.77362,17,2027
-Carson Cooper,Los Angeles Lakers,-2.44092,-2.58632,0.1454,2.33836,3,2027
-Tyler Bilodeau,Brooklyn Nets,-2.44183,-2.05455,-0.387279,3.94217,1,2027
-Kobe Bufkin,Utah Jazz,-2.45085,-1.83204,-0.618816,2.31144,1,2027
-David Jones,San Antonio Spurs,-2.45234,-2.19976,-0.252579,1.87345,7,2027
-Tyler Nickel,New York Knicks,-2.46581,-1.85882,-0.606991,3.05234,3,2027
+Ja'Kobi Gillespie,San Antonio Spurs,-2.31718,-1.4331,-0.884082,7.61136,5,2027
+Jordan Hawkins,Chicago Bulls,-2.33417,-0.787435,-1.54673,8.7003,14,2027
+Alpha Diallo,Denver Nuggets,-2.3382,-2.22165,-0.116557,3.02043,8,2027
+Rayan Rupert,Philadelphia 76ers,-2.39368,-1.8939,-0.499788,3.52349,5,2027
+Gabe Vincent,Sacramento Kings,-2.40186,-1.48653,-0.91533,13.5195,6,2027
+Isaiah Evans,Minnesota Timberwolves,-2.40578,-2.11161,-0.294173,2.02156,8,2027
+Tyler Nickel,New York Knicks,-2.41532,-1.82498,-0.59034,2.45426,3,2027
+Jamal Cain,Orlando Magic,-2.42772,-1.64566,-0.782064,2.56749,17,2027
+Nique Clifford,Oklahoma City Thunder,-2.43236,-2.08769,-0.34467,7.55363,21,2027
+Kobe Bufkin,Utah Jazz,-2.43866,-1.83166,-0.607,1.91439,1,2027
+David Jones,San Antonio Spurs,-2.45234,-2.19976,-0.252579,6.78665,7,2027
+Sean Pedulla,Sacramento Kings,-2.45884,-1.4904,-0.968447,1.58254,0,2027
+Micah Peavy,Oklahoma City Thunder,-2.46697,-2.6354,0.16843,7.81235,18,2027
+Tre Mann,Washington Wizards,-2.47676,-2.25792,-0.218845,1.70211,12,2027
 Chris Cenac Jr.,Boston Celtics,-2.4802,-2.39103,-0.0891748,1.92188,10,2027
-Dailyn Swain,Chicago Bulls,-2.48354,-1.96457,-0.518971,10.0782,7,2027
-Carter Bryant,San Antonio Spurs,-2.48836,-2.14528,-0.343074,16.2667,24,2027
-Sean Pedulla,Sacramento Kings,-2.48857,-1.48537,-1.0032,2.14578,0,2027
-Micah Peavy,Oklahoma City Thunder,-2.50465,-2.64833,0.143688,13.8249,17,2027
-Tre Mann,Washington Wizards,-2.51532,-2.25797,-0.257352,1.96392,12,2027
-Jayson Kent,Portland Trail Blazers,-2.51629,-1.96388,-0.552413,9.00033,12,2027
-Bruce Thornton,Houston Rockets,-2.53517,-1.09714,-1.43802,1.78069,13,2027
-Vladislav Goldin,Miami Heat,-2.53921,-2.45208,-0.0871278,1.03447,0,2027
-Joshua Jefferson,Brooklyn Nets,-2.5838,-2.08399,-0.499812,2.12635,1,2027
-Nick Martinelli,Los Angeles Clippers,-2.58929,-1.91445,-0.674835,1.51833,6,2027
-Khris Middleton,Washington Wizards,-2.62122,-1.87746,-0.743758,10.5421,15,2027
-Terance Mann,Brooklyn Nets,-2.63565,-2.15769,-0.47796,4.30905,12,2027
-Tarris Reed Jr.,San Antonio Spurs,-2.64472,-2.80848,0.163763,4.80814,14,2027
-Ousmane Dieng,Milwaukee Bucks,-2.6712,-1.3436,-1.3276,21.1172,14,2027
-Ebuka Okorie,Detroit Pistons,-2.6767,-1.74022,-0.936482,3.95168,5,2027
-Will Riley,Washington Wizards,-2.68326,-1.15785,-1.52541,17.7093,20,2027
-Jarace Walker,Indiana Pacers,-2.69083,-1.94091,-0.749921,6.38764,20,2027
-Julian Reese,New Orleans Pelicans,-2.72752,-2.72022,-0.00730488,1.20053,6,2027
-Isaiah Collier,Utah Jazz,-2.74782,-1.58822,-1.15959,10.0792,17,2027
-Alex Karaban,Sacramento Kings,-2.77382,-2.53581,-0.23801,3.03431,9,2027
-Ugonna Onyenso,Detroit Pistons,-2.79692,-2.94114,0.144217,2.22421,0,2027
-Ben Saraf,Brooklyn Nets,-2.81857,-2.39788,-0.420692,3.86108,2,2027
-Nate Ament,Milwaukee Bucks,-2.82626,-2.04894,-0.777326,13.9211,22,2027
-Isaac Jones,Detroit Pistons,-2.82627,-2.6064,-0.219872,2.71235,6,2027
-Bennedict Mathurin,New Orleans Pelicans,-2.83184,-1.34642,-1.48542,5.41041,13,2027
-Gary Trent Jr.,Milwaukee Bucks,-2.83773,-1.0021,-1.83563,2.06046,10,2027
-Sergio de Larrea,Dallas Mavericks,-2.83817,-1.87302,-0.965156,5.73627,4,2027
-Tre Johnson,Washington Wizards,-2.84068,-0.911098,-1.92958,16.7925,21,2027
-Labaron Philon,Philadelphia 76ers,-2.86711,-1.93657,-0.930541,4.56151,17,2027
-Tyus Jones,Denver Nuggets,-2.87159,-1.96594,-0.905657,3.25711,17,2027
-Jayden Quaintance,San Antonio Spurs,-2.92797,-2.74679,-0.181181,2.61201,0,2027
-Dennis Schroder,Charlotte Hornets,-2.93663,-1.64474,-1.29189,19.2327,10,2027
-Carlton Carrington,Washington Wizards,-2.93719,-1.31947,-1.61772,5.08308,19,2027
+Carter Bryant,San Antonio Spurs,-2.48836,-2.14528,-0.343074,24.3296,24,2027
+Tyler Bilodeau,Brooklyn Nets,-2.49135,-2.02978,-0.461572,2.10796,2,2027
+AJ Dybantsa,Washington Wizards,-2.50846,-1.22563,-1.28283,34.5187,20,2027
+Dailyn Swain,Chicago Bulls,-2.51692,-1.96543,-0.551491,5.3492,7,2027
+Vladislav Goldin,Miami Heat,-2.59314,-2.45348,-0.139655,1.09933,0,2027
+Joshua Jefferson,Brooklyn Nets,-2.59617,-2.11256,-0.483611,1.69639,1,2027
+Ryan Nembhard,Denver Nuggets,-2.60405,-1.50469,-1.09936,13.0879,9,2027
+Bruce Thornton,Houston Rockets,-2.6095,-1.1205,-1.489,2.58452,14,2027
+Tyrese Proctor,Cleveland Cavaliers,-2.61227,-1.32158,-1.29069,19.923,23,2027
+Terance Mann,Brooklyn Nets,-2.63565,-2.15769,-0.47796,2.22332,12,2027
+Ousmane Dieng,Milwaukee Bucks,-2.63811,-1.34638,-1.29173,16.6606,15,2027
+Nick Martinelli,Los Angeles Clippers,-2.64263,-1.96028,-0.682349,1.70226,6,2027
+Tarris Reed Jr.,San Antonio Spurs,-2.64472,-2.80848,0.163763,13.3421,14,2027
+Jarace Walker,Indiana Pacers,-2.66153,-1.94024,-0.721285,3.83005,20,2027
+Will Riley,Washington Wizards,-2.67153,-1.18824,-1.48329,16.1722,21,2027
+Julian Reese,New Orleans Pelicans,-2.70103,-2.69408,-0.00695092,1.72405,6,2027
+Labaron Philon,Philadelphia 76ers,-2.71032,-1.61619,-1.09413,6.04642,18,2027
+Khris Middleton,Washington Wizards,-2.72458,-2.00472,-0.719864,12.8807,16,2027
+Isaiah Collier,Utah Jazz,-2.73113,-1.58841,-1.14272,4.27678,17,2027
+Ugonna Onyenso,Detroit Pistons,-2.74145,-2.91385,0.172398,1.39458,0,2027
+Alex Karaban,Sacramento Kings,-2.75203,-2.5158,-0.236234,2.09267,9,2027
+Bennedict Mathurin,New Orleans Pelicans,-2.8124,-1.33924,-1.47316,5.61776,13,2027
+Ben Saraf,Brooklyn Nets,-2.81552,-2.39434,-0.421183,2.96211,2,2027
+Morez Johnson Jr.,Dallas Mavericks,-2.81591,-2.11476,-0.701154,17.1665,22,2027
+Isaac Jones,Detroit Pistons,-2.82085,-2.59818,-0.222668,1.1423,6,2027
+Gary Trent Jr.,Milwaukee Bucks,-2.83365,-1.00263,-1.83102,1.87776,10,2027
+Sergio de Larrea,Dallas Mavericks,-2.865,-1.87335,-0.991652,3.82412,4,2027
+Tre Johnson,Washington Wizards,-2.8796,-0.877686,-2.00192,18.1993,22,2027
+Carlton Carrington,Washington Wizards,-2.91104,-1.29974,-1.6113,3.99812,19,2027
+Jayden Quaintance,San Antonio Spurs,-2.92797,-2.74679,-0.181181,5.85452,0,2027
+Johni Broome,Minnesota Timberwolves,-2.95256,-2.45236,-0.500198,5.99782,2,2027
+Dennis Schroder,Charlotte Hornets,-2.95366,-1.64711,-1.30655,18.3115,11,2027
+DeMar DeRozan,Denver Nuggets,-2.96979,-0.748358,-2.22143,21.3086,20,2027
 Kingston Flemings,Atlanta Hawks,-2.9775,-2.07792,-0.899574,26.1325,19,2027
-Morez Johnson Jr.,Dallas Mavericks,-2.98482,-2.41101,-0.573815,18.0248,21,2027
-Cody Williams,Minnesota Timberwolves,-3.00782,-2.08183,-0.925989,12.7824,13,2027
-Felix Okpara,Washington Wizards,-3.0459,-2.98262,-0.0632816,1.37393,3,2027
-DeMar DeRozan,Denver Nuggets,-3.06933,-0.8983,-2.17103,21.9627,19,2027
+Cody Williams,Minnesota Timberwolves,-3.00978,-2.08855,-0.921225,5.60461,13,2027
+Tyus Jones,Denver Nuggets,-3.01212,-2.0199,-0.992218,2.93207,18,2027
+Felix Okpara,Washington Wizards,-3.0459,-2.98262,-0.0632816,1.33767,3,2027
+"Ernest Udeh, Jr.",Cleveland Cavaliers,-3.06141,-3.11968,0.058272,1.31934,1,2027
 Rafael Castro,Atlanta Hawks,-3.06994,-2.91671,-0.153232,1.64604,0,2027
-Malik Dia,New Orleans Pelicans,-3.1209,-2.72388,-0.397019,1.01868,2,2027
-Nate Bittle,Toronto Raptors,-3.14703,-3.20568,0.0586415,2.5962,1,2027
-"Ernest Udeh, Jr.",Cleveland Cavaliers,-3.15141,-3.12197,-0.0294351,1.01145,1,2027
-Tre Donaldson,Miami Heat,-3.16622,-2.2953,-0.870926,1.59452,3,2027
-AJ Johnson,New Orleans Pelicans,-3.26178,-2.1659,-1.09588,1.20723,7,2027
+Malik Dia,New Orleans Pelicans,-3.08369,-2.68969,-0.393998,1.47151,2,2027
+Ebuka Okorie,Detroit Pistons,-3.10753,-1.97839,-1.12914,10.455,6,2027
+Tre Donaldson,Miami Heat,-3.16622,-2.2953,-0.870926,1.52759,3,2027
+Nate Bittle,Toronto Raptors,-3.22764,-3.27973,0.0520974,1.81735,1,2027
+AJ Johnson,New Orleans Pelicans,-3.25409,-2.15939,-1.0947,1.66846,7,2027
 Henri Veesaar,Atlanta Hawks,-3.29509,-2.88497,-0.410115,1.17215,0,2027
-Koa Peat,Phoenix Suns,-3.30045,-2.60665,-0.693801,1.59119,12,2027
-Caleb Love,Philadelphia 76ers,-3.39391,-1.72236,-1.67155,2.3696,5,2027
-Jonas Aidoo,Utah Jazz,-3.40818,-3.11865,-0.289533,1.747,1,2027
-Jaron Pierre Jr.,New Orleans Pelicans,-3.43155,-2.27507,-1.15647,2.51526,7,2027
-Khalifa Diop,Cleveland Cavaliers,-3.46721,-2.75289,-0.714319,1.11978,2,2027
-Kyle Kuzma,Milwaukee Bucks,-3.48208,-1.9081,-1.57397,26.2534,22,2027
-Bryce Hopkins,Denver Nuggets,-3.63598,-2.54799,-1.08799,4.32844,9,2027
+Koa Peat,Phoenix Suns,-3.31331,-2.6072,-0.706106,2.67726,13,2027
+Kyle Kuzma,Milwaukee Bucks,-3.37331,-1.93769,-1.43562,26.9328,23,2027
+Caleb Love,Philadelphia 76ers,-3.39473,-1.72528,-1.66945,2.24639,5,2027
+Jonas Aidoo,Utah Jazz,-3.4118,-3.11881,-0.292991,1.6966,1,2027
+Jaron Pierre Jr.,New Orleans Pelicans,-3.45271,-2.27562,-1.17709,2.96476,7,2027
+Khalifa Diop,Cleveland Cavaliers,-3.4673,-2.75289,-0.714407,1.24658,2,2027
+Bryce Hopkins,Denver Nuggets,-3.63598,-2.54799,-1.08799,3.88681,9,2027

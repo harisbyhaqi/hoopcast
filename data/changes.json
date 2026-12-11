@@ -1,5 +1,14 @@
 [
  {
+  "kind": "status_change",
+  "team": "NYK",
+  "player": "OG Anunoby",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Hamstring",
+  "time": "2026-12-11T10:00:40-0500"
+ },
+ {
   "kind": "traded",
   "team": "NOP",
   "player": "Terance Mann",
@@ -8079,15 +8088,6 @@
   "from": "out",
   "to": "day-to-day",
   "injury": "Hip Soreness",
-  "time": "2026-11-15T12:45:54-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MEM",
-  "player": "GG Jackson",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Foot",
   "time": "2026-11-15T12:45:54-0500"
  }
 ]
