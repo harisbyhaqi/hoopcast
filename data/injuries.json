@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:15:36-0500",
+ "generated": "2026-12-10T19:45:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -698,12 +698,12 @@
    "team": "PHX",
    "player_id": "3913174",
    "player": "Luke Kennard",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Back",
-   "return_date": "2026-12-10",
-   "updated": "2026-12-11T00:01Z",
-   "comment": "Kennard (back) is questionable for Thursday's game against the Thunder, according to Hayden Cilley of ClutchPoints.com."
+   "return_date": "2026-12-12",
+   "updated": "2026-12-11T00:19Z",
+   "comment": "Kennard (back) is out for Thursday's game against the Thunder, Hayden Cilley of ClutchPoints.com reports."
   },
   {
    "team": "PHX",
