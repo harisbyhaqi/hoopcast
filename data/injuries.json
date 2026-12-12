@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T16:45:31-0500",
+ "generated": "2026-12-12T18:45:42-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -80,14 +80,36 @@
   },
   {
    "team": "BKN",
-   "player_id": "4702670",
-   "player": "Grant Nelson",
+   "player_id": "4277956",
+   "player": "Jordan Poole",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
+   "injury": "Not Injury Related",
    "return_date": "2026-12-13",
-   "updated": "2026-12-11T02:40Z",
-   "comment": "Nelson won't return to Thursday's game against New Orleans due to a right ankle sprain. He'll finish with two points (1-2 FG, three rebounds, five assists and one block in 16 minutes."
+   "updated": "2026-12-12T21:59Z",
+   "comment": "Poole (trade pending) is considered questionable for Sunday's game against the Celtics, C.J. Holmes of the New York Daily News reports."
+  },
+  {
+   "team": "BKN",
+   "player_id": "4397688",
+   "player": "Trey Murphy III",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Undisclosed",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-12T21:53Z",
+   "comment": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports."
+  },
+  {
+   "team": "BKN",
+   "player_id": "4702670",
+   "player": "Grant Nelson",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T21:49Z",
+   "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports."
   },
   {
    "team": "BKN",
@@ -154,28 +176,6 @@
    "return_date": "2026-12-21",
    "updated": "2026-12-10T16:41Z",
    "comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports."
-  },
-  {
-   "team": "CLE",
-   "player_id": "4701233",
-   "player": "Craig Porter Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-11T19:49Z",
-   "comment": "Porter (illness) is questionable for Saturday's game against the Warriors."
-  },
-  {
-   "team": "CLE",
-   "player_id": "5041951",
-   "player": "Meleek Thomas",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-11T19:47Z",
-   "comment": "Thomas (illness) is questionable for Saturday's game against the Warriors."
   },
   {
    "team": "CLE",
@@ -256,36 +256,36 @@
   },
   {
    "team": "DET",
+   "player_id": "4278562",
+   "player": "Paul Reed",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T21:43Z",
+   "comment": "Reed (ankle) has been ruled out for Sunday's game against the Pacers."
+  },
+  {
+   "team": "DET",
+   "player_id": "2596112",
+   "player": "Javonte Green",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Groin Strain",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T21:42Z",
+   "comment": "Green (groin) is out for Sunday's game in Indiana."
+  },
+  {
+   "team": "DET",
    "player_id": "4433621",
    "player": "Jalen Duren",
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-13",
-   "updated": "2026-12-11T20:19Z",
-   "comment": "Duren (ankle) has been cleared to resume on-court activity and is considered day-to-day, Hunter Patterson of The Athletic reports."
-  },
-  {
-   "team": "DET",
-   "player_id": "4278562",
-   "player": "Paul Reed",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-11T03:25Z",
-   "comment": "Reed (ankle) has been ruled out for Thursday's game against the 76ers."
-  },
-  {
-   "team": "DET",
-   "player_id": "2596112",
-   "player": "Javonte Green",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Groin Strain",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-11T03:25Z",
-   "comment": "Green (groin) has been ruled out for Thursday's game against the 76ers."
+   "updated": "2026-12-12T21:40Z",
+   "comment": "Duren (ankle) won't play Sunday against the Pacers."
   },
   {
    "team": "DET",
@@ -374,6 +374,17 @@
    "return_date": "2027-01-02",
    "updated": "2026-11-06T21:26Z",
    "comment": "Porzingis announced on his social media that he's stepping away from basketball."
+  },
+  {
+   "team": "IND",
+   "player_id": "4396993",
+   "player": "Tyrese Haliburton",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Calf Soreness",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-12T22:11Z",
+   "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf."
   },
   {
    "team": "IND",
@@ -709,12 +720,12 @@
    "team": "ORL",
    "player_id": "4593034",
    "player": "Alex Morales",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Thumb Sprain",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-11T22:36Z",
-   "comment": "Morales is questionable for Saturday's game against the 76ers due to a sprained left thumb."
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T23:04Z",
+   "comment": "Morales (thumb) is out for Saturday's game against the 76ers."
   },
   {
    "team": "ORL",
@@ -801,7 +812,7 @@
    "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-12T21:18Z",
+   "updated": "2026-12-12T23:32Z",
    "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
   },
   {
@@ -885,23 +896,34 @@
    "team": "SAS",
    "player_id": "4066259",
    "player": "De'Aaron Fox",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Hamstring",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-12T06:43Z",
-   "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports."
+   "return_date": "2026-12-15",
+   "updated": "2026-12-12T23:31Z",
+   "comment": "Fox (hamstring) is out for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports."
   },
   {
    "team": "SAS",
-   "player_id": "3064560",
-   "player": "Luke Kornet",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Personal",
+   "player_id": "5037871",
+   "player": "Dylan Harper",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Soreness",
    "return_date": "2026-12-13",
-   "updated": "2026-12-10T17:35Z",
-   "comment": "Kornet (personal) has been ruled out for Friday's NBA Cup championship game against Boston."
+   "updated": "2026-12-12T23:30Z",
+   "comment": "Harper (ankle) is listed as questionable for Sunday's game against the Clippers, Paul Garcia of ProjectSpurs.com reports."
+  },
+  {
+   "team": "SAS",
+   "player_id": "5104157",
+   "player": "Victor Wembanyama",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hip Bruise",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-12T23:27Z",
+   "comment": "Wembanyama is questionable to play Sunday against the Clippers due to a left hip contusion, Paul Garcia of ProjectSpurs.com reports."
   },
   {
    "team": "SAS",
@@ -911,8 +933,8 @@
    "status_raw": "Out",
    "injury": "Calf Strain",
    "return_date": "2026-12-13",
-   "updated": "2026-12-10T17:28Z",
-   "comment": "Harris (calf) has been ruled out for Friday's game against Boston."
+   "updated": "2026-12-12T23:24Z",
+   "comment": "Harris (calf) is expected to make his season debut on Sunday versus the Clippers, Shams Charania of ESPN reportts."
   },
   {
    "team": "SAS",
@@ -935,6 +957,17 @@
    "return_date": "2026-12-13",
    "updated": "2026-12-03T23:20Z",
    "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks."
+  },
+  {
+   "team": "TOR",
+   "player_id": "5093267",
+   "player": "Collin Murray-Boyles",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Lower Leg Bruise",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-12T22:18Z",
+   "comment": "Murray-Boyles is questionable for Sunday's game against the Thunder due to a shin contusion, Josh Lewenberg of TSN.ca reports."
   },
   {
    "team": "TOR",
