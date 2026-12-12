@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:00:40-0500",
+ "generated": "2026-12-11T19:45:41-0500",
  "teams": {
   "ATL": [
    {
@@ -268,7 +268,7 @@
     "player_id": "4397688",
     "player": "Trey Murphy III",
     "position": "F",
-    "jersey": ""
+    "jersey": "25"
    },
    {
     "player_id": "4702670",
@@ -280,7 +280,7 @@
     "player_id": "4277956",
     "player": "Jordan Poole",
     "position": "G",
-    "jersey": ""
+    "jersey": "3"
    },
    {
     "player_id": "5037873",
@@ -2566,7 +2566,7 @@
     "player_id": "3907497",
     "player": "Dejounte Murray",
     "position": "G",
-    "jersey": ""
+    "jersey": "5"
    },
    {
     "player_id": "5041953",
