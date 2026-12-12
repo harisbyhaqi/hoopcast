@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:45:41-0500",
+ "generated": "2026-12-11T23:00:29-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -746,7 +746,7 @@
    "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-12T00:34Z",
+   "updated": "2026-12-12T03:01Z",
    "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
   },
   {
@@ -764,12 +764,12 @@
    "team": "POR",
    "player_id": "3995",
    "player": "Jrue Holiday",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Shoulder Soreness",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-11T04:17Z",
-   "comment": "Holiday (shoulder) is out for Thursday's game in Dallas."
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Shoulder Strain",
+   "return_date": "2026-12-15",
+   "updated": "2026-12-12T01:18Z",
+   "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks."
   },
   {
    "team": "POR",
@@ -779,8 +779,8 @@
    "status_raw": "Out",
    "injury": "Calf Soreness",
    "return_date": "2026-12-12",
-   "updated": "2026-12-09T22:58Z",
-   "comment": "Lillard (calf) is out for Thursday's game against Dallas."
+   "updated": "2026-12-12T01:16Z",
+   "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks."
   },
   {
    "team": "POR",
@@ -825,6 +825,17 @@
    "return_date": "2027-10-01",
    "updated": "2026-10-21T04:22Z",
    "comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
+  },
+  {
+   "team": "SAS",
+   "player_id": "4066259",
+   "player": "De'Aaron Fox",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hamstring",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-12T02:48Z",
+   "comment": "Fox won't return to Friday's NBA Cup game against the Celtics due to a right hamstring injury, NBA reporter Matthew Tynan reports."
   },
   {
    "team": "SAS",

@@ -1,5 +1,22 @@
 [
  {
+  "kind": "status_change",
+  "team": "POR",
+  "player": "Jrue Holiday",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Shoulder Strain",
+  "time": "2026-12-11T23:00:29-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "SAS",
+  "player": "De'Aaron Fox",
+  "to": "out",
+  "injury": "Hamstring",
+  "time": "2026-12-11T23:00:29-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "GSW",
   "player": "Charles Bassey",
@@ -8056,24 +8073,6 @@
   "from": "out",
   "to": "day-to-day",
   "injury": "Finger Sprain",
-  "time": "2026-11-15T12:45:54-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CHI",
-  "player": "Nic Claxton",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Hamstring",
-  "time": "2026-11-15T12:45:54-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CHI",
-  "player": "Tobe Awaka",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Back",
   "time": "2026-11-15T12:45:54-0500"
  }
 ]

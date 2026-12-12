@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:45:47-05:00",
+ "generated": "2026-12-11T23:00:32-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -82,7 +82,7 @@
    ]
   },
   "BOS": {
-   "roster": 6.41,
+   "roster": 6.42,
    "market": 3.7,
    "prior": 5.06,
    "rotation": [
@@ -126,7 +126,7 @@
      "rating": 1.2,
      "o": -0.4,
      "d": 1.6,
-     "min": 19.9
+     "min": 20.0
     },
     {
      "player": "Luka Garza",
@@ -161,7 +161,7 @@
      "rating": -0.9,
      "o": -1.7,
      "d": 0.8,
-     "min": 5.0
+     "min": 4.9
     }
    ]
   },
@@ -1706,7 +1706,7 @@
    ]
   },
   "ORL": {
-   "roster": 1.42,
+   "roster": 1.41,
    "market": 0.93,
    "prior": 1.17,
    "rotation": [
@@ -2156,7 +2156,7 @@
      "rating": -0.6,
      "o": -0.3,
      "d": -0.3,
-     "min": 15.8
+     "min": 15.7
     },
     {
      "player": "Luke Kornet",
