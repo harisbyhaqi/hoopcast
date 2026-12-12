@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T10:00:40-0500",
+ "generated": "2026-12-12T16:45:31-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -57,6 +57,28 @@
    "comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
   },
   {
+   "team": "BOS",
+   "player_id": "4251",
+   "player": "Paul George",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Rest",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-12T21:20Z",
+   "comment": "George (rest) is listed as questionable for Sunday's game against the Nets, Jack Simone of BostonSportsJournal.com reports."
+  },
+  {
+   "team": "BOS",
+   "player_id": "4397424",
+   "player": "Neemias Queta",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Rest",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-12T21:16Z",
+   "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
+  },
+  {
    "team": "BKN",
    "player_id": "4702670",
    "player": "Grant Nelson",
@@ -99,6 +121,28 @@
    "return_date": "2026-12-18",
    "updated": "2026-12-10T22:44Z",
    "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports."
+  },
+  {
+   "team": "CHI",
+   "player_id": "5044385",
+   "player": "Leonard Miller",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-13",
+   "updated": "2026-12-12T20:40Z",
+   "comment": "Miller is questionable for Sunday's game against the Rockets due to illness."
+  },
+  {
+   "team": "CHI",
+   "player_id": "2595516",
+   "player": "Norman Powell",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hamstring",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T20:37Z",
+   "comment": "Powell (hamstring management) is out for Sunday's game against the Rockets."
   },
   {
    "team": "CHI",
@@ -154,6 +198,17 @@
    "return_date": "2026-12-15",
    "updated": "2026-11-30T18:16Z",
    "comment": "Tomlin was recently re-evaluated, with imaging revealing no significant improvement in the back injury."
+  },
+  {
+   "team": "DAL",
+   "player_id": "6442",
+   "player": "Kyrie Irving",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Thumb Not Specified",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T18:25Z",
+   "comment": "Mavericks head coach Dusty May stated Irving suffered a fractured left thumb in Thursday's 129-95 win over Phoenix, Mike Curtis of The Dallas Morning News reports."
   },
   {
    "team": "DAL",
@@ -262,8 +317,19 @@
    "status_raw": "Day-To-Day",
    "injury": "Back Spasms",
    "return_date": "2026-12-12",
-   "updated": "2026-12-11T18:39Z",
-   "comment": "Melton is questionable for Saturday's game Cleveland Denver due to right lower-back tightness."
+   "updated": "2026-12-12T17:50Z",
+   "comment": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers."
+  },
+  {
+   "team": "GSW",
+   "player_id": "6589",
+   "player": "Draymond Green",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Shoulder Not Specified",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T17:43Z",
+   "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland."
   },
   {
    "team": "GSW",
@@ -275,17 +341,6 @@
    "return_date": "2026-12-12",
    "updated": "2026-12-11T18:36Z",
    "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness."
-  },
-  {
-   "team": "GSW",
-   "player_id": "6589",
-   "player": "Draymond Green",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Neck Not Specified",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-11T18:33Z",
-   "comment": "Green is questionable for Saturday's game against the Cavaliers due to a stiff neck."
   },
   {
    "team": "GSW",
@@ -434,23 +489,23 @@
    "team": "MIA",
    "player_id": "4601025",
    "player": "Pelle Larsson",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-11T21:52Z",
-   "comment": "Larsson (ankle) is doubtful for Saturday's game against the Knicks."
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T17:58Z",
+   "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks."
   },
   {
    "team": "MIL",
    "player_id": "4277843",
    "player": "Gary Trent Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Groin",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-11T21:38Z",
-   "comment": "Trent (adductor) is listed as questionable for Saturday's game at Memphis."
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Groin Soreness",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T21:18Z",
+   "comment": "Trent (groin) won't play Saturday against the Grizzlies."
   },
   {
    "team": "MIL",
@@ -473,6 +528,17 @@
    "return_date": "2027-01-12",
    "updated": "2026-11-30T19:18Z",
    "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
+  },
+  {
+   "team": "MIN",
+   "player_id": "4432847",
+   "player": "Terrence Shannon Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Wrist Bruise",
+   "return_date": "2026-12-12",
+   "updated": "2026-12-12T18:10Z",
+   "comment": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix."
   },
   {
    "team": "MIN",
@@ -550,17 +616,6 @@
    "return_date": "2026-12-13",
    "updated": "2026-12-10T23:34Z",
    "comment": "Mathurin (foot) is out for Thursday's game against the Nets."
-  },
-  {
-   "team": "NOP",
-   "player_id": "4683742",
-   "player": "Julian Reese",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-11",
-   "updated": "2026-11-25T16:11Z",
-   "comment": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday."
   },
   {
    "team": "NYK",
@@ -746,7 +801,7 @@
    "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-12T14:46Z",
+   "updated": "2026-12-12T21:18Z",
    "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
   },
   {
@@ -889,8 +944,8 @@
    "status_raw": "Out",
    "injury": "Knee Inflammation",
    "return_date": "2026-12-22",
-   "updated": "2026-12-11T04:28Z",
-   "comment": "Leonard (knee) was recalled from the G League's Raptors 905 on Thursday, Vivek Jacob of the Raptors' official site reports."
+   "updated": "2026-12-12T17:10Z",
+   "comment": "Leonard (knee) did not practice Saturday, though he participated in individual workouts, Josh Lewenberg of TSN.ca reports."
   },
   {
    "team": "TOR",
@@ -949,6 +1004,17 @@
   },
   {
    "team": "WAS",
+   "player_id": "4278129",
+   "player": "Deandre Ayton",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Achilles",
+   "return_date": "2026-12-12",
+   "updated": "2026-12-12T17:33Z",
+   "comment": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets."
+  },
+  {
+   "team": "WAS",
    "player_id": "4997537",
    "player": "Tristan Vukcevic",
    "status": "out",
@@ -957,17 +1023,6 @@
    "return_date": "2026-12-14",
    "updated": "2026-12-02T20:48Z",
    "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
-  },
-  {
-   "team": "WAS",
-   "player_id": "5105841",
-   "player": "Felix Okpara",
-   "status": "out",
-   "status_raw": "Suspension",
-   "injury": "Suspension",
-   "return_date": "2026-12-12",
-   "updated": "2026-11-29T22:24Z",
-   "comment": "Okpara (illness) is available for Friday's game against Toronto."
   },
   {
    "team": "WAS",
