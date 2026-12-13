@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:45:43-05:00",
+ "generated": "2026-12-13T17:45:40-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -82,7 +82,7 @@
    ]
   },
   "BOS": {
-   "roster": 6.29,
+   "roster": 6.3,
    "market": 3.7,
    "prior": 5.0,
    "rotation": [
@@ -154,14 +154,14 @@
      "rating": -0.2,
      "o": -0.3,
      "d": 0.2,
-     "min": 12.7
+     "min": 12.8
     },
     {
      "player": "Mike Conley",
      "rating": -0.9,
      "o": -1.7,
      "d": 0.7,
-     "min": 4.9
+     "min": 4.7
     }
    ]
   },
@@ -189,7 +189,7 @@
      "rating": 1.9,
      "o": 0.3,
      "d": 1.6,
-     "min": 26.4
+     "min": 26.5
     },
     {
      "player": "Keon Ellis",
@@ -210,14 +210,14 @@
      "rating": -0.9,
      "o": -1.2,
      "d": 0.2,
-     "min": 20.8
+     "min": 20.9
     },
     {
      "player": "Mikel Brown Jr.",
      "rating": -1.0,
      "o": -0.0,
      "d": -1.0,
-     "min": 20.6
+     "min": 20.7
     },
     {
      "player": "Grant Nelson",
@@ -245,7 +245,7 @@
      "rating": -1.9,
      "o": -1.0,
      "d": -0.8,
-     "min": 9.6
+     "min": 9.5
     }
    ]
   },
@@ -672,7 +672,7 @@
   "DET": {
    "roster": 2.85,
    "market": 2.96,
-   "prior": 2.91,
+   "prior": 2.9,
    "rotation": [
     {
      "player": "Cade Cunningham",
@@ -1706,7 +1706,7 @@
    ]
   },
   "ORL": {
-   "roster": 1.33,
+   "roster": 1.32,
    "market": 0.93,
    "prior": 1.13,
    "rotation": [
@@ -1783,7 +1783,7 @@
    ]
   },
   "PHI": {
-   "roster": 0.45,
+   "roster": 0.44,
    "market": 3.52,
    "prior": 1.98,
    "rotation": [
@@ -2014,7 +2014,7 @@
    ]
   },
   "SAC": {
-   "roster": -7.9,
+   "roster": -7.91,
    "market": -7.59,
    "prior": -7.75,
    "rotation": [

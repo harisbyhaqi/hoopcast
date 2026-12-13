@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:45:36-0500",
+ "generated": "2026-12-13T17:45:34-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -324,12 +324,12 @@
    "team": "GSW",
    "player_id": "6589",
    "player": "Draymond Green",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Shoulder Not Specified",
    "return_date": "2026-12-14",
-   "updated": "2026-12-12T17:43Z",
-   "comment": "Green (shoulder) is listed as out for Saturday's game in Cleveland."
+   "updated": "2026-12-13T22:26Z",
+   "comment": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies."
   },
   {
    "team": "GSW",
@@ -500,12 +500,12 @@
    "team": "MIA",
    "player_id": "4601025",
    "player": "Pelle Larsson",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle",
    "return_date": "2026-12-14",
-   "updated": "2026-12-12T17:58Z",
-   "comment": "Larsson (ankle) is listed as out for Saturday's game versus the Knicks."
+   "updated": "2026-12-13T22:14Z",
+   "comment": "Larsson (ankle) is questionable for Monday's game against the Bulls."
   },
   {
    "team": "MIL",
@@ -718,17 +718,6 @@
   },
   {
    "team": "ORL",
-   "player_id": "4593034",
-   "player": "Alex Morales",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Thumb Sprain",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-12T23:04Z",
-   "comment": "Morales (thumb) is out for Saturday's game against the 76ers."
-  },
-  {
-   "team": "ORL",
    "player_id": "5107251",
    "player": "Izaiyah Nelson",
    "status": "out",
@@ -773,14 +762,14 @@
   },
   {
    "team": "PHI",
-   "player_id": "3912848",
-   "player": "Dean Wade",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring",
+   "player_id": "4870562",
+   "player": "Dominick Barlow",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee Sprain",
    "return_date": "2026-12-14",
-   "updated": "2026-12-11T22:13Z",
-   "comment": "Wade (hamstring/illness) won't play in Saturday's game against the Magic, Kyle Neubeck of AllPHLY.com reports."
+   "updated": "2026-12-13T22:16Z",
+   "comment": "Barlow (knee) is listed as probable for Monday's game against the Magic."
   },
   {
    "team": "PHI",
@@ -789,9 +778,20 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Hamstring",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-11T22:06Z",
-   "comment": "Brown (hamstring) won't play Saturday against the Magic, Kyle Neubeck of AllPHLY.com reports."
+   "return_date": "2026-12-17",
+   "updated": "2026-12-13T22:14Z",
+   "comment": "Brown (hamstring) is listed as out for Monday's game versus Orlando."
+  },
+  {
+   "team": "PHI",
+   "player_id": "3912848",
+   "player": "Dean Wade",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hamstring",
+   "return_date": "2026-12-17",
+   "updated": "2026-12-13T22:13Z",
+   "comment": "Wade (hamstring) won't play in Monday's game against Orlando."
   },
   {
    "team": "PHI",
@@ -812,7 +812,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-14",
-   "updated": "2026-12-13T21:33Z",
+   "updated": "2026-12-13T22:36Z",
    "comment": "Kennard (back) won't play in Saturday's game against Minnesota."
   },
   {
@@ -1012,6 +1012,17 @@
    "return_date": "2026-12-16",
    "updated": "2026-12-05T21:34Z",
    "comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
+  },
+  {
+   "team": "WAS",
+   "player_id": "5174563",
+   "player": "Kyshawn George",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Wrist Bruise",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-13T21:58Z",
+   "comment": "George (wrist) is listed as questionable for Monday's game against the Celtics."
   },
   {
    "team": "WAS",
