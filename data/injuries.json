@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:15:28-0500",
+ "generated": "2026-12-12T19:45:39-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -531,6 +531,17 @@
   },
   {
    "team": "MIN",
+   "player_id": "4432247",
+   "player": "Jaylen Clark",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hamstring Strain",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-13T00:10Z",
+   "comment": "Clark (hamstring) has been ruled out for Saturday's game against the Suns."
+  },
+  {
+   "team": "MIN",
    "player_id": "4432847",
    "player": "Terrence Shannon Jr.",
    "status": "out",
@@ -550,17 +561,6 @@
    "return_date": "2026-12-12",
    "updated": "2026-12-12T00:11Z",
    "comment": "Beringer (knee) is listed as questionable for Saturday's game against the Suns."
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432247",
-   "player": "Jaylen Clark",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring Strain",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-11T23:45Z",
-   "comment": "Clark (hamstring) is listed as questionable for Saturday's game against the Suns, Dane Moore of 'The Dane Moore NBA Podcast' reports."
   },
   {
    "team": "MIN",
@@ -779,7 +779,7 @@
    "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-13T00:06Z",
+   "updated": "2026-12-13T00:09Z",
    "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
   },
   {

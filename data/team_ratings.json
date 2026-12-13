@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:15:32-05:00",
+ "generated": "2026-12-12T19:45:43-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -915,7 +915,7 @@
    ]
   },
   "IND": {
-   "roster": -1.58,
+   "roster": -1.57,
    "market": 1.11,
    "prior": -0.23,
    "rotation": [
@@ -1232,7 +1232,7 @@
      "rating": -1.1,
      "o": -0.7,
      "d": -0.4,
-     "min": 9.2
+     "min": 9.1
     }
    ]
   },
@@ -1321,16 +1321,16 @@
    ]
   },
   "MIL": {
-   "roster": -6.43,
+   "roster": -6.46,
    "market": -5.74,
-   "prior": -6.09,
+   "prior": -6.1,
    "rotation": [
     {
      "player": "Tyler Herro",
      "rating": 0.4,
      "o": 2.2,
      "d": -1.8,
-     "min": 33.8
+     "min": 33.7
     },
     {
      "player": "Ryan Rollins",
@@ -1347,18 +1347,18 @@
      "min": 27.4
     },
     {
-     "player": "Cormac Ryan",
-     "rating": -0.0,
-     "o": 0.4,
-     "d": -0.4,
-     "min": 26.8
-    },
-    {
      "player": "AJ Green",
      "rating": 0.0,
      "o": 0.5,
      "d": -0.5,
      "min": 26.6
+    },
+    {
+     "player": "Cormac Ryan",
+     "rating": -0.0,
+     "o": 0.4,
+     "d": -0.4,
+     "min": 25.9
     },
     {
      "player": "Brayden Burries",
@@ -1386,7 +1386,7 @@
      "rating": -0.9,
      "o": -0.8,
      "d": -0.1,
-     "min": 15.2
+     "min": 15.3
     },
     {
      "player": "Kyle Kuzma",
@@ -1400,7 +1400,7 @@
      "rating": -1.2,
      "o": 0.1,
      "d": -1.3,
-     "min": 3.3
+     "min": 4.1
     }
    ]
   },
