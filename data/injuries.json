@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T15:15:38-0500",
+ "generated": "2026-12-13T16:45:36-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -366,6 +366,17 @@
   },
   {
    "team": "IND",
+   "player_id": "4396993",
+   "player": "Tyrese Haliburton",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Soreness",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-13T20:27Z",
+   "comment": "Haliburton (calf) has been ruled out for Sunday's game against the Pistons, Tony East of Forbes.com reports."
+  },
+  {
+   "team": "IND",
    "player_id": "5157066",
    "player": "Johnny Furphy",
    "status": "out",
@@ -374,17 +385,6 @@
    "return_date": "2026-12-16",
    "updated": "2026-12-13T16:16Z",
    "comment": "Furphy (knee) is out for Sunday's game against the Pistons."
-  },
-  {
-   "team": "IND",
-   "player_id": "4396993",
-   "player": "Tyrese Haliburton",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Calf Soreness",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-12T22:11Z",
-   "comment": "Haliburton is questionable for Sunday's meeting with the Pistons due to tightness in his right calf."
   },
   {
    "team": "IND",
@@ -614,8 +614,8 @@
    "status_raw": "Out",
    "injury": "Achilles Soreness",
    "return_date": "2026-12-13",
-   "updated": "2026-12-13T00:37Z",
-   "comment": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings."
+   "updated": "2026-12-13T20:22Z",
+   "comment": "Matkovic (Achilles) is listed as probable for Sunday's game against Sacramento."
   },
   {
    "team": "NOP",
@@ -709,12 +709,12 @@
    "team": "ORL",
    "player_id": "4566434",
    "player": "Franz Wagner",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle Sprain",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-13T15:52Z",
-   "comment": "Wagner won't return to Saturday's game against the 76ers due to a left ankle sprain. He will be re-evaluated when the team returns to Orlando."
+   "return_date": "2026-12-28",
+   "updated": "2026-12-13T21:38Z",
+   "comment": "Wagner (ankle) will be re-evaluated in seven to 10 days after an MRI revealed no major injury, Shams Charania of ESPN reports."
   },
   {
    "team": "ORL",
@@ -812,7 +812,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-14",
-   "updated": "2026-12-13T20:00Z",
+   "updated": "2026-12-13T21:33Z",
    "comment": "Kennard (back) won't play in Saturday's game against Minnesota."
   },
   {
@@ -874,12 +874,12 @@
    "team": "SAC",
    "player_id": "4594327",
    "player": "Keegan Murray",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-13T01:11Z",
-   "comment": "Murray (ankle) is listed as questionable for Sunday's game against the Pelicans."
+   "return_date": "2026-12-16",
+   "updated": "2026-12-13T21:29Z",
+   "comment": "Murray (ankle) is listed as out for Sunday's game versus New Orleans."
   },
   {
    "team": "SAC",

@@ -1,6 +1,33 @@
 [
  {
   "kind": "status_change",
+  "team": "IND",
+  "player": "Tyrese Haliburton",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Calf Soreness",
+  "time": "2026-12-13T16:45:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "ORL",
+  "player": "Franz Wagner",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle Sprain",
+  "time": "2026-12-13T16:45:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "SAC",
+  "player": "Keegan Murray",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle",
+  "time": "2026-12-13T16:45:36-0500"
+ },
+ {
+  "kind": "status_change",
   "team": "ATL",
   "player": "Jalen Johnson",
   "from": "out",
@@ -8041,33 +8068,6 @@
   "from": "out",
   "to": "day-to-day",
   "injury": "Ankle Sprain",
-  "time": "2026-11-16T10:01:01-0500"
- },
- {
-  "kind": "status_change",
-  "team": "DAL",
-  "player": "Kyrie Irving",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee",
-  "time": "2026-11-16T10:01:01-0500"
- },
- {
-  "kind": "status_change",
-  "team": "HOU",
-  "player": "Fred VanVleet",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee",
-  "time": "2026-11-16T10:01:01-0500"
- },
- {
-  "kind": "status_change",
-  "team": "LAL",
-  "player": "Austin Reaves",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Heel Bruise",
   "time": "2026-11-16T10:01:01-0500"
  }
 ]
