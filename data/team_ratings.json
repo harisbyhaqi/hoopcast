@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:45:40-05:00",
+ "generated": "2026-12-13T18:45:39-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -1694,14 +1694,14 @@
      "rating": 0.2,
      "o": 0.9,
      "d": -0.8,
-     "min": 15.7
+     "min": 15.8
     },
     {
      "player": "Jared McCain",
      "rating": -0.7,
      "o": 0.3,
      "d": -1.0,
-     "min": 13.4
+     "min": 13.2
     }
    ]
   },
@@ -2219,7 +2219,7 @@
      "rating": -0.3,
      "o": -0.7,
      "d": 0.4,
-     "min": 19.7
+     "min": 19.5
     },
     {
      "player": "Ja'Kobe Walter",
@@ -2329,7 +2329,7 @@
    ]
   },
   "WAS": {
-   "roster": -3.44,
+   "roster": -3.45,
    "market": -2.04,
    "prior": -2.74,
    "rotation": [

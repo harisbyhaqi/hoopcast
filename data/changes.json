@@ -1,5 +1,62 @@
 [
  {
+  "kind": "injury_new",
+  "team": "DAL",
+  "player": "Moussa Cisse",
+  "to": "day-to-day",
+  "injury": "Shoulder Sprain",
+  "time": "2026-12-13T18:45:35-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "GSW",
+  "player": "Gary Payton II",
+  "to": "day-to-day",
+  "injury": "Knee Inflammation",
+  "time": "2026-12-13T18:45:35-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIL",
+  "player": "Gary Trent Jr.",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Groin Soreness",
+  "time": "2026-12-13T18:45:35-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIL",
+  "player": "Kyle Kuzma",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Groin Soreness",
+  "time": "2026-12-13T18:45:35-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "SAS",
+  "player": "Dylan Harper",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle Soreness",
+  "time": "2026-12-13T18:45:35-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "SAS",
+  "player": "Victor Wembanyama",
+  "from": "day-to-day",
+  "time": "2026-12-13T18:45:35-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "SAS",
+  "player": "Tobias Harris",
+  "from": "out",
+  "time": "2026-12-13T18:45:35-0500"
+ },
+ {
   "kind": "signed",
   "team": "CHI",
   "player": "Drew Peterson",
@@ -8015,55 +8072,6 @@
   "kind": "cleared",
   "team": "CHI",
   "player": "Jalen Smith",
-  "from": "day-to-day",
-  "time": "2026-11-16T18:45:46-0500"
- },
- {
-  "kind": "cleared",
-  "team": "CLE",
-  "player": "Peyton Watson",
-  "from": "day-to-day",
-  "time": "2026-11-16T18:45:46-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DET",
-  "player": "Ugonna Onyenso",
-  "from": "day-to-day",
-  "time": "2026-11-16T18:45:46-0500"
- },
- {
-  "kind": "cleared",
-  "team": "HOU",
-  "player": "Fred VanVleet",
-  "from": "day-to-day",
-  "time": "2026-11-16T18:45:46-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MEM",
-  "player": "Quinten Post",
-  "from": "out",
-  "time": "2026-11-16T18:45:46-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MEM",
-  "player": "Zach Edey",
-  "from": "day-to-day",
-  "time": "2026-11-16T18:45:46-0500"
- },
- {
-  "kind": "cleared",
-  "team": "PHX",
-  "player": "Drew Timme",
-  "from": "day-to-day",
-  "time": "2026-11-16T18:45:46-0500"
- },
- {
-  "kind": "cleared",
-  "team": "SAS",
-  "player": "De'Aaron Fox",
   "from": "day-to-day",
   "time": "2026-11-16T18:45:46-0500"
  }
