@@ -1,5 +1,12 @@
 [
  {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Charles Bassey",
+  "from": "day-to-day",
+  "time": "2026-12-12T20:15:35-0500"
+ },
+ {
   "kind": "status_change",
   "team": "MIN",
   "player": "Terrence Shannon Jr.",
@@ -8064,15 +8071,6 @@
   "player": "Jaylon Tyson",
   "to": "day-to-day",
   "injury": "Ankle",
-  "time": "2026-11-15T17:46:59-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CLE",
-  "player": "Evan Mobley",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Toe Sprain",
   "time": "2026-11-15T17:46:59-0500"
  }
 ]

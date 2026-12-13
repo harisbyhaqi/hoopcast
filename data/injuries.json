@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:45:39-0500",
+ "generated": "2026-12-12T20:15:35-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -322,17 +322,6 @@
   },
   {
    "team": "GSW",
-   "player_id": "4397886",
-   "player": "Charles Bassey",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Quadriceps",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-11T18:36Z",
-   "comment": "Bassey is questionable for Saturday's game against the Cavaliers due to left quadriceps soreness."
-  },
-  {
-   "team": "GSW",
    "player_id": "4432171",
    "player": "Moses Moody",
    "status": "out",
@@ -558,7 +547,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee Soreness",
-   "return_date": "2026-12-12",
+   "return_date": "2026-12-14",
    "updated": "2026-12-12T00:11Z",
    "comment": "Beringer (knee) is listed as questionable for Saturday's game against the Suns."
   },
@@ -603,8 +592,8 @@
    "status_raw": "Out",
    "injury": "Achilles Soreness",
    "return_date": "2026-12-13",
-   "updated": "2026-12-10T23:35Z",
-   "comment": "Matkovic (Achilles) has been ruled out for Thursday's game against the Nets."
+   "updated": "2026-12-13T00:37Z",
+   "comment": "Matkovic (Achilles) is listed as questionable for Sunday's game against the Kings."
   },
   {
    "team": "NOP",
@@ -614,8 +603,8 @@
    "status_raw": "Out",
    "injury": "Foot",
    "return_date": "2026-12-13",
-   "updated": "2026-12-10T23:34Z",
-   "comment": "Mathurin (foot) is out for Thursday's game against the Nets."
+   "updated": "2026-12-13T00:35Z",
+   "comment": "Mathurin (foot) is questionable for Sunday's game in Sacramento."
   },
   {
    "team": "NYK",
@@ -779,7 +768,7 @@
    "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-13T00:09Z",
+   "updated": "2026-12-13T01:01Z",
    "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
   },
   {
