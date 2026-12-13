@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T20:45:36-0500",
+ "generated": "2026-12-12T21:15:33-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -768,7 +768,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-14",
-   "updated": "2026-12-13T01:18Z",
+   "updated": "2026-12-13T02:01Z",
    "comment": "Kennard (back) won't play in Saturday's game against Minnesota."
   },
   {
@@ -784,6 +784,17 @@
   },
   {
    "team": "POR",
+   "player_id": "6606",
+   "player": "Damian Lillard",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Soreness",
+   "return_date": "2026-12-15",
+   "updated": "2026-12-13T01:56Z",
+   "comment": "Lillard (calf) has been ruled out for Saturday's game against the Hawks."
+  },
+  {
+   "team": "POR",
    "player_id": "3995",
    "player": "Jrue Holiday",
    "status": "out",
@@ -792,17 +803,6 @@
    "return_date": "2026-12-15",
    "updated": "2026-12-12T01:18Z",
    "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks."
-  },
-  {
-   "team": "POR",
-   "player_id": "6606",
-   "player": "Damian Lillard",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Soreness",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-12T01:16Z",
-   "comment": "Lillard (calf) is doubtful for Saturday's game against the Hawks."
   },
   {
    "team": "POR",
@@ -946,28 +946,6 @@
    "return_date": "2026-12-22",
    "updated": "2026-12-07T15:38Z",
    "comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports."
-  },
-  {
-   "team": "UTA",
-   "player_id": "3133602",
-   "player": "Svi Mykhailiuk",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Strain",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-12T00:14Z",
-   "comment": "Mykhailiuk (calf) is listed as questionable for Saturday's game against the Nuggets."
-  },
-  {
-   "team": "UTA",
-   "player_id": "3102530",
-   "player": "Jusuf Nurkic",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-12T00:10Z",
-   "comment": "Nurkic is questionable for Saturday's game against the Nuggets due to an illness."
   },
   {
    "team": "UTA",

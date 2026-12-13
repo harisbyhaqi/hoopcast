@@ -1,5 +1,19 @@
 [
  {
+  "kind": "cleared",
+  "team": "UTA",
+  "player": "Svi Mykhailiuk",
+  "from": "out",
+  "time": "2026-12-12T21:15:33-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "UTA",
+  "player": "Jusuf Nurkic",
+  "from": "day-to-day",
+  "time": "2026-12-12T21:15:33-0500"
+ },
+ {
   "kind": "status_change",
   "team": "MIN",
   "player": "Joan Beringer",
@@ -8054,22 +8068,5 @@
   "to": "out",
   "injury": "Ankle Soreness",
   "time": "2026-11-15T19:45:54-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAC",
-  "player": "De'Andre Hunter",
-  "to": "day-to-day",
-  "injury": "Hip Soreness",
-  "time": "2026-11-15T19:45:54-0500"
- },
- {
-  "kind": "status_change",
-  "team": "ATL",
-  "player": "Jock Landale",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hip Inflammation",
-  "time": "2026-11-15T18:45:51-0500"
  }
 ]
