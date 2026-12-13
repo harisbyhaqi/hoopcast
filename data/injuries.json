@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:45:42-0500",
+ "generated": "2026-12-12T19:15:28-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -311,17 +311,6 @@
   },
   {
    "team": "GSW",
-   "player_id": "4066436",
-   "player": "De'Anthony Melton",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back Spasms",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-12T17:50Z",
-   "comment": "Melton (back) is listed as probable for Saturday's game versus the Cavaliers."
-  },
-  {
-   "team": "GSW",
    "player_id": "6589",
    "player": "Draymond Green",
    "status": "out",
@@ -544,12 +533,12 @@
    "team": "MIN",
    "player_id": "4432847",
    "player": "Terrence Shannon Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Wrist Bruise",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-12T18:10Z",
-   "comment": "Shannon (wrist) is listed as questionable for Saturday's game versus Phoenix."
+   "return_date": "2026-12-14",
+   "updated": "2026-12-12T23:45Z",
+   "comment": "Shannon (wrist) won't play Saturday against the Suns."
   },
   {
    "team": "MIN",
@@ -649,28 +638,6 @@
    "return_date": "2026-12-14",
    "updated": "2026-12-11T21:56Z",
    "comment": "Clarkson (foot) is out for Saturday's game against Miami, Stefan Bondy of The New York Post reports."
-  },
-  {
-   "team": "NYK",
-   "player_id": "3934719",
-   "player": "OG Anunoby",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-11T21:49Z",
-   "comment": "Anunoby (hamstring) is questionable for Saturday's game against the Heat."
-  },
-  {
-   "team": "OKC",
-   "player_id": "4432823",
-   "player": "Jaylin Williams",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Back Spasms",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-10T00:07Z",
-   "comment": "Williams (back) has been ruled out for Thursday's game against the Suns."
   },
   {
    "team": "OKC",
@@ -812,7 +779,7 @@
    "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-12",
-   "updated": "2026-12-12T23:32Z",
+   "updated": "2026-12-13T00:06Z",
    "comment": "Kennard (back) is listed as doubtful for Saturday's game against Minnesota."
   },
   {
@@ -954,7 +921,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Surgery",
-   "return_date": "2026-12-13",
+   "return_date": "2026-12-15",
    "updated": "2026-12-03T23:20Z",
    "comment": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks."
   },
@@ -1034,17 +1001,6 @@
    "return_date": "2026-12-16",
    "updated": "2026-12-05T21:34Z",
    "comment": "Green's sprained right ankle is scheduled for re-evaluation in roughly 10 days, Eric Spyropoulos of the Jazz's official site reports."
-  },
-  {
-   "team": "WAS",
-   "player_id": "4278129",
-   "player": "Deandre Ayton",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Achilles",
-   "return_date": "2026-12-12",
-   "updated": "2026-12-12T17:33Z",
-   "comment": "Ayton (illness) is listed as questionable for Saturday's game versus the Hornets."
   },
   {
    "team": "WAS",

@@ -1,5 +1,42 @@
 [
  {
+  "kind": "status_change",
+  "team": "MIN",
+  "player": "Terrence Shannon Jr.",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Wrist Bruise",
+  "time": "2026-12-12T19:15:28-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "De'Anthony Melton",
+  "from": "day-to-day",
+  "time": "2026-12-12T19:15:28-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NYK",
+  "player": "OG Anunoby",
+  "from": "day-to-day",
+  "time": "2026-12-12T19:15:28-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "OKC",
+  "player": "Jaylin Williams",
+  "from": "out",
+  "time": "2026-12-12T19:15:28-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "WAS",
+  "player": "Deandre Ayton",
+  "from": "day-to-day",
+  "time": "2026-12-12T19:15:28-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "BKN",
   "player": "Jordan Poole",
@@ -8036,50 +8073,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Toe Sprain",
-  "time": "2026-11-15T17:46:59-0500"
- },
- {
-  "kind": "status_change",
-  "team": "DAL",
-  "player": "Santi Aldama",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Ankle Sprain",
-  "time": "2026-11-15T17:46:59-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MEM",
-  "player": "GG Jackson",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Foot",
-  "time": "2026-11-15T17:46:59-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MEM",
-  "player": "Isaiah Stewart",
-  "to": "day-to-day",
-  "injury": "Illness",
-  "time": "2026-11-15T17:46:59-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MEM",
-  "player": "Ty Jerome",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hip Soreness",
-  "time": "2026-11-15T17:46:59-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIN",
-  "player": "Jaylen Clark",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hamstring Not Specified",
   "time": "2026-11-15T17:46:59-0500"
  }
 ]
