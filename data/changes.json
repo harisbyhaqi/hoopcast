@@ -1,5 +1,19 @@
 [
  {
+  "kind": "cleared",
+  "team": "BKN",
+  "player": "Jordan Poole",
+  "from": "day-to-day",
+  "time": "2026-12-12T23:00:39-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "BKN",
+  "player": "Trey Murphy III",
+  "from": "day-to-day",
+  "time": "2026-12-12T23:00:39-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "ORL",
   "player": "Franz Wagner",
@@ -8051,21 +8065,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Hip Soreness",
-  "time": "2026-11-15T20:45:59-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAC",
-  "player": "Zach LaVine",
-  "to": "out",
-  "injury": "Illness",
-  "time": "2026-11-15T20:45:59-0500"
- },
- {
-  "kind": "cleared",
-  "team": "OKC",
-  "player": "Ajay Mitchell",
-  "from": "day-to-day",
   "time": "2026-11-15T20:45:59-0500"
  }
 ]

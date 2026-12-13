@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:45:29-0500",
+ "generated": "2026-12-12T23:00:39-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -77,28 +77,6 @@
    "return_date": "2026-12-13",
    "updated": "2026-12-12T21:16Z",
    "comment": "Queta (rest) is questionable for Sunday's game in Brooklyn, Jack Simone of BostonSportsJournal.com reports."
-  },
-  {
-   "team": "BKN",
-   "player_id": "4277956",
-   "player": "Jordan Poole",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Not Injury Related",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-12T21:59Z",
-   "comment": "Poole (trade pending) is considered questionable for Sunday's game against the Celtics, C.J. Holmes of the New York Daily News reports."
-  },
-  {
-   "team": "BKN",
-   "player_id": "4397688",
-   "player": "Trey Murphy III",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Undisclosed",
-   "return_date": "2026-12-13",
-   "updated": "2026-12-12T21:53Z",
-   "comment": "Murphy (trade pending) is being listed as questionable for Sunday's tilt with the Celtics, C.J. Holmes of the New York Daily News reports."
   },
   {
    "team": "BKN",
@@ -779,7 +757,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-14",
-   "updated": "2026-12-13T02:34Z",
+   "updated": "2026-12-13T03:01Z",
    "comment": "Kennard (back) won't play in Saturday's game against Minnesota."
   },
   {
