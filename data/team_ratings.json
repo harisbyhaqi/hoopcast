@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T23:00:44-05:00",
+ "generated": "2026-12-13T02:00:40-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -21,7 +21,7 @@
      "rating": 0.8,
      "o": 1.1,
      "d": -0.3,
-     "min": 30.9
+     "min": 30.8
     },
     {
      "player": "Nickeil Alexander-Walker",
@@ -56,7 +56,7 @@
      "rating": 0.6,
      "o": 0.5,
      "d": 0.1,
-     "min": 20.6
+     "min": 20.7
     },
     {
      "player": "Luguentz Dort",
@@ -77,7 +77,7 @@
      "rating": -0.7,
      "o": -0.7,
      "d": -0.0,
-     "min": 13.4
+     "min": 13.5
     }
    ]
   },
@@ -586,7 +586,7 @@
    ]
   },
   "DEN": {
-   "roster": 3.3,
+   "roster": 3.29,
    "market": 2.96,
    "prior": 3.13,
    "rotation": [
@@ -630,7 +630,7 @@
      "rating": -1.3,
      "o": -1.3,
      "d": -0.0,
-     "min": 16.6
+     "min": 16.7
     },
     {
      "player": "DeMar DeRozan",
@@ -915,7 +915,7 @@
    ]
   },
   "IND": {
-   "roster": -1.57,
+   "roster": -1.58,
    "market": 1.11,
    "prior": -0.23,
    "rotation": [
@@ -1260,7 +1260,7 @@
      "rating": 0.7,
      "o": 0.9,
      "d": -0.1,
-     "min": 28.6
+     "min": 28.7
     },
     {
      "player": "Pelle Larsson",
@@ -1309,7 +1309,7 @@
      "rating": -0.6,
      "o": -1.1,
      "d": 0.5,
-     "min": 15.9
+     "min": 15.8
     },
     {
      "player": "Tim Hardaway Jr.",
@@ -1405,9 +1405,9 @@
    ]
   },
   "MIN": {
-   "roster": 5.9,
+   "roster": 5.93,
    "market": 2.59,
-   "prior": 4.24,
+   "prior": 4.26,
    "rotation": [
     {
      "player": "Anthony Edwards",
@@ -1453,10 +1453,10 @@
     },
     {
      "player": "Bones Hyland",
-     "rating": 1.0,
+     "rating": 1.1,
      "o": null,
      "d": null,
-     "min": 19.7
+     "min": 19.8
     },
     {
      "player": "Joan Beringer",
@@ -1470,14 +1470,14 @@
      "rating": 0.6,
      "o": -0.2,
      "d": 0.8,
-     "min": 17.9
+     "min": 18.0
     },
     {
      "player": "Jonathan Kuminga",
      "rating": -0.2,
      "o": -0.6,
      "d": 0.5,
-     "min": 9.9
+     "min": 9.7
     }
    ]
   },
@@ -1617,14 +1617,14 @@
      "rating": -0.1,
      "o": -0.5,
      "d": 0.4,
-     "min": 17.9
+     "min": 17.8
     },
     {
      "player": "Jordan Clarkson",
      "rating": -1.1,
      "o": -0.3,
      "d": -0.8,
-     "min": 16.5
+     "min": 16.6
     }
    ]
   },
@@ -1876,14 +1876,14 @@
      "rating": 1.1,
      "o": 0.7,
      "d": 0.3,
-     "min": 28.2
+     "min": 28.3
     },
     {
      "player": "Oso Ighodaro",
      "rating": 0.8,
      "o": -1.3,
      "d": 2.0,
-     "min": 25.9
+     "min": 25.8
     },
     {
      "player": "Jordan Goodwin",
@@ -1932,7 +1932,7 @@
      "rating": -0.9,
      "o": 0.1,
      "d": -1.0,
-     "min": 11.5
+     "min": 11.6
     }
    ]
   },
@@ -1946,7 +1946,7 @@
      "rating": 2.6,
      "o": 2.9,
      "d": -0.4,
-     "min": 32.2
+     "min": 32.3
     },
     {
      "player": "Damian Lillard",
@@ -1960,7 +1960,7 @@
      "rating": 1.3,
      "o": 2.0,
      "d": -0.7,
-     "min": 29.4
+     "min": 29.5
     },
     {
      "player": "Donovan Clingan",
@@ -2009,7 +2009,7 @@
      "rating": -1.1,
      "o": -0.6,
      "d": -0.4,
-     "min": 1.6
+     "min": 1.5
     }
    ]
   },
@@ -2245,9 +2245,9 @@
    ]
   },
   "UTA": {
-   "roster": -4.51,
+   "roster": -4.52,
    "market": -2.04,
-   "prior": -3.27,
+   "prior": -3.28,
    "rotation": [
     {
      "player": "Lauri Markkanen",
@@ -2268,7 +2268,7 @@
      "rating": 0.1,
      "o": 0.1,
      "d": -0.0,
-     "min": 24.9
+     "min": 24.8
     },
     {
      "player": "Jaxson Hayes",
@@ -2324,7 +2324,7 @@
      "rating": -1.5,
      "o": -0.4,
      "d": -1.1,
-     "min": 5.1
+     "min": 5.2
     }
    ]
   },

@@ -1,5 +1,13 @@
 [
  {
+  "kind": "injury_new",
+  "team": "ATL",
+  "player": "Jalen Johnson",
+  "to": "out",
+  "injury": "Ankle Not Specified",
+  "time": "2026-12-13T02:00:34-0500"
+ },
+ {
   "kind": "cleared",
   "team": "BKN",
   "player": "Jordan Poole",
@@ -8057,14 +8065,5 @@
   "player": "Keshon Gilbert",
   "from": "out",
   "time": "2026-11-15T23:00:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "SAC",
-  "player": "De'Andre Hunter",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hip Soreness",
-  "time": "2026-11-15T20:45:59-0500"
  }
 ]
