@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:00:37-0500",
+ "generated": "2026-12-14T10:00:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -104,11 +104,11 @@
    "team": "BKN",
    "player_id": "4702670",
    "player": "Grant Nelson",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-14",
-   "updated": "2026-12-12T21:49Z",
+   "updated": "2026-12-14T14:22Z",
    "comment": "Nelson (ankle) has been ruled out for Sunday's game against Boston, C.J. Holmes of the New York Daily News reports."
   },
   {
@@ -834,7 +834,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-16",
-   "updated": "2026-12-14T06:01Z",
+   "updated": "2026-12-14T14:59Z",
    "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
   },
   {
@@ -998,7 +998,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Not Specified",
-   "return_date": "2026-12-23",
+   "return_date": "2026-12-14",
    "updated": "2026-12-14T00:08Z",
    "comment": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves."
   },
