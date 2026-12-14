@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T18:45:39-05:00",
+ "generated": "2026-12-13T20:45:45-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -672,7 +672,7 @@
   "DET": {
    "roster": 2.85,
    "market": 2.96,
-   "prior": 2.9,
+   "prior": 2.91,
    "rotation": [
     {
      "player": "Cade Cunningham",
@@ -693,7 +693,7 @@
      "rating": 1.5,
      "o": -0.3,
      "d": 1.9,
-     "min": 27.2
+     "min": 27.3
     },
     {
      "player": "Paul Reed",
@@ -749,7 +749,7 @@
      "rating": -1.5,
      "o": -0.9,
      "d": -0.6,
-     "min": 6.5
+     "min": 6.4
     }
    ]
   },
@@ -861,7 +861,7 @@
      "rating": 1.5,
      "o": 1.2,
      "d": 0.3,
-     "min": 28.2
+     "min": 28.3
     },
     {
      "player": "Tari Eason",
@@ -896,7 +896,7 @@
      "rating": 1.1,
      "o": -2.0,
      "d": 3.1,
-     "min": 17.0
+     "min": 16.9
     },
     {
      "player": "Oscar Tshiebwe",
@@ -908,7 +908,7 @@
    ]
   },
   "IND": {
-   "roster": -1.59,
+   "roster": -1.6,
    "market": 1.11,
    "prior": -0.24,
    "rotation": [
@@ -959,7 +959,7 @@
      "rating": 0.1,
      "o": -0.9,
      "d": 1.0,
-     "min": 21.5
+     "min": 21.4
     },
     {
      "player": "Aaron Nesmith",
@@ -980,7 +980,7 @@
      "rating": -0.4,
      "o": -1.4,
      "d": 1.0,
-     "min": 15.7
+     "min": 15.6
     }
    ]
   },
