@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:45:40-0500",
+ "generated": "2026-12-13T23:00:45-0500",
  "teams": {
   "ATL": [
    {
@@ -1986,7 +1986,7 @@
     "player_id": "4437244",
     "player": "Jalen Green",
     "position": "G",
-    "jersey": ""
+    "jersey": "4"
    },
    {
     "player_id": "5170947",
@@ -2010,7 +2010,7 @@
     "player_id": "3907823",
     "player": "Terance Mann",
     "position": "G",
-    "jersey": ""
+    "jersey": "3"
    },
    {
     "player_id": "4683634",
@@ -2046,7 +2046,7 @@
     "player_id": "4278104",
     "player": "Michael Porter Jr.",
     "position": "F",
-    "jersey": ""
+    "jersey": "5"
    },
    {
     "player_id": "4869780",
@@ -2572,7 +2572,7 @@
     "player_id": "3907497",
     "player": "Dejounte Murray",
     "position": "G",
-    "jersey": "5"
+    "jersey": ""
    },
    {
     "player_id": "5041953",

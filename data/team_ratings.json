@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:45:45-05:00",
+ "generated": "2026-12-13T23:00:49-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -250,7 +250,7 @@
    ]
   },
   "CHA": {
-   "roster": -2.25,
+   "roster": -2.26,
    "market": -0.74,
    "prior": -1.5,
    "rotation": [
@@ -994,7 +994,7 @@
      "rating": 0.8,
      "o": 2.5,
      "d": -1.7,
-     "min": 32.1
+     "min": 32.2
     },
     {
      "player": "Brandon Ingram",
@@ -1064,7 +1064,7 @@
      "rating": -1.6,
      "o": -0.8,
      "d": -0.7,
-     "min": 4.9
+     "min": 4.8
     }
    ]
   },
@@ -2091,7 +2091,7 @@
    ]
   },
   "SAS": {
-   "roster": 5.54,
+   "roster": 5.55,
    "market": 7.04,
    "prior": 6.29,
    "rotation": [
@@ -2121,7 +2121,7 @@
      "rating": 1.5,
      "o": 1.4,
      "d": 0.1,
-     "min": 28.9
+     "min": 29.0
     },
     {
      "player": "Dylan Harper",
@@ -2142,7 +2142,7 @@
      "rating": 1.4,
      "o": 0.8,
      "d": 0.7,
-     "min": 24.4
+     "min": 24.5
     },
     {
      "player": "Keldon Johnson",

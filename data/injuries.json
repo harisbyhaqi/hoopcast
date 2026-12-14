@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:45:40-0500",
+ "generated": "2026-12-13T23:00:45-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -399,17 +399,6 @@
   },
   {
    "team": "IND",
-   "player_id": "5157066",
-   "player": "Johnny Furphy",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-13T16:16Z",
-   "comment": "Furphy (knee) is out for Sunday's game against the Pistons."
-  },
-  {
-   "team": "IND",
    "player_id": "4592829",
    "player": "Quenton Jackson",
    "status": "out",
@@ -652,6 +641,17 @@
   },
   {
    "team": "NYK",
+   "player_id": "3934672",
+   "player": "Jalen Brunson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Wrist Soreness",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-14T02:54Z",
+   "comment": "Brunson is questionable for Monday's game against the Rockets due to left wrist soreness."
+  },
+  {
+   "team": "NYK",
    "player_id": "4431823",
    "player": "Miles McBride",
    "status": "out",
@@ -834,7 +834,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-16",
-   "updated": "2026-12-14T01:07Z",
+   "updated": "2026-12-14T03:01Z",
    "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
   },
   {

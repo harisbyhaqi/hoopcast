@@ -1,5 +1,20 @@
 [
  {
+  "kind": "injury_new",
+  "team": "NYK",
+  "player": "Jalen Brunson",
+  "to": "day-to-day",
+  "injury": "Wrist Soreness",
+  "time": "2026-12-13T23:00:45-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "IND",
+  "player": "Johnny Furphy",
+  "from": "out",
+  "time": "2026-12-13T23:00:45-0500"
+ },
+ {
   "kind": "status_change",
   "team": "ATL",
   "player": "Jalen Johnson",
@@ -8059,22 +8074,6 @@
   "player": "Amen Thompson",
   "to": "day-to-day",
   "injury": "Knee Soreness",
-  "time": "2026-11-16T18:45:46-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "HOU",
-  "player": "Steven Adams",
-  "to": "out",
-  "injury": "Calf",
-  "time": "2026-11-16T18:45:46-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "HOU",
-  "player": "Julian Phillips",
-  "to": "day-to-day",
-  "injury": "Wrist",
   "time": "2026-11-16T18:45:46-0500"
  }
 ]
