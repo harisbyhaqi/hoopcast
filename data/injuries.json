@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:45:43-0500",
+ "generated": "2026-12-14T19:15:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -300,23 +300,12 @@
   },
   {
    "team": "GSW",
-   "player_id": "3134903",
-   "player": "Gary Payton II",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Inflammation",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-13T22:35Z",
-   "comment": "Payton is questionable for Monday's game against the Grizzlies due to left knee swelling."
-  },
-  {
-   "team": "GSW",
    "player_id": "6589",
    "player": "Draymond Green",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Shoulder Not Specified",
-   "return_date": "2026-12-14",
+   "injury": "",
+   "return_date": null,
    "updated": "2026-12-13T22:26Z",
    "comment": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies."
   },
@@ -641,17 +630,6 @@
   },
   {
    "team": "NYK",
-   "player_id": "6585",
-   "player": "Andre Drummond",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-14T16:32Z",
-   "comment": "Drummond (illness) has been downgraded to questionable for Monday's game against the Rockets."
-  },
-  {
-   "team": "NYK",
    "player_id": "2528426",
    "player": "Jordan Clarkson",
    "status": "out",
@@ -784,17 +762,6 @@
   },
   {
    "team": "PHI",
-   "player_id": "3059318",
-   "player": "Joel Embiid",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "",
-   "return_date": null,
-   "updated": "2026-12-14T17:18Z",
-   "comment": "Embiid (hip) has been downgraded to probable for Monday's game against the Magic, Austin Krell of Vertical 76 reports."
-  },
-  {
-   "team": "PHI",
    "player_id": "3912848",
    "player": "Dean Wade",
    "status": "out",
@@ -823,7 +790,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-16",
-   "updated": "2026-12-14T23:34Z",
+   "updated": "2026-12-14T23:47Z",
    "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
   },
   {

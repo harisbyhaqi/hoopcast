@@ -1,5 +1,26 @@
 [
  {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Gary Payton II",
+  "from": "day-to-day",
+  "time": "2026-12-14T19:15:38-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NYK",
+  "player": "Andre Drummond",
+  "from": "day-to-day",
+  "time": "2026-12-14T19:15:38-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "PHI",
+  "player": "Joel Embiid",
+  "from": "day-to-day",
+  "time": "2026-12-14T19:15:38-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "BOS",
   "player": "Mitchell Robinson",
@@ -8041,27 +8062,6 @@
   "team": "DAL",
   "player": "Kyrie Irving",
   "from": "day-to-day",
-  "time": "2026-11-17T19:16:00-0500"
- },
- {
-  "kind": "cleared",
-  "team": "HOU",
-  "player": "Marcus Smart",
-  "from": "day-to-day",
-  "time": "2026-11-17T19:16:00-0500"
- },
- {
-  "kind": "cleared",
-  "team": "HOU",
-  "player": "Steven Adams",
-  "from": "day-to-day",
-  "time": "2026-11-17T19:16:00-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MIA",
-  "player": "Pelle Larsson",
-  "from": "out",
   "time": "2026-11-17T19:16:00-0500"
  }
 ]
