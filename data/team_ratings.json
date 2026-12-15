@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:45:47-05:00",
+ "generated": "2026-12-14T23:00:43-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -98,7 +98,7 @@
      "rating": 2.9,
      "o": 1.3,
      "d": 1.6,
-     "min": 32.6
+     "min": 32.5
     },
     {
      "player": "Derrick White",
@@ -147,7 +147,7 @@
      "rating": 0.2,
      "o": -1.1,
      "d": 1.3,
-     "min": 13.2
+     "min": 13.3
     },
     {
      "player": "Baylor Scheierman",
@@ -161,7 +161,7 @@
      "rating": -0.9,
      "o": -1.6,
      "d": 0.7,
-     "min": 5.7
+     "min": 5.6
     }
    ]
   },
@@ -364,7 +364,7 @@
      "rating": 1.0,
      "o": 0.7,
      "d": 0.4,
-     "min": 26.4
+     "min": 26.5
     },
     {
      "player": "Tre Jones",
@@ -539,7 +539,7 @@
      "rating": 0.4,
      "o": -0.4,
      "d": 0.9,
-     "min": 25.8
+     "min": 25.9
     },
     {
      "player": "P.J. Washington",
@@ -567,7 +567,7 @@
      "rating": -0.4,
      "o": -1.8,
      "d": 1.3,
-     "min": 17.5
+     "min": 17.4
     },
     {
      "player": "Naji Marshall",
@@ -581,7 +581,7 @@
      "rating": -1.5,
      "o": -1.5,
      "d": -0.0,
-     "min": 3.9
+     "min": 4.1
     }
    ]
   },
@@ -763,7 +763,7 @@
      "rating": 2.9,
      "o": 4.5,
      "d": -1.6,
-     "min": 32.7
+     "min": 32.8
     },
     {
      "player": "Jimmy Butler III",
@@ -819,7 +819,7 @@
      "rating": 0.7,
      "o": -0.3,
      "d": 0.9,
-     "min": 16.5
+     "min": 16.6
     },
     {
      "player": "Draymond Green",
@@ -1155,7 +1155,7 @@
      "rating": 0.7,
      "o": 1.0,
      "d": -0.3,
-     "min": 28.9
+     "min": 29.0
     },
     {
      "player": "Ty Jerome",
@@ -1169,7 +1169,7 @@
      "rating": 1.3,
      "o": -0.9,
      "d": 2.1,
-     "min": 27.3
+     "min": 27.4
     },
     {
      "player": "Kris Murray",
@@ -1190,14 +1190,14 @@
      "rating": 0.6,
      "o": 0.6,
      "d": -0.0,
-     "min": 23.4
+     "min": 23.3
     },
     {
      "player": "Cam Spencer",
      "rating": 0.5,
      "o": 1.6,
      "d": -1.2,
-     "min": 22.9
+     "min": 23.0
     },
     {
      "player": "Taylor Hendricks",
@@ -1211,14 +1211,14 @@
      "rating": -0.0,
      "o": -0.4,
      "d": 0.4,
-     "min": 16.7
+     "min": 16.6
     },
     {
      "player": "Jaylen Wells",
      "rating": -0.5,
      "o": 0.2,
      "d": -0.7,
-     "min": 16.1
+     "min": 16.0
     },
     {
      "player": "Jerami Grant",
@@ -1232,7 +1232,7 @@
   "MIA": {
    "roster": 0.33,
    "market": 2.04,
-   "prior": 1.18,
+   "prior": 1.19,
    "rotation": [
     {
      "player": "Giannis Antetokounmpo",
@@ -1337,7 +1337,7 @@
      "rating": 0.3,
      "o": 0.1,
      "d": 0.1,
-     "min": 27.7
+     "min": 27.8
     },
     {
      "player": "Myles Turner",
@@ -1372,7 +1372,7 @@
      "rating": -1.1,
      "o": -0.4,
      "d": -0.7,
-     "min": 19.0
+     "min": 19.1
     },
     {
      "player": "Kyle Kuzma",
@@ -1386,14 +1386,14 @@
      "rating": -1.1,
      "o": -0.9,
      "d": -0.2,
-     "min": 13.3
+     "min": 13.4
     },
     {
      "player": "Kasparas Jakucionis",
      "rating": -1.2,
      "o": 0.1,
      "d": -1.3,
-     "min": 4.1
+     "min": 4.0
     }
    ]
   },
