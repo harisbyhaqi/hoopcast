@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:15:38-0500",
+ "generated": "2026-12-14T19:45:37-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -11,17 +11,6 @@
    "return_date": "2026-12-26",
    "updated": "2026-12-14T23:24Z",
    "comment": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
-  },
-  {
-   "team": "ATL",
-   "player_id": "4397020",
-   "player": "Luguentz Dort",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Shoulder Sprain",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-14T00:11Z",
-   "comment": "Dort (shoulder) is listed as questionable for Monday's game against the Suns."
   },
   {
    "team": "ATL",
@@ -300,17 +289,6 @@
   },
   {
    "team": "GSW",
-   "player_id": "6589",
-   "player": "Draymond Green",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "",
-   "return_date": null,
-   "updated": "2026-12-13T22:26Z",
-   "comment": "Green (shoulder) is listed as questionable for Monday's game against the Grizzlies."
-  },
-  {
-   "team": "GSW",
    "player_id": "4432171",
    "player": "Moses Moody",
    "status": "out",
@@ -344,6 +322,17 @@
   },
   {
    "team": "HOU",
+   "player_id": "4871144",
+   "player": "Alperen Sengun",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Illness",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-15T00:36Z",
+   "comment": "Sengun (illness) is listed as out for Monday's game against New York."
+  },
+  {
+   "team": "HOU",
    "player_id": "2991230",
    "player": "Fred VanVleet",
    "status": "out",
@@ -352,17 +341,6 @@
    "return_date": "2026-12-16",
    "updated": "2026-12-14T19:12Z",
    "comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks."
-  },
-  {
-   "team": "HOU",
-   "player_id": "4871144",
-   "player": "Alperen Sengun",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-14T19:09Z",
-   "comment": "Sengun (illness) is listed as questionable for Monday's game against New York."
   },
   {
    "team": "IND",
@@ -784,13 +762,24 @@
   },
   {
    "team": "PHX",
+   "player_id": "5041953",
+   "player": "Koa Peat",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Soreness",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-15T00:24Z",
+   "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports."
+  },
+  {
+   "team": "PHX",
    "player_id": "3913174",
    "player": "Luke Kennard",
    "status": "out",
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-16",
-   "updated": "2026-12-14T23:47Z",
+   "updated": "2026-12-15T00:24Z",
    "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
   },
   {

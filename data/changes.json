@@ -1,5 +1,36 @@
 [
  {
+  "kind": "status_change",
+  "team": "HOU",
+  "player": "Alperen Sengun",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Illness",
+  "time": "2026-12-14T19:45:37-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "PHX",
+  "player": "Koa Peat",
+  "to": "out",
+  "injury": "Ankle Soreness",
+  "time": "2026-12-14T19:45:37-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "ATL",
+  "player": "Luguentz Dort",
+  "from": "out",
+  "time": "2026-12-14T19:45:37-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Draymond Green",
+  "from": "day-to-day",
+  "time": "2026-12-14T19:45:37-0500"
+ },
+ {
   "kind": "cleared",
   "team": "GSW",
   "player": "Gary Payton II",
@@ -8033,35 +8064,6 @@
   "player": "Deni Avdija",
   "to": "day-to-day",
   "injury": "Foot",
-  "time": "2026-11-17T19:16:00-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "WAS",
-  "player": "Felix Okpara",
-  "to": "day-to-day",
-  "injury": "Back Strain",
-  "time": "2026-11-17T19:16:00-0500"
- },
- {
-  "kind": "cleared",
-  "team": "BOS",
-  "player": "Neemias Queta",
-  "from": "day-to-day",
-  "time": "2026-11-17T19:16:00-0500"
- },
- {
-  "kind": "cleared",
-  "team": "CHI",
-  "player": "Jalen Smith",
-  "from": "day-to-day",
-  "time": "2026-11-17T19:16:00-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DAL",
-  "player": "Kyrie Irving",
-  "from": "day-to-day",
   "time": "2026-11-17T19:16:00-0500"
  }
 ]
