@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:45:36-0500",
+ "generated": "2026-12-14T21:45:43-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -746,7 +746,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-16",
-   "updated": "2026-12-15T01:28Z",
+   "updated": "2026-12-15T02:27Z",
    "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
   },
   {
@@ -907,22 +907,22 @@
    "team": "TOR",
    "player_id": "5093267",
    "player": "Collin Murray-Boyles",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Lower Leg Bruise",
    "return_date": "2026-12-16",
-   "updated": "2026-12-14T22:38Z",
+   "updated": "2026-12-15T02:40Z",
    "comment": "Murray-Boyles (leg) has been ruled out for Monday's game against the Hornets, Sam Perley of the Hornets' official site reports."
   },
   {
    "team": "TOR",
    "player_id": "4395625",
    "player": "RJ Barrett",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Hamstring",
    "return_date": "2026-12-16",
-   "updated": "2026-12-14T17:51Z",
+   "updated": "2026-12-15T02:40Z",
    "comment": "Barrett (hamstring injury management) has been ruled out for Monday's game against the Hornets, Josh Lewenberg of TSN.ca reports."
   },
   {

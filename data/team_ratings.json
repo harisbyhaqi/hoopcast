@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:45:41-05:00",
+ "generated": "2026-12-14T21:45:47-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -166,9 +166,9 @@
    ]
   },
   "BKN": {
-   "roster": -5.4,
+   "roster": -5.39,
    "market": -6.3,
-   "prior": -5.85,
+   "prior": -5.84,
    "rotation": [
     {
      "player": "Trey Murphy III",
@@ -217,14 +217,14 @@
      "rating": -1.4,
      "o": -0.0,
      "d": -1.3,
-     "min": 20.7
+     "min": 20.8
     },
     {
      "player": "Grant Nelson",
      "rating": -0.3,
      "o": -1.7,
      "d": 1.4,
-     "min": 20.2
+     "min": 20.5
     },
     {
      "player": "Egor Demin",
@@ -238,14 +238,14 @@
      "rating": -1.8,
      "o": -0.5,
      "d": -1.2,
-     "min": 16.6
+     "min": 16.5
     },
     {
      "player": "Moritz Wagner",
      "rating": -1.7,
      "o": -0.9,
      "d": -0.8,
-     "min": 9.4
+     "min": 9.0
     }
    ]
   },
@@ -308,14 +308,14 @@
      "rating": -0.8,
      "o": -0.8,
      "d": 0.0,
-     "min": 19.4
+     "min": 19.5
     },
     {
      "player": "Dennis Schroder",
      "rating": -2.8,
      "o": -1.6,
      "d": -1.2,
-     "min": 13.7
+     "min": 13.6
     },
     {
      "player": "Royce O'Neale",
@@ -329,7 +329,7 @@
      "rating": -1.1,
      "o": -1.0,
      "d": -0.1,
-     "min": 0.2
+     "min": 0.3
     }
    ]
   },
@@ -707,7 +707,7 @@
      "rating": 1.2,
      "o": 1.4,
      "d": -0.3,
-     "min": 24.0
+     "min": 24.1
     },
     {
      "player": "Duncan Robinson",
@@ -728,7 +728,7 @@
      "rating": -0.6,
      "o": -0.8,
      "d": 0.2,
-     "min": 17.9
+     "min": 17.8
     },
     {
      "player": "Ronald Holland II",
@@ -910,7 +910,7 @@
   "IND": {
    "roster": -1.32,
    "market": 1.11,
-   "prior": -0.1,
+   "prior": -0.11,
    "rotation": [
     {
      "player": "Tyrese Haliburton",
@@ -1398,7 +1398,7 @@
    ]
   },
   "MIN": {
-   "roster": 6.03,
+   "roster": 6.02,
    "market": 2.59,
    "prior": 4.31,
    "rotation": [
@@ -1554,7 +1554,7 @@
   "NYK": {
    "roster": 3.68,
    "market": 4.07,
-   "prior": 3.88,
+   "prior": 3.87,
    "rotation": [
     {
      "player": "OG Anunoby",
@@ -1743,14 +1743,21 @@
      "rating": 1.1,
      "o": -0.9,
      "d": 2.0,
-     "min": 24.0
+     "min": 24.1
     },
     {
      "player": "Jalen Suggs",
      "rating": 0.8,
      "o": -0.5,
      "d": 1.3,
-     "min": 23.8
+     "min": 23.9
+    },
+    {
+     "player": "Tristan da Silva",
+     "rating": 0.7,
+     "o": 0.9,
+     "d": -0.2,
+     "min": 20.3
     },
     {
      "player": "Jonathan Isaac",
@@ -1758,13 +1765,6 @@
      "o": -1.7,
      "d": 2.8,
      "min": 20.3
-    },
-    {
-     "player": "Tristan da Silva",
-     "rating": 0.7,
-     "o": 0.9,
-     "d": -0.2,
-     "min": 20.2
     },
     {
      "player": "Kevin Porter Jr.",
@@ -1783,7 +1783,7 @@
    ]
   },
   "PHI": {
-   "roster": 0.45,
+   "roster": 0.44,
    "market": 3.52,
    "prior": 1.98,
    "rotation": [
@@ -1813,7 +1813,7 @@
      "rating": 1.4,
      "o": 1.6,
      "d": -0.3,
-     "min": 31.6
+     "min": 31.5
     },
     {
      "player": "VJ Edgecombe",
@@ -1841,7 +1841,7 @@
      "rating": -2.0,
      "o": 0.0,
      "d": -2.0,
-     "min": 14.3
+     "min": 14.2
     },
     {
      "player": "Jabari Walker",
@@ -1855,7 +1855,7 @@
      "rating": -1.4,
      "o": -1.8,
      "d": 0.5,
-     "min": 6.5
+     "min": 6.6
     }
    ]
   },
@@ -2226,7 +2226,7 @@
      "rating": -0.3,
      "o": 0.7,
      "d": -1.1,
-     "min": 17.0
+     "min": 17.1
     },
     {
      "player": "Jamal Shead",
