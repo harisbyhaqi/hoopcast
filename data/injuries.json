@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T23:00:39-0500",
+ "generated": "2026-12-15T02:00:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -168,13 +168,24 @@
   },
   {
    "team": "DAL",
+   "player_id": "4278078",
+   "player": "P.J. Washington",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hand Not Specified",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-15T04:10Z",
+   "comment": "Washington was ejected from Monday's game against Milwaukee after being assessed a double technical foul, Mike Curtis of The Dallas Morning News reports. He'll finish with 14 points (5-9 FG, 2-5 3Pt, 2-2 FT), seven rebounds, one assist, two steals and one block in 27 minutes."
+  },
+  {
+   "team": "DAL",
    "player_id": "6442",
    "player": "Kyrie Irving",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Thumb Not Specified",
    "return_date": "2026-12-16",
-   "updated": "2026-12-14T23:04Z",
+   "updated": "2026-12-15T04:10Z",
    "comment": "Irving (thumb) has been ruled out for Monday's game against Milwaukee."
   },
   {
@@ -195,7 +206,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee",
-   "return_date": "2026-12-14",
+   "return_date": "2026-12-16",
    "updated": "2026-12-13T16:32Z",
    "comment": "Howard (calf) is available for Saturday's game against the Spurs."
   },
@@ -322,25 +333,25 @@
   },
   {
    "team": "HOU",
-   "player_id": "4871144",
-   "player": "Alperen Sengun",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Illness",
+   "player_id": "2991230",
+   "player": "Fred VanVleet",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee",
    "return_date": "2026-12-16",
-   "updated": "2026-12-15T00:36Z",
-   "comment": "Sengun (illness) is listed as out for Monday's game against New York."
+   "updated": "2026-12-15T04:03Z",
+   "comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks."
   },
   {
    "team": "HOU",
-   "player_id": "2991230",
-   "player": "Fred VanVleet",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee",
+   "player_id": "4871144",
+   "player": "Alperen Sengun",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
    "return_date": "2026-12-16",
-   "updated": "2026-12-14T19:12Z",
-   "comment": "VanVleet (knee) has been ruled out for Monday's game against the Knicks."
+   "updated": "2026-12-15T04:03Z",
+   "comment": "Sengun (illness) is listed as out for Monday's game against New York."
   },
   {
    "team": "IND",
@@ -399,25 +410,25 @@
   },
   {
    "team": "LAL",
-   "player_id": "3945274",
-   "player": "Luka Doncic",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Bruise",
+   "player_id": "4683774",
+   "player": "Bronny James",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
    "return_date": "2026-12-16",
-   "updated": "2026-12-15T01:24Z",
-   "comment": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports."
+   "updated": "2026-12-15T05:39Z",
+   "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports."
   },
   {
    "team": "LAL",
-   "player_id": "4683774",
-   "player": "Bronny James",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Illness",
+   "player_id": "3945274",
+   "player": "Luka Doncic",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Calf Bruise",
    "return_date": "2026-12-16",
-   "updated": "2026-12-14T21:04Z",
-   "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports."
+   "updated": "2026-12-15T05:39Z",
+   "comment": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports."
   },
   {
    "team": "MEM",
@@ -509,6 +520,17 @@
   },
   {
    "team": "MIN",
+   "player_id": "4432847",
+   "player": "Terrence Shannon Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Wrist Bruise",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-15T04:31Z",
+   "comment": "Shannon (wrist) has been ruled out for Monday's game against Utah."
+  },
+  {
+   "team": "MIN",
    "player_id": "5279133",
    "player": "Joan Beringer",
    "status": "day-to-day",
@@ -528,17 +550,6 @@
    "return_date": "2026-12-16",
    "updated": "2026-12-14T18:48Z",
    "comment": "Clark (hamstring) has been ruled out for Monday's game against Utah."
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432847",
-   "player": "Terrence Shannon Jr.",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Wrist Bruise",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-14T18:46Z",
-   "comment": "Shannon (wrist) has been ruled out for Monday's game against Utah."
   },
   {
    "team": "MIN",
@@ -586,6 +597,17 @@
   },
   {
    "team": "NYK",
+   "player_id": "4431823",
+   "player": "Miles McBride",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Groin",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-15T04:00Z",
+   "comment": "McBride (groin) has been ruled out for Monday's game against the Rockets."
+  },
+  {
+   "team": "NYK",
    "player_id": "5289900",
    "player": "Mohamed Diawara",
    "status": "day-to-day",
@@ -594,17 +616,6 @@
    "return_date": "2026-12-16",
    "updated": "2026-12-15T03:35Z",
    "comment": "Diawara won't return to Monday's game against the Rockets due to a left calf injury. He ends the night with zero points (0-3 FG, 0-3 3Pt) and two rebounds in eight minutes."
-  },
-  {
-   "team": "NYK",
-   "player_id": "4431823",
-   "player": "Miles McBride",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Groin",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-14T18:39Z",
-   "comment": "McBride (groin) has been ruled out for Monday's game against the Rockets."
   },
   {
    "team": "NYK",
@@ -768,18 +779,29 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-16",
-   "updated": "2026-12-15T03:46Z",
+   "updated": "2026-12-15T06:01Z",
    "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
+  },
+  {
+   "team": "PHX",
+   "player_id": "4278585",
+   "player": "Collin Gillespie",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-15T05:10Z",
+   "comment": "Gillespie suffered a right ankle sprain during Monday's game against Atlanta, Hayden Cilley of ClutchPoints.com reports."
   },
   {
    "team": "PHX",
    "player_id": "5041953",
    "player": "Koa Peat",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle Soreness",
    "return_date": "2026-12-16",
-   "updated": "2026-12-15T00:24Z",
+   "updated": "2026-12-15T04:30Z",
    "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports."
   },
   {
