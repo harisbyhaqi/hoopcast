@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:15:46-0500",
+ "generated": "2026-12-14T20:45:36-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -399,6 +399,17 @@
   },
   {
    "team": "LAL",
+   "player_id": "3945274",
+   "player": "Luka Doncic",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Bruise",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-15T01:24Z",
+   "comment": "Doncic (calf) is expected to practice Tuesday, and the team is hopeful he'll be cleared to return at some point during the upcoming three-game road trip, Broderick Turner of the Los Angeles Times reports."
+  },
+  {
+   "team": "LAL",
    "player_id": "4683774",
    "player": "Bronny James",
    "status": "out",
@@ -407,17 +418,6 @@
    "return_date": "2026-12-16",
    "updated": "2026-12-14T21:04Z",
    "comment": "James (illness) has been ruled out for Monday's game against the Pelicans, Trevor Lane of LakersNation.com reports."
-  },
-  {
-   "team": "LAL",
-   "player_id": "3945274",
-   "player": "Luka Doncic",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Bruise",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-14T01:05Z",
-   "comment": "Doncic (calf) is out for Monday's game against the Pelicans."
   },
   {
    "team": "MEM",
@@ -746,7 +746,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-16",
-   "updated": "2026-12-15T00:47Z",
+   "updated": "2026-12-15T01:28Z",
    "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
   },
   {
@@ -773,25 +773,36 @@
   },
   {
    "team": "POR",
-   "player_id": "6606",
-   "player": "Damian Lillard",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Soreness",
-   "return_date": "2026-12-15",
-   "updated": "2026-12-13T01:56Z",
-   "comment": "Lillard (calf) has been ruled out for Saturday's game against the Hawks."
-  },
-  {
-   "team": "POR",
    "player_id": "3995",
    "player": "Jrue Holiday",
    "status": "out",
    "status_raw": "Out",
    "injury": "Shoulder Strain",
    "return_date": "2026-12-17",
-   "updated": "2026-12-12T01:18Z",
-   "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks."
+   "updated": "2026-12-15T01:11Z",
+   "comment": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets."
+  },
+  {
+   "team": "POR",
+   "player_id": "6606",
+   "player": "Damian Lillard",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Soreness",
+   "return_date": "2026-12-15",
+   "updated": "2026-12-15T01:06Z",
+   "comment": "Lillard (calf) is listed as doubtful for Tuesday's game versus Denver."
+  },
+  {
+   "team": "POR",
+   "player_id": "4431736",
+   "player": "Toumani Camara",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-15",
+   "updated": "2026-12-15T01:06Z",
+   "comment": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets."
   },
   {
    "team": "POR",
@@ -894,17 +905,6 @@
   },
   {
    "team": "TOR",
-   "player_id": "5149115",
-   "player": "Allen Graves",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Head",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-15T01:10Z",
-   "comment": "Graves is not listed in the starting lineup for Sunday's game against the Thunder."
-  },
-  {
-   "team": "TOR",
    "player_id": "5093267",
    "player": "Collin Murray-Boyles",
    "status": "out",
@@ -935,17 +935,6 @@
    "return_date": "2026-12-22",
    "updated": "2026-12-07T15:38Z",
    "comment": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports."
-  },
-  {
-   "team": "UTA",
-   "player_id": "4277961",
-   "player": "Jaren Jackson Jr.",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "",
-   "return_date": null,
-   "updated": "2026-12-14T00:08Z",
-   "comment": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves."
   },
   {
    "team": "UTA",
