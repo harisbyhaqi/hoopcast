@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T19:45:37-0500",
+ "generated": "2026-12-14T20:15:46-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -531,28 +531,6 @@
   },
   {
    "team": "MIN",
-   "player_id": "4432816",
-   "player": "LaMelo Ball",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-14T15:43Z",
-   "comment": "Ball (ankle) is trending toward playing in Monday's game against the Jazz, Jace Frederick of St. Paul Pioneer Press reports."
-  },
-  {
-   "team": "MIN",
-   "player_id": "5279133",
-   "player": "Joan Beringer",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Soreness",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-13T23:57Z",
-   "comment": "Beringer (knee) is questionable for Monday's game against the Jazz."
-  },
-  {
-   "team": "MIN",
    "player_id": "3934673",
    "player": "Donte DiVincenzo",
    "status": "out",
@@ -762,6 +740,17 @@
   },
   {
    "team": "PHX",
+   "player_id": "3913174",
+   "player": "Luke Kennard",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Back",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-15T00:47Z",
+   "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
+  },
+  {
+   "team": "PHX",
    "player_id": "5041953",
    "player": "Koa Peat",
    "status": "out",
@@ -770,28 +759,6 @@
    "return_date": "2026-12-16",
    "updated": "2026-12-15T00:24Z",
    "comment": "Peat (ankle) is out for Monday's game against Atlanta, Kellan Olson of ArizonaSports.com reports."
-  },
-  {
-   "team": "PHX",
-   "player_id": "3913174",
-   "player": "Luke Kennard",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Back",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-15T00:24Z",
-   "comment": "Kennard (back) has been ruled out for Monday's game against the Hawks, Duane Rankin of The Arizona Republic reports."
-  },
-  {
-   "team": "PHX",
-   "player_id": "5203685",
-   "player": "Khaman Maluach",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-14",
-   "updated": "2026-12-14T00:43Z",
-   "comment": "Maluach (ankle) is listed as questionable for Monday's game against Atlanta, Duane Rankin of The Arizona Republic reports."
   },
   {
    "team": "PHX",
@@ -822,7 +789,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Shoulder Strain",
-   "return_date": "2026-12-15",
+   "return_date": "2026-12-17",
    "updated": "2026-12-12T01:18Z",
    "comment": "Holiday (shoulder) won't play in Saturday's game against the Hawks."
   },
@@ -927,6 +894,17 @@
   },
   {
    "team": "TOR",
+   "player_id": "5149115",
+   "player": "Allen Graves",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Head",
+   "return_date": "2026-12-14",
+   "updated": "2026-12-15T01:10Z",
+   "comment": "Graves is not listed in the starting lineup for Sunday's game against the Thunder."
+  },
+  {
+   "team": "TOR",
    "player_id": "5093267",
    "player": "Collin Murray-Boyles",
    "status": "out",
@@ -964,8 +942,8 @@
    "player": "Jaren Jackson Jr.",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Knee Not Specified",
-   "return_date": "2026-12-14",
+   "injury": "",
+   "return_date": null,
    "updated": "2026-12-14T00:08Z",
    "comment": "Jackson (knee) has been upgraded to questionable ahead of Monday's game against the Timberwolves."
   },
