@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:45:43-05:00",
+ "generated": "2026-12-15T23:00:48-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -418,9 +418,9 @@
    ]
   },
   "CLE": {
-   "roster": 0.67,
+   "roster": 0.68,
    "market": 2.59,
-   "prior": 1.63,
+   "prior": 1.64,
    "rotation": [
     {
      "player": "Donovan Mitchell",
@@ -455,7 +455,7 @@
      "rating": -0.1,
      "o": 0.2,
      "d": -0.4,
-     "min": 20.9
+     "min": 21.0
     },
     {
      "player": "Thomas Bryant",
@@ -469,7 +469,7 @@
      "rating": -0.0,
      "o": -0.6,
      "d": 0.5,
-     "min": 18.4
+     "min": 18.6
     },
     {
      "player": "Nae'Qwan Tomlin",
@@ -497,7 +497,7 @@
      "rating": -1.6,
      "o": -0.8,
      "d": -0.8,
-     "min": 8.9
+     "min": 8.7
     }
    ]
   },
@@ -908,7 +908,7 @@
    ]
   },
   "IND": {
-   "roster": -1.34,
+   "roster": -1.35,
    "market": 1.11,
    "prior": -0.12,
    "rotation": [
@@ -2135,7 +2135,7 @@
      "rating": 0.2,
      "o": -0.3,
      "d": 0.4,
-     "min": 25.3
+     "min": 25.2
     },
     {
      "player": "Julian Champagnie",
