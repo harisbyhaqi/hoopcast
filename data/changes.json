@@ -1,5 +1,19 @@
 [
  {
+  "kind": "cleared",
+  "team": "CLE",
+  "player": "Evan Mobley",
+  "from": "day-to-day",
+  "time": "2026-12-15T22:45:39-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "POR",
+  "player": "Toumani Camara",
+  "from": "day-to-day",
+  "time": "2026-12-15T22:45:39-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "BOS",
   "player": "Derrick White",
@@ -8066,18 +8080,5 @@
   "player": "Santi Aldama",
   "from": "day-to-day",
   "time": "2026-11-18T19:15:47-0500"
- },
- {
-  "kind": "cleared",
-  "team": "OKC",
-  "player": "Jaylin Williams",
-  "from": "out",
-  "time": "2026-11-18T19:15:47-0500"
- },
- {
-  "kind": "signed",
-  "team": "CLE",
-  "player": "Zack Austin",
-  "time": "2026-11-18T18:45:52-0500"
  }
 ]

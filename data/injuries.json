@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T19:45:33-0500",
+ "generated": "2026-12-15T22:45:39-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -143,17 +143,6 @@
    "return_date": "2026-12-21",
    "updated": "2026-12-10T16:41Z",
    "comment": "Wilson (hand) has been dribbling, shooting and doing conditioning work for over a week, though he has yet to be cleared for contact or practice, K.C. Johnson of Chicago Sports Network reports."
-  },
-  {
-   "team": "CLE",
-   "player_id": "4432158",
-   "player": "Evan Mobley",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-15",
-   "updated": "2026-12-15T17:49Z",
-   "comment": "Mobley (illness) has been downgraded to questionable for Tuesday's game against the Spurs."
   },
   {
    "team": "CLE",
@@ -834,7 +823,7 @@
    "status_raw": "Out",
    "injury": "Back",
    "return_date": "2026-12-16",
-   "updated": "2026-12-16T00:01Z",
+   "updated": "2026-12-16T03:35Z",
    "comment": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com."
   },
   {
@@ -902,17 +891,6 @@
    "return_date": "2026-12-17",
    "updated": "2026-12-15T01:11Z",
    "comment": "Holiday (shoulder) has been ruled out for Tuesday's game against the Nuggets."
-  },
-  {
-   "team": "POR",
-   "player_id": "4431736",
-   "player": "Toumani Camara",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-15",
-   "updated": "2026-12-15T01:06Z",
-   "comment": "Camara (illness) is listed as questionable for Tuesday's game against the Nuggets."
   },
   {
    "team": "POR",
