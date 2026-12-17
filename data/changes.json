@@ -1,5 +1,45 @@
 [
  {
+  "kind": "traded",
+  "team": "LAC",
+  "player": "Aaron Gordon",
+  "from": "DEN",
+  "to": "LAC",
+  "time": "2026-12-17T02:00:39-0500"
+ },
+ {
+  "kind": "traded",
+  "team": "LAC",
+  "player": "Zeke Nnaji",
+  "from": "DEN",
+  "to": "LAC",
+  "time": "2026-12-17T02:00:39-0500"
+ },
+ {
+  "kind": "traded",
+  "team": "DEN",
+  "player": "Kris Dunn",
+  "from": "LAC",
+  "to": "DEN",
+  "time": "2026-12-17T02:00:39-0500"
+ },
+ {
+  "kind": "traded",
+  "team": "DEN",
+  "player": "Rui Hachimura",
+  "from": "LAC",
+  "to": "DEN",
+  "time": "2026-12-17T02:00:39-0500"
+ },
+ {
+  "kind": "traded",
+  "team": "DEN",
+  "player": "Derrick Jones Jr.",
+  "from": "LAC",
+  "to": "DEN",
+  "time": "2026-12-17T02:00:39-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "IND",
   "player": "Tyrese Haliburton",
@@ -8021,49 +8061,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Concussion",
-  "time": "2026-11-19T19:45:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CHI",
-  "player": "Noa Essengue",
-  "to": "day-to-day",
-  "injury": "Wrist Soreness",
-  "time": "2026-11-19T19:45:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CLE",
-  "player": "Jaylon Tyson",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Ankle",
-  "time": "2026-11-19T19:45:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "DET",
-  "player": "Taurean Prince",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee Surgery",
-  "time": "2026-11-19T19:45:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "DET",
-  "player": "Ebuka Okorie",
-  "to": "out",
-  "injury": "Oblique Strain",
-  "time": "2026-11-19T19:45:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "DET",
-  "player": "Ronald Holland II",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee Bruise",
   "time": "2026-11-19T19:45:56-0500"
  }
 ]

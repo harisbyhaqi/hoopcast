@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T23:00:51-0500",
+ "generated": "2026-12-17T02:00:39-0500",
  "teams": {
   "ATL": [
    {
@@ -797,10 +797,16 @@
     "jersey": "11"
    },
    {
-    "player_id": "3064290",
-    "player": "Aaron Gordon",
+    "player_id": "2991139",
+    "player": "Kris Dunn",
+    "position": "G",
+    "jersey": ""
+   },
+   {
+    "player_id": "4066648",
+    "player": "Rui Hachimura",
     "position": "F",
-    "jersey": "32"
+    "jersey": ""
    },
    {
     "player_id": "4433607",
@@ -839,6 +845,12 @@
     "jersey": "5"
    },
    {
+    "player_id": "3936099",
+    "player": "Derrick Jones Jr.",
+    "position": "F",
+    "jersey": ""
+   },
+   {
     "player_id": "3936299",
     "player": "Jamal Murray",
     "position": "G",
@@ -849,12 +861,6 @@
     "player": "Ryan Nembhard",
     "position": "G",
     "jersey": "9"
-   },
-   {
-    "player_id": "4431690",
-    "player": "Zeke Nnaji",
-    "position": "F",
-    "jersey": "22"
    },
    {
     "player_id": "4432181",
@@ -1317,22 +1323,16 @@
     "jersey": "9"
    },
    {
-    "player_id": "2991139",
-    "player": "Kris Dunn",
-    "position": "G",
-    "jersey": "8"
-   },
-   {
     "player_id": "4396907",
     "player": "Darius Garland",
     "position": "G",
     "jersey": "10"
    },
    {
-    "player_id": "4066648",
-    "player": "Rui Hachimura",
+    "player_id": "3064290",
+    "player": "Aaron Gordon",
     "position": "F",
-    "jersey": "28"
+    "jersey": ""
    },
    {
     "player_id": "3913176",
@@ -1345,12 +1345,6 @@
     "player": "Isaiah Jackson",
     "position": "F",
     "jersey": "23"
-   },
-   {
-    "player_id": "3936099",
-    "player": "Derrick Jones Jr.",
-    "position": "F",
-    "jersey": "5"
    },
    {
     "player_id": "3448",
@@ -1381,6 +1375,12 @@
     "player": "Yanic Konan Niederhauser",
     "position": "C",
     "jersey": "14"
+   },
+   {
+    "player_id": "4431690",
+    "player": "Zeke Nnaji",
+    "position": "F",
+    "jersey": ""
    },
    {
     "player_id": "4398390",
@@ -2572,7 +2572,7 @@
     "player_id": "3907497",
     "player": "Dejounte Murray",
     "position": "G",
-    "jersey": "5"
+    "jersey": ""
    },
    {
     "player_id": "5041953",
