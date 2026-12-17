@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:45:34-0500",
+ "generated": "2026-12-16T20:15:40-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -401,12 +401,12 @@
    "team": "LAL",
    "player_id": "5113969",
    "player": "Cameron Carr",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-17T00:24Z",
-   "comment": "Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota."
+   "return_date": "2026-12-18",
+   "updated": "2026-12-17T00:48Z",
+   "comment": "Carr (illness) won't play in Wednesday's game against the Timberwolves."
   },
   {
    "team": "LAL",
@@ -418,17 +418,6 @@
    "return_date": "2026-12-18",
    "updated": "2026-12-15T23:09Z",
    "comment": "James (illness) is out for Wednesday's game in Minnesota."
-  },
-  {
-   "team": "LAL",
-   "player_id": "3945274",
-   "player": "Luka Doncic",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "",
-   "return_date": null,
-   "updated": "2026-12-15T23:08Z",
-   "comment": "Doncic (calf) is questionable for Wednesday's game in Minnesota."
   },
   {
    "team": "MEM",
@@ -740,6 +729,17 @@
   },
   {
    "team": "ORL",
+   "player_id": "4277847",
+   "player": "Wendell Carter Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Lower Leg",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-17T01:13Z",
+   "comment": "Carter supplied six points (2-4 FG, 0-1 3Pt, 2-3 FT), 10 rebounds, one assist and one block across 31 minutes during Saturday's 118-100 win over the 76ers."
+  },
+  {
+   "team": "ORL",
    "player_id": "5214637",
    "player": "Noah Penda",
    "status": "out",
@@ -845,7 +845,7 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-18",
-   "updated": "2026-12-17T00:39Z",
+   "updated": "2026-12-17T01:01Z",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports."
   },
   {
