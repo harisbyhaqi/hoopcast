@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:45:44-0500",
+ "generated": "2026-12-16T19:15:49-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -55,6 +55,17 @@
    "return_date": "2027-07-01",
    "updated": "2026-09-21T19:50Z",
    "comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
+  },
+  {
+   "team": "BOS",
+   "player_id": "4066354",
+   "player": "Payton Pritchard",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Personal",
+   "return_date": "2026-12-18",
+   "updated": "2026-12-17T00:10Z",
+   "comment": "Pritchard will start Wednesday's game against the Wizards, Justin Turpin of WEEI.com reports."
   },
   {
    "team": "BOS",
@@ -206,9 +217,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Thumb Sprain",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-02T22:45Z",
-   "comment": "Jones (thumb) is scheduled to visit a specialist next week, per Vic Lombardi of Altitude Sports."
+   "return_date": "2026-12-23",
+   "updated": "2026-12-17T00:06Z",
+   "comment": "Jones (thumb) has been ruled out for Thursday's game against the Hawks."
   },
   {
    "team": "DET",
@@ -333,17 +344,6 @@
   },
   {
    "team": "IND",
-   "player_id": "4396993",
-   "player": "Tyrese Haliburton",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Calf Soreness",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-16T23:36Z",
-   "comment": "Haliburton (calf) is available for Wednesday's game against the Warriors."
-  },
-  {
-   "team": "IND",
    "player_id": "5157066",
    "player": "Johnny Furphy",
    "status": "out",
@@ -434,12 +434,12 @@
    "team": "MEM",
    "player_id": "4593016",
    "player": "Quinten Post",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-16T21:55Z",
-   "comment": "Post (left ankle sprain) is questionable for Wednesday's game against the Heat."
+   "return_date": "2026-12-18",
+   "updated": "2026-12-17T00:04Z",
+   "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat."
   },
   {
    "team": "MEM",
@@ -663,6 +663,17 @@
   },
   {
    "team": "NYK",
+   "player_id": "2528426",
+   "player": "Jordan Clarkson",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Foot Plantar Fasciitis",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-16T23:48Z",
+   "comment": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports."
+  },
+  {
+   "team": "NYK",
    "player_id": "5289900",
    "player": "Mohamed Diawara",
    "status": "out",
@@ -671,17 +682,6 @@
    "return_date": "2026-12-18",
    "updated": "2026-12-15T22:52Z",
    "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Pelicans."
-  },
-  {
-   "team": "NYK",
-   "player_id": "2528426",
-   "player": "Jordan Clarkson",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Foot Plantar Fasciitis",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-15T22:48Z",
-   "comment": "Clarkson (right plantar fasciitis) is out for Wednesday's game against the Pelicans."
   },
   {
    "team": "NYK",
@@ -856,7 +856,7 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-18",
-   "updated": "2026-12-16T23:37Z",
+   "updated": "2026-12-17T00:03Z",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports."
   },
   {
@@ -979,28 +979,6 @@
    "return_date": "2026-12-18",
    "updated": "2026-12-16T18:48Z",
    "comment": "Harris (calf) won't play Wednesday in Toronto, per Jared Weiss of The Athletic."
-  },
-  {
-   "team": "SAS",
-   "player_id": "5037871",
-   "player": "Dylan Harper",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Soreness",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-16T18:34Z",
-   "comment": "Harper (right ankle sprain) is questionable for Wednesday's game against Toronto, per Jared Weiss of The Athletic."
-  },
-  {
-   "team": "SAS",
-   "player_id": "5104157",
-   "player": "Victor Wembanyama",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Lower Body",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-16T18:31Z",
-   "comment": "Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic."
   },
   {
    "team": "SAS",
