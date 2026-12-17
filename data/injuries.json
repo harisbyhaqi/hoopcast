@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:15:40-0500",
+ "generated": "2026-12-16T21:15:40-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -333,6 +333,17 @@
   },
   {
    "team": "IND",
+   "player_id": "4396993",
+   "player": "Tyrese Haliburton",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Leg Soreness",
+   "return_date": "2026-12-17",
+   "updated": "2026-12-17T01:43Z",
+   "comment": "Haliburton headed straight back to Indiana's locker room due to a leg injury, Scott Agness of FieldhouseFiles.com reports."
+  },
+  {
+   "team": "IND",
    "player_id": "5157066",
    "player": "Johnny Furphy",
    "status": "out",
@@ -553,6 +564,17 @@
   },
   {
    "team": "MIN",
+   "player_id": "4592492",
+   "player": "Bones Hyland",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Lower Leg",
+   "return_date": "2026-12-18",
+   "updated": "2026-12-17T01:49Z",
+   "comment": "Hyland (shin) has been ruled out for Wednesday's game against the Lakers, Dane Moore of 'The Dane Moore NBA Podcast' reports."
+  },
+  {
+   "team": "MIN",
    "player_id": "4432847",
    "player": "Terrence Shannon Jr.",
    "status": "out",
@@ -561,17 +583,6 @@
    "return_date": "2026-12-18",
    "updated": "2026-12-16T19:21Z",
    "comment": "Shannon (wrist) has been ruled out for Wednesday's game against the Lakers."
-  },
-  {
-   "team": "MIN",
-   "player_id": "4592492",
-   "player": "Bones Hyland",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Lower Leg",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-16T19:20Z",
-   "comment": "Hyland (shin) is listed as questionable for Wednesday's game against the Lakers."
   },
   {
    "team": "MIN",
@@ -674,6 +685,17 @@
   },
   {
    "team": "OKC",
+   "player_id": "2991350",
+   "player": "Alex Caruso",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-17T01:57Z",
+   "comment": "Caruso finished Sunday's 116-110 victory over Toronto with 11 points (2-8 FG, 1-6 3Pt, 6-8 FT), seven rebounds, four assists and one steal over 30 minutes."
+  },
+  {
+   "team": "OKC",
    "player_id": "4222252",
    "player": "Isaiah Hartenstein",
    "status": "out",
@@ -726,17 +748,6 @@
    "return_date": "2027-01-02",
    "updated": "2026-10-31T01:02Z",
    "comment": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
-  },
-  {
-   "team": "ORL",
-   "player_id": "4277847",
-   "player": "Wendell Carter Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Lower Leg",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-17T01:13Z",
-   "comment": "Carter supplied six points (2-4 FG, 0-1 3Pt, 2-3 FT), 10 rebounds, one assist and one block across 31 minutes during Saturday's 118-100 win over the 76ers."
   },
   {
    "team": "ORL",
@@ -845,7 +856,7 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-18",
-   "updated": "2026-12-17T01:01Z",
+   "updated": "2026-12-17T02:01Z",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports."
   },
   {
