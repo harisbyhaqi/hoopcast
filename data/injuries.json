@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T02:00:39-0500",
+ "generated": "2026-12-17T10:00:31-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -58,6 +58,28 @@
   },
   {
    "team": "BOS",
+   "player_id": "3078576",
+   "player": "Derrick White",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Rest",
+   "return_date": "2026-12-18",
+   "updated": "2026-12-17T14:47Z",
+   "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports."
+  },
+  {
+   "team": "BOS",
+   "player_id": "4251",
+   "player": "Paul George",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee",
+   "return_date": "2026-12-18",
+   "updated": "2026-12-17T14:47Z",
+   "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports."
+  },
+  {
+   "team": "BOS",
    "player_id": "4066354",
    "player": "Payton Pritchard",
    "status": "out",
@@ -66,28 +88,6 @@
    "return_date": "2026-12-18",
    "updated": "2026-12-17T00:12Z",
    "comment": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports."
-  },
-  {
-   "team": "BOS",
-   "player_id": "4251",
-   "player": "Paul George",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-16T23:41Z",
-   "comment": "George (knee) has been ruled out for Wednesday's game against the Wizards, Bobby Manning of CLNS Media Network reports."
-  },
-  {
-   "team": "BOS",
-   "player_id": "3078576",
-   "player": "Derrick White",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Rest",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-16T17:52Z",
-   "comment": "White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports."
   },
   {
    "team": "BKN",
@@ -118,7 +118,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Hamstring Strain",
-   "return_date": "2026-12-18",
+   "return_date": "2026-12-21",
    "updated": "2026-12-10T22:44Z",
    "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports."
   },
@@ -143,6 +143,17 @@
    "return_date": "2027-01-06",
    "updated": "2026-12-14T22:05Z",
    "comment": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
+  },
+  {
+   "team": "DAL",
+   "player_id": "6442",
+   "player": "Kyrie Irving",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee Soreness",
+   "return_date": "2026-12-17",
+   "updated": "2026-12-17T11:54Z",
+   "comment": "Irving accumulated five points (2-9 FG, 1-6 3Pt), two rebounds and four assists across 20 minutes during Wednesday's 124-118 win over the Nets, although he exited the game with left knee soreness and didn't return."
   },
   {
    "team": "DAL",
@@ -434,11 +445,11 @@
    "team": "MEM",
    "player_id": "4593016",
    "player": "Quinten Post",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle",
    "return_date": "2026-12-18",
-   "updated": "2026-12-17T00:04Z",
+   "updated": "2026-12-17T14:54Z",
    "comment": "Post (ankle) has been ruled out for Wednesday's game against the Heat."
   },
   {
@@ -856,29 +867,29 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-18",
-   "updated": "2026-12-17T06:01Z",
+   "updated": "2026-12-17T14:52Z",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports."
   },
   {
    "team": "PHX",
    "player_id": "5041953",
    "player": "Koa Peat",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle Soreness",
    "return_date": "2026-12-18",
-   "updated": "2026-12-15T22:26Z",
+   "updated": "2026-12-17T14:49Z",
    "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com."
   },
   {
    "team": "PHX",
    "player_id": "4278585",
    "player": "Collin Gillespie",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-18",
-   "updated": "2026-12-15T22:23Z",
+   "updated": "2026-12-17T14:49Z",
    "comment": "Gillespie (right ankle sprain) is out for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com."
   },
   {

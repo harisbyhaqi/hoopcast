@@ -1,5 +1,58 @@
 [
  {
+  "kind": "status_change",
+  "team": "BOS",
+  "player": "Derrick White",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Rest",
+  "time": "2026-12-17T10:00:31-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "BOS",
+  "player": "Paul George",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Knee",
+  "time": "2026-12-17T10:00:31-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "DAL",
+  "player": "Kyrie Irving",
+  "to": "day-to-day",
+  "injury": "Knee Soreness",
+  "time": "2026-12-17T10:00:31-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MEM",
+  "player": "Quinten Post",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-17T10:00:31-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHX",
+  "player": "Koa Peat",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle Soreness",
+  "time": "2026-12-17T10:00:31-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHX",
+  "player": "Collin Gillespie",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle Sprain",
+  "time": "2026-12-17T10:00:31-0500"
+ },
+ {
   "kind": "traded",
   "team": "LAC",
   "player": "Aaron Gordon",
@@ -8012,55 +8065,5 @@
   "to": "day-to-day",
   "injury": "Shoulder Bruise",
   "time": "2026-11-19T23:00:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAC",
-  "player": "Precious Achiuwa",
-  "to": "day-to-day",
-  "injury": "Lower Leg Bruise",
-  "time": "2026-11-19T23:00:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAC",
-  "player": "De'Andre Hunter",
-  "to": "day-to-day",
-  "injury": "Hip Soreness",
-  "time": "2026-11-19T23:00:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "ATL",
-  "player": "Jock Landale",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hip Inflammation",
-  "time": "2026-11-19T19:45:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BKN",
-  "player": "Grant Nelson",
-  "to": "out",
-  "injury": "Ankle Sprain",
-  "time": "2026-11-19T19:45:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CHA",
-  "player": "Grant Williams",
-  "to": "out",
-  "injury": "Hamstring",
-  "time": "2026-11-19T19:45:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CHA",
-  "player": "Grayson Allen",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Concussion",
-  "time": "2026-11-19T19:45:56-0500"
  }
 ]
