@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:15:49-0500",
+ "generated": "2026-12-16T19:45:34-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -64,8 +64,8 @@
    "status_raw": "Out",
    "injury": "Personal",
    "return_date": "2026-12-18",
-   "updated": "2026-12-17T00:10Z",
-   "comment": "Pritchard will start Wednesday's game against the Wizards, Justin Turpin of WEEI.com reports."
+   "updated": "2026-12-17T00:12Z",
+   "comment": "Pritchard is now out for Wednesday's game against the Wizards due to personal reasons, Zack Cox of the Boston Herald reports."
   },
   {
    "team": "BOS",
@@ -332,17 +332,6 @@
    "comment": "Porzingis announced on his social media that he's stepping away from basketball."
   },
   {
-   "team": "HOU",
-   "player_id": "4871144",
-   "player": "Alperen Sengun",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-15T23:21Z",
-   "comment": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks."
-  },
-  {
    "team": "IND",
    "player_id": "5157066",
    "player": "Johnny Furphy",
@@ -410,6 +399,17 @@
   },
   {
    "team": "LAL",
+   "player_id": "5113969",
+   "player": "Cameron Carr",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-16",
+   "updated": "2026-12-17T00:24Z",
+   "comment": "Carr (illness) has been downgraded to questionable for Wednesday's game against Minnesota."
+  },
+  {
+   "team": "LAL",
    "player_id": "4683774",
    "player": "Bronny James",
    "status": "out",
@@ -425,8 +425,8 @@
    "player": "Luka Doncic",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Calf Bruise",
-   "return_date": "2026-12-16",
+   "injury": "",
+   "return_date": null,
    "updated": "2026-12-15T23:08Z",
    "comment": "Doncic (calf) is questionable for Wednesday's game in Minnesota."
   },
@@ -509,6 +509,17 @@
   },
   {
    "team": "MIL",
+   "player_id": "3134907",
+   "player": "Kyle Kuzma",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Groin Soreness",
+   "return_date": "2026-12-18",
+   "updated": "2026-12-17T00:28Z",
+   "comment": "Kuzma (groin) has been ruled out for Wednesday's game against the Rockets."
+  },
+  {
+   "team": "MIL",
    "player_id": "5164559",
    "player": "Nate Ament",
    "status": "out",
@@ -517,17 +528,6 @@
    "return_date": "2026-12-18",
    "updated": "2026-12-16T18:26Z",
    "comment": "Ament (back) is listed as out for Wednesday's game against the Rockets."
-  },
-  {
-   "team": "MIL",
-   "player_id": "3134907",
-   "player": "Kyle Kuzma",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Groin Soreness",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-16T18:22Z",
-   "comment": "Kuzma (injury management) is listed as questionable for Wednesday's game against the Rockets."
   },
   {
    "team": "MIL",
@@ -594,17 +594,6 @@
    "return_date": "2026-12-25",
    "updated": "2026-12-16T17:45Z",
    "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432247",
-   "player": "Jaylen Clark",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring Strain",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-15T23:10Z",
-   "comment": "Clark (hamstring) is questionable to play Wednesday against the Lakers."
   },
   {
    "team": "MIN",
@@ -698,12 +687,12 @@
    "team": "OKC",
    "player_id": "4222252",
    "player": "Isaiah Hartenstein",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Back Spasms",
-   "return_date": "2026-12-16",
-   "updated": "2026-12-15T23:18Z",
-   "comment": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings."
+   "return_date": "2026-12-18",
+   "updated": "2026-12-17T00:22Z",
+   "comment": "Hartenstein (back) has been ruled out for Wednesday's game against Sacramento."
   },
   {
    "team": "OKC",
@@ -856,7 +845,7 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-18",
-   "updated": "2026-12-17T00:03Z",
+   "updated": "2026-12-17T00:39Z",
    "comment": "Kennard (back) has been ruled out for Wednesday's game against the Pistons, Duane Rankin of The Arizona Republic reports."
   },
   {
