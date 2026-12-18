@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-17T20:45:33-0500",
+ "generated": "2026-12-17T23:00:48-0500",
  "injuries": [
+  {
+   "team": "ATL",
+   "player_id": "4397183",
+   "player": "Aaron Wiggins",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Achilles Tendinitis",
+   "return_date": "2026-12-19",
+   "updated": "2026-12-18T03:38Z",
+   "comment": "Wiggins (Achilles) won't return to Thursday's game against Denver. He finished with two points (0-3 FG, 0-1 3Pt, 2-2 FT), one assist and one steal over 11 minutes."
+  },
   {
    "team": "ATL",
    "player_id": "4712863",
@@ -107,7 +118,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Calf",
-   "return_date": "2026-12-18",
+   "return_date": "2026-12-19",
    "updated": "2026-12-17T22:18Z",
    "comment": "White (left calf) is out for Friday's game against the Thunder."
   },
@@ -933,7 +944,7 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-20",
-   "updated": "2026-12-18T01:01Z",
+   "updated": "2026-12-18T03:25Z",
    "comment": "Kennard (back) won't play in Friday's game against the Bucks."
   },
   {
