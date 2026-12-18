@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:00:44-0500",
+ "generated": "2026-12-18T18:45:41-0500",
  "teams": {
   "ATL": [
    {
@@ -1332,7 +1332,7 @@
     "player_id": "3064290",
     "player": "Aaron Gordon",
     "position": "F",
-    "jersey": "32"
+    "jersey": ""
    },
    {
     "player_id": "3913176",
@@ -1380,7 +1380,7 @@
     "player_id": "4431690",
     "player": "Zeke Nnaji",
     "position": "F",
-    "jersey": "22"
+    "jersey": ""
    },
    {
     "player_id": "4398390",
@@ -2572,7 +2572,7 @@
     "player_id": "3907497",
     "player": "Dejounte Murray",
     "position": "G",
-    "jersey": "5"
+    "jersey": ""
    },
    {
     "player_id": "5041953",
