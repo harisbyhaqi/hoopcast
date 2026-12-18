@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T18:45:36-0500",
+ "generated": "2026-12-17T20:45:33-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -597,6 +597,17 @@
   },
   {
    "team": "MIL",
+   "player_id": "4395725",
+   "player": "Tyler Herro",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Foot Soreness",
+   "return_date": "2026-12-18",
+   "updated": "2026-12-18T00:05Z",
+   "comment": "Herro (foot) is listed as questionable for Friday's game against the Suns."
+  },
+  {
+   "team": "MIL",
    "player_id": "3134907",
    "player": "Kyle Kuzma",
    "status": "out",
@@ -922,7 +933,7 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-20",
-   "updated": "2026-12-17T23:29Z",
+   "updated": "2026-12-18T01:01Z",
    "comment": "Kennard (back) won't play in Friday's game against the Bucks."
   },
   {
@@ -933,8 +944,8 @@
    "status_raw": "Out",
    "injury": "Ankle Soreness",
    "return_date": "2026-12-20",
-   "updated": "2026-12-17T23:24Z",
-   "comment": "Peat (left ankle boney edema) is out for Wednesday's game against Detroit, per Kellan Olson of ArizonaSports.com."
+   "updated": "2026-12-17T23:27Z",
+   "comment": "Peat (ankle) has been ruled out for Friday's game against the Bucks."
   },
   {
    "team": "PHX",
