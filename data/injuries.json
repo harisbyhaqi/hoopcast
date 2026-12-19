@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:15:29-0500",
+ "generated": "2026-12-18T19:45:40-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -223,25 +223,25 @@
   },
   {
    "team": "DEN",
-   "player_id": "3936099",
-   "player": "Derrick Jones Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Not Injury Related",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-18T04:44Z",
-   "comment": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
-  },
-  {
-   "team": "DEN",
    "player_id": "4066648",
    "player": "Rui Hachimura",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Not Injury Related",
    "return_date": "2026-12-19",
-   "updated": "2026-12-18T04:44Z",
-   "comment": "Hachimura (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
+   "updated": "2026-12-19T00:25Z",
+   "comment": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers."
+  },
+  {
+   "team": "DEN",
+   "player_id": "4698719",
+   "player": "Trevon Brazile",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Thumb Sprain",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-19T00:20Z",
+   "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain."
   },
   {
    "team": "DEN",
@@ -251,8 +251,19 @@
    "status_raw": "Day-To-Day",
    "injury": "Not Injury Related",
    "return_date": "2026-12-19",
+   "updated": "2026-12-19T00:12Z",
+   "comment": "Dunn (trade) is questionable for Saturday's game against the Lakers."
+  },
+  {
+   "team": "DEN",
+   "player_id": "3936099",
+   "player": "Derrick Jones Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Not Injury Related",
+   "return_date": "2026-12-19",
    "updated": "2026-12-18T04:44Z",
-   "comment": "Dunn (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
+   "comment": "Jones (trade pending) won't play Thursday against the Hawks, per Bennett Durando of The Denver Post."
   },
   {
    "team": "DEN",
@@ -381,10 +392,10 @@
    "player": "Tyrese Haliburton",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Leg Soreness",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-18T20:04Z",
-   "comment": "Haliburton will miss extended time after re-aggravating his left hamstring strain, per Shams Charania of ESPN."
+   "injury": "Hamstring Strain",
+   "return_date": "2027-01-09",
+   "updated": "2026-12-19T00:26Z",
+   "comment": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
   },
   {
    "team": "IND",
@@ -465,17 +476,6 @@
   },
   {
    "team": "LAL",
-   "player_id": "3945274",
-   "player": "Luka Doncic",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Calf",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-17T23:10Z",
-   "comment": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times."
-  },
-  {
-   "team": "LAL",
    "player_id": "4683774",
    "player": "Bronny James",
    "status": "out",
@@ -489,11 +489,11 @@
    "team": "MEM",
    "player_id": "4593016",
    "player": "Quinten Post",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-17T23:19Z",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-20",
+   "updated": "2026-12-19T00:31Z",
    "comment": "Post (ankle) is doubtful for Friday's game against Houston."
   },
   {
@@ -591,7 +591,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee",
-   "return_date": "2026-12-18",
+   "return_date": "2026-12-20",
    "updated": "2026-12-19T00:10Z",
    "comment": "LeVert (knee) won't play Friday against the Suns."
   },
@@ -922,7 +922,7 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T00:01Z",
+   "updated": "2026-12-19T00:34Z",
    "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports."
   },
   {

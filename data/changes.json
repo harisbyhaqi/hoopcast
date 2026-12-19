@@ -1,5 +1,29 @@
 [
  {
+  "kind": "injury_new",
+  "team": "DEN",
+  "player": "Trevon Brazile",
+  "to": "out",
+  "injury": "Thumb Sprain",
+  "time": "2026-12-18T19:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MEM",
+  "player": "Quinten Post",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle Sprain",
+  "time": "2026-12-18T19:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "LAL",
+  "player": "Luka Doncic",
+  "from": "day-to-day",
+  "time": "2026-12-18T19:45:40-0500"
+ },
+ {
   "kind": "status_change",
   "team": "CHI",
   "player": "Noa Essengue",
@@ -8041,29 +8065,5 @@
   "to": "day-to-day",
   "injury": "Foot Plantar Fasciitis",
   "time": "2026-11-21T23:00:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "NYK",
-  "player": "OG Anunoby",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Calf",
-  "time": "2026-11-21T23:00:56-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "NOP",
-  "player": "Zion Williamson",
-  "to": "out",
-  "injury": "Thigh Bruise",
-  "time": "2026-11-21T21:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "SAC",
-  "player": "Precious Achiuwa",
-  "from": "day-to-day",
-  "time": "2026-11-21T21:45:55-0500"
  }
 ]
