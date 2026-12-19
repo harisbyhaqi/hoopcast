@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:00:31-0500",
+ "generated": "2026-12-19T17:45:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -8,9 +8,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Achilles Tendinitis",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-18T22:07Z",
-   "comment": "Wiggins (Achilles) won't play in Saturday's game against the Magic, Brad Rowland of the Locked On Podcast Network reports."
+   "return_date": "2027-01-10",
+   "updated": "2026-12-19T21:43Z",
+   "comment": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
   },
   {
    "team": "ATL",
@@ -69,36 +69,14 @@
   },
   {
    "team": "BOS",
-   "player_id": "4593841",
-   "player": "Baylor Scheierman",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Rest",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T04:58Z",
-   "comment": "Scheierman (rest) won't play in Friday's game against the Jazz, Zack Cox of the Boston Herald reports."
-  },
-  {
-   "team": "BOS",
    "player_id": "4397424",
    "player": "Neemias Queta",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee Bruise",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T02:35Z",
-   "comment": "Queta (knee) won't return to Friday's game against the Jazz, Bobby Manning of CLNS Media Network reports."
-  },
-  {
-   "team": "BKN",
-   "player_id": "5175643",
-   "player": "Egor Demin",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T04:56Z",
-   "comment": "Demin won't play in Friday's game against the Magic due to an illness, Erik Slater of ClutchPoints.com reports."
+   "updated": "2026-12-19T21:21Z",
+   "comment": "Queta (knee) is questionable for Sunday's game against the Pistons."
   },
   {
    "team": "BKN",
@@ -113,17 +91,6 @@
   },
   {
    "team": "CHA",
-   "player_id": "4433287",
-   "player": "Brandon Miller",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Head",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-19T02:50Z",
-   "comment": "Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes."
-  },
-  {
-   "team": "CHA",
    "player_id": "5061575",
    "player": "Kon Knueppel",
    "status": "out",
@@ -135,14 +102,69 @@
   },
   {
    "team": "CHI",
+   "player_id": "2595516",
+   "player": "Norman Powell",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-19",
+   "updated": "2026-12-19T19:47Z",
+   "comment": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks."
+  },
+  {
+   "team": "CHI",
+   "player_id": "4431687",
+   "player": "Patrick Williams",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hamstring Strain",
+   "return_date": "2026-12-19",
+   "updated": "2026-12-19T19:44Z",
+   "comment": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks."
+  },
+  {
+   "team": "CHI",
+   "player_id": "4397189",
+   "player": "Jalen Smith",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Calf Soreness",
+   "return_date": "2026-12-19",
+   "updated": "2026-12-19T19:43Z",
+   "comment": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas."
+  },
+  {
+   "team": "CHI",
+   "player_id": "4395626",
+   "player": "Tre Jones",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-19",
+   "updated": "2026-12-19T19:40Z",
+   "comment": "Jones is questionable for Saturday's game against Dallas due to an illness."
+  },
+  {
+   "team": "CHI",
    "player_id": "5242496",
    "player": "Noa Essengue",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Neck",
+   "injury": "Pelvis Bruise",
    "return_date": "2026-12-19",
-   "updated": "2026-12-19T04:59Z",
-   "comment": "Essengue (neck) is out for Friday's game against the Spurs."
+   "updated": "2026-12-19T19:36Z",
+   "comment": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion."
+  },
+  {
+   "team": "CHI",
+   "player_id": "4871145",
+   "player": "Josh Giddey",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Shoulder Soreness",
+   "return_date": "2026-12-19",
+   "updated": "2026-12-19T19:36Z",
+   "comment": "Giddey (shoulder) is listed as probable for Saturday's game in Dallas."
   },
   {
    "team": "CHI",
@@ -168,25 +190,14 @@
   },
   {
    "team": "DAL",
-   "player_id": "5105806",
-   "player": "Jett Howard",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee Sprain",
-   "return_date": "2026-12-22",
-   "updated": "2026-12-18T23:18Z",
-   "comment": "Howard (knee) has been ruled out for Saturday's game against the Bulls."
-  },
-  {
-   "team": "DAL",
    "player_id": "5279129",
    "player": "Sergio de Larrea",
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Strain",
    "return_date": "2026-12-19",
-   "updated": "2026-12-18T23:00Z",
-   "comment": "De Larrea (knee) is listed as questionable for Saturday's game against the Bulls."
+   "updated": "2026-12-19T19:30Z",
+   "comment": "De Larrea (knee) is listed as doubtful for Saturday's game against the Bulls."
   },
   {
    "team": "DAL",
@@ -195,9 +206,20 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Heel Inflammation",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-18T22:58Z",
-   "comment": "Biberovic (heel) is doubtful to play Saturday against the Bulls."
+   "return_date": "2026-12-22",
+   "updated": "2026-12-19T19:25Z",
+   "comment": "Biberovic (heel) has been ruled out for Saturday's game against Chicago."
+  },
+  {
+   "team": "DAL",
+   "player_id": "5105806",
+   "player": "Jett Howard",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Sprain",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-18T23:18Z",
+   "comment": "Howard (knee) has been ruled out for Saturday's game against the Bulls."
   },
   {
    "team": "DAL",
@@ -234,28 +256,6 @@
   },
   {
    "team": "DEN",
-   "player_id": "3936099",
-   "player": "Derrick Jones Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Not Injury Related",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-19T00:29Z",
-   "comment": "Jones (trade pending) is listed as questionable for Saturday's game against the Lakers."
-  },
-  {
-   "team": "DEN",
-   "player_id": "4066648",
-   "player": "Rui Hachimura",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Not Injury Related",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-19T00:25Z",
-   "comment": "Hachimura (trade pending) is listed as questionable for Saturday's game against the Lakers."
-  },
-  {
-   "team": "DEN",
    "player_id": "4698719",
    "player": "Trevon Brazile",
    "status": "out",
@@ -266,17 +266,6 @@
    "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain."
   },
   {
-   "team": "DEN",
-   "player_id": "2991139",
-   "player": "Kris Dunn",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Not Injury Related",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-19T00:12Z",
-   "comment": "Dunn (trade) is questionable for Saturday's game against the Lakers."
-  },
-  {
    "team": "DET",
    "player_id": "4433621",
    "player": "Jalen Duren",
@@ -284,8 +273,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Hamstring",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T03:37Z",
-   "comment": "Duren (hamstring) won't play in Friday's game against Cleveland, Hunter Patterson of The Athletic reports."
+   "updated": "2026-12-19T22:30Z",
+   "comment": "Duren (hamstring) is questionable for Sunday's game in Boston."
   },
   {
    "team": "DET",
@@ -390,12 +379,12 @@
    "team": "HOU",
    "player_id": "2991235",
    "player": "Steven Adams",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Back",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T05:11Z",
-   "comment": "Adams (back) has been ruled out for Friday's game at Memphis."
+   "return_date": "2026-12-23",
+   "updated": "2026-12-19T22:26Z",
+   "comment": "Adams (back) won't play Sunday in Toronto."
   },
   {
    "team": "IND",
@@ -509,14 +498,25 @@
   },
   {
    "team": "LAL",
+   "player_id": "5060631",
+   "player": "Adou Thiero",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Face",
+   "return_date": "2026-12-19",
+   "updated": "2026-12-19T20:17Z",
+   "comment": "Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports."
+  },
+  {
+   "team": "LAL",
    "player_id": "3907498",
    "player": "Matisse Thybulle",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee Bruise",
    "return_date": "2026-12-19",
-   "updated": "2026-12-19T02:23Z",
-   "comment": "Thybulle (knee) will not return to Friday's game at Minnesota, Thuc Nhi Nguyen of the Los Angeles Times reports. He'll finish with two steals in six minutes."
+   "updated": "2026-12-19T20:14Z",
+   "comment": "Thybulle (knee) is questionable for Saturday's game against Denver, Dave McMenamin of ESPN.com reports."
   },
   {
    "team": "LAL",
@@ -525,9 +525,20 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-17T23:06Z",
-   "comment": "James (illness) is listed as out for Friday's game in Minnesota."
+   "return_date": "2026-12-21",
+   "updated": "2026-12-19T20:13Z",
+   "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports."
+  },
+  {
+   "team": "LAL",
+   "player_id": "3945274",
+   "player": "Luka Doncic",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Bruise",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-19T20:10Z",
+   "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports."
   },
   {
    "team": "MEM",
@@ -614,8 +625,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Personal",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T05:12Z",
-   "comment": "Wiggins (personal) is out for Friday's game against the Clippers."
+   "updated": "2026-12-19T21:46Z",
+   "comment": "Wiggins (personal) is listed as questionable for Sunday's game versus Sacramento."
   },
   {
    "team": "MIA",
@@ -623,10 +634,10 @@
    "player": "Davion Mitchell",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Hamstring",
+   "injury": "Hamstring Soreness",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T05:12Z",
-   "comment": "Mitchell (hamstring) won't play in Friday's game against the Clippers, Eric Nehm of The Athletic reports."
+   "updated": "2026-12-19T21:42Z",
+   "comment": "Mitchell (hamstring) is probable for Sunday's game against the Kings."
   },
   {
    "team": "MIL",
@@ -668,7 +679,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Inflammation",
-   "return_date": "2026-12-20",
+   "return_date": "2026-12-21",
    "updated": "2026-12-17T22:54Z",
    "comment": "Jaquez (ankle) is listed as out for Friday's game versus Phoenix."
   },
@@ -729,25 +740,14 @@
   },
   {
    "team": "NOP",
-   "player_id": "4576086",
-   "player": "Bryce McGowens",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T05:09Z",
-   "comment": "McGowens (illness) is out for Friday's game against the Kings."
-  },
-  {
-   "team": "NOP",
    "player_id": "4683634",
    "player": "Bennedict Mathurin",
    "status": "out",
    "status_raw": "Out",
    "injury": "Foot Plantar Fasciitis",
    "return_date": "2026-12-26",
-   "updated": "2026-12-17T20:37Z",
-   "comment": "Mathurin (foot) has been ruled out for Friday's game against the Kings."
+   "updated": "2026-12-19T22:31Z",
+   "comment": "Mathurin (foot) won't play in Sunday's game versus San Antonio."
   },
   {
    "team": "NOP",
@@ -757,8 +757,30 @@
    "status_raw": "Out",
    "injury": "Achilles Soreness",
    "return_date": "2026-12-26",
-   "updated": "2026-12-17T20:34Z",
-   "comment": "Matkovic (Achilles) has been ruled out for Friday's game against the Kings."
+   "updated": "2026-12-19T22:25Z",
+   "comment": "Matkovic (Achilles) has been ruled out for Sunday's game versus the Spurs."
+  },
+  {
+   "team": "NOP",
+   "player_id": "4576086",
+   "player": "Bryce McGowens",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-20",
+   "updated": "2026-12-19T22:23Z",
+   "comment": "McGowens (illness) is probable to face the Spurs on Sunday."
+  },
+  {
+   "team": "NOP",
+   "player_id": "4431675",
+   "player": "Trendon Watford",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-20",
+   "updated": "2026-12-19T22:23Z",
+   "comment": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain."
   },
   {
    "team": "NOP",
@@ -817,6 +839,17 @@
   },
   {
    "team": "OKC",
+   "player_id": "4900671",
+   "player": "Ajay Mitchell",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee",
+   "return_date": "2027-10-01",
+   "updated": "2026-12-19T19:23Z",
+   "comment": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "OKC",
    "player_id": "2991350",
    "player": "Alex Caruso",
    "status": "day-to-day",
@@ -836,17 +869,6 @@
    "return_date": "2026-12-20",
    "updated": "2026-12-19T02:35Z",
    "comment": "Williams exited Friday's 121-109 loss to the Hornets in the third quarter due to an apparent back injury and didn't return, finishing with three points (1-5 FG, 1-4 3Pt), five rebounds and an assist across 16 minutes."
-  },
-  {
-   "team": "OKC",
-   "player_id": "4900671",
-   "player": "Ajay Mitchell",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T02:28Z",
-   "comment": "Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minutes."
   },
   {
    "team": "OKC",
@@ -900,8 +922,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-19",
-   "updated": "2026-12-19T04:55Z",
-   "comment": "Carter has been ruled out for Friday's game in Brooklyn due to a sprained left ankle."
+   "updated": "2026-12-19T18:22Z",
+   "comment": "Carter (ankle) is listed as questionable for Saturday's game in Atlanta."
   },
   {
    "team": "ORL",
@@ -988,7 +1010,7 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T14:01Z",
+   "updated": "2026-12-19T22:40Z",
    "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports."
   },
   {
@@ -1037,28 +1059,6 @@
   },
   {
    "team": "POR",
-   "player_id": "5217746",
-   "player": "Yang Hansen",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-18T22:08Z",
-   "comment": "Hansen (ankle) is questionable for Saturday's game against Charlotte."
-  },
-  {
-   "team": "POR",
-   "player_id": "3995",
-   "player": "Jrue Holiday",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Shoulder Strain",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-18T22:04Z",
-   "comment": "Holiday (shoulder) is questionable for Saturday's game in Charlotte."
-  },
-  {
-   "team": "POR",
    "player_id": "6606",
    "player": "Damian Lillard",
    "status": "out",
@@ -1094,12 +1094,12 @@
    "team": "SAC",
    "player_id": "4594327",
    "player": "Keegan Murray",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T05:09Z",
-   "comment": "Murray (ankle) is listed as out for Friday's game against New Orleans."
+   "return_date": "2026-12-21",
+   "updated": "2026-12-19T22:22Z",
+   "comment": "Murray (ankle) has been ruled out for Sunday's game against the Heat."
   },
   {
    "team": "SAC",
@@ -1153,19 +1153,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Back Soreness",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T04:48Z",
-   "comment": "Battle (back) won't play in Friday's game against the Warriors, Blake Murphy of Sportsnet.ca reports."
-  },
-  {
-   "team": "TOR",
-   "player_id": "4433134",
-   "player": "Scottie Barnes",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T04:48Z",
-   "comment": "Barnes (knee) is out for Friday's game against the Warriors."
+   "updated": "2026-12-19T21:36Z",
+   "comment": "Battle (back) is questionable for Sunday's game versus the Rockets."
   },
   {
    "team": "TOR",
@@ -1175,8 +1164,30 @@
    "status_raw": "Day-To-Day",
    "injury": "Oblique Strain",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T01:37Z",
-   "comment": "Poeltl won't return to Friday's game against the Warriors due to an oblique injury, Eric Smith of Sportsnet 590 The Fan reports."
+   "updated": "2026-12-19T21:36Z",
+   "comment": "Poeltl (oblique) is listed as questionable for Sunday's game against the Rockets."
+  },
+  {
+   "team": "TOR",
+   "player_id": "4432241",
+   "player": "Jamal Shead",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-20",
+   "updated": "2026-12-19T21:31Z",
+   "comment": "Shead is questionable to play Saturday against the Rockets due to an illness."
+  },
+  {
+   "team": "TOR",
+   "player_id": "4433134",
+   "player": "Scottie Barnes",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-19T21:29Z",
+   "comment": "Barnes (knee) is out for Sunday's tilt with the Rockets."
   },
   {
    "team": "TOR",
@@ -1235,14 +1246,25 @@
   },
   {
    "team": "WAS",
+   "player_id": "5238230",
+   "player": "Tre Johnson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee Bruise",
+   "return_date": "2026-12-20",
+   "updated": "2026-12-19T21:56Z",
+   "comment": "Johnson is questionable for Sunday's game against the Nets with a right knee contusion."
+  },
+  {
+   "team": "WAS",
    "player_id": "6583",
    "player": "Anthony Davis",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T04:49Z",
-   "comment": "Davis (back) has been ruled out for Friday's game against the Knicks."
+   "updated": "2026-12-19T21:50Z",
+   "comment": "Davis (back) is questionable for Sunday's game in Brooklyn."
   },
   {
    "team": "WAS",

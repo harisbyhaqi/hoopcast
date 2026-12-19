@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:00:31-0500",
+ "generated": "2026-12-19T17:45:38-0500",
  "teams": {
   "ATL": [
    {
@@ -12,7 +12,7 @@
     "player_id": "4684443",
     "player": "Rafael Castro",
     "position": "F",
-    "jersey": ""
+    "jersey": "30"
    },
    {
     "player_id": "4869342",
@@ -515,12 +515,6 @@
     "jersey": "24"
    },
    {
-    "player_id": "4593049",
-    "player": "Orlando Robinson",
-    "position": "C",
-    "jersey": "00"
-   },
-   {
     "player_id": "4898010",
     "player": "Jaylin Sellers",
     "position": "G",
@@ -800,13 +794,13 @@
     "player_id": "2991139",
     "player": "Kris Dunn",
     "position": "G",
-    "jersey": ""
+    "jersey": "22"
    },
    {
     "player_id": "4066648",
     "player": "Rui Hachimura",
     "position": "F",
-    "jersey": ""
+    "jersey": "8"
    },
    {
     "player_id": "4433607",
@@ -848,7 +842,7 @@
     "player_id": "3936099",
     "player": "Derrick Jones Jr.",
     "position": "F",
-    "jersey": ""
+    "jersey": "24"
    },
    {
     "player_id": "3936299",
@@ -1424,7 +1418,7 @@
     "player_id": "5105817",
     "player": "Carson Cooper",
     "position": "C",
-    "jersey": ""
+    "jersey": "20"
    },
    {
     "player_id": "3945274",
