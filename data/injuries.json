@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T18:45:41-0500",
+ "generated": "2026-12-18T19:15:29-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -126,12 +126,12 @@
    "team": "CHI",
    "player_id": "5242496",
    "player": "Noa Essengue",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Neck",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-18T23:04Z",
-   "comment": "Essengue (neck) is questionable to play Friday against the Spurs."
+   "return_date": "2026-12-19",
+   "updated": "2026-12-18T23:48Z",
+   "comment": "Essengue (neck) is out for Friday's game against the Spurs."
   },
   {
    "team": "CHI",
@@ -289,17 +289,6 @@
   },
   {
    "team": "DET",
-   "player_id": "4395702",
-   "player": "Isaiah Joe",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-17T22:10Z",
-   "comment": "Joe (illness) is listed as questionable for Friday's game against the Cavaliers."
-  },
-  {
-   "team": "DET",
    "player_id": "4432166",
    "player": "Cade Cunningham",
    "status": "out",
@@ -379,12 +368,12 @@
    "team": "HOU",
    "player_id": "2991235",
    "player": "Steven Adams",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Back",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-17T23:17Z",
-   "comment": "Adams (back) is questionable for Friday's game against Memphis."
+   "return_date": "2026-12-20",
+   "updated": "2026-12-18T23:47Z",
+   "comment": "Adams (back) has been ruled out for Friday's game at Memphis."
   },
   {
    "team": "IND",
@@ -597,6 +586,28 @@
   },
   {
    "team": "MIL",
+   "player_id": "2991043",
+   "player": "Caris LeVert",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee",
+   "return_date": "2026-12-18",
+   "updated": "2026-12-19T00:10Z",
+   "comment": "LeVert (knee) won't play Friday against the Suns."
+  },
+  {
+   "team": "MIL",
+   "player_id": "4395725",
+   "player": "Tyler Herro",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Foot Soreness",
+   "return_date": "2026-12-20",
+   "updated": "2026-12-19T00:09Z",
+   "comment": "Herro (foot) has been ruled out for Friday's game against the Suns."
+  },
+  {
+   "team": "MIL",
    "player_id": "5164559",
    "player": "Nate Ament",
    "status": "out",
@@ -605,28 +616,6 @@
    "return_date": "2026-12-20",
    "updated": "2026-12-18T19:03Z",
    "comment": "Ament (back) is listed as out for Friday's game against the Suns."
-  },
-  {
-   "team": "MIL",
-   "player_id": "2991043",
-   "player": "Caris LeVert",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-18T19:00Z",
-   "comment": "LeVert (left knee soreness) is questionable for Friday's game against Phoenix."
-  },
-  {
-   "team": "MIL",
-   "player_id": "4395725",
-   "player": "Tyler Herro",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Foot Soreness",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-18T00:05Z",
-   "comment": "Herro (foot) is listed as questionable for Friday's game against the Suns."
   },
   {
    "team": "MIL",
@@ -932,9 +921,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Back Sprain",
-   "return_date": "2026-12-18",
-   "updated": "2026-12-18T23:35Z",
-   "comment": "Kennard (back) won't play in Friday's game against the Bucks."
+   "return_date": "2026-12-20",
+   "updated": "2026-12-19T00:01Z",
+   "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports."
   },
   {
    "team": "PHX",
