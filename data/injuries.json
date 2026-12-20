@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:45:44-0500",
+ "generated": "2026-12-19T23:00:42-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -427,8 +427,8 @@
    "status_raw": "Out",
    "injury": "Toe",
    "return_date": "2026-12-20",
-   "updated": "2026-12-20T01:41Z",
-   "comment": "Niederhauser totaled nine points (3-8 FG, 0-2 3Pt, 3-5 FT), seven rebounds and two blocks over 20 minutes during Friday's 117-106 loss to the Heat."
+   "updated": "2026-12-20T01:43Z",
+   "comment": "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers."
   },
   {
    "team": "LAC",
@@ -894,6 +894,17 @@
   },
   {
    "team": "ORL",
+   "player_id": "4348700",
+   "player": "Goga Bitadze",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Shoulder",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-20T02:47Z",
+   "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes."
+  },
+  {
+   "team": "ORL",
    "player_id": "5214637",
    "player": "Noah Penda",
    "status": "out",
@@ -977,7 +988,7 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-20",
-   "updated": "2026-12-20T01:41Z",
+   "updated": "2026-12-20T03:02Z",
    "comment": "Kennard (back) is questionable to play Sunday against the Grizzlies."
   },
   {

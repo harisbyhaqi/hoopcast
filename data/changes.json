@@ -1,6 +1,14 @@
 [
  {
   "kind": "injury_new",
+  "team": "ORL",
+  "player": "Goga Bitadze",
+  "to": "out",
+  "injury": "Shoulder",
+  "time": "2026-12-19T23:00:42-0500"
+ },
+ {
+  "kind": "injury_new",
   "team": "IND",
   "player": "Braden Smith",
   "to": "day-to-day",
@@ -8073,14 +8081,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Oblique Strain",
-  "time": "2026-11-23T18:45:50-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "DET",
-  "player": "Cade Cunningham",
-  "to": "day-to-day",
-  "injury": "Knee",
   "time": "2026-11-23T18:45:50-0500"
  }
 ]

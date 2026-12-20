@@ -1,9 +1,9 @@
 {
-  "mae": 9.57,
-  "rmse": 12.0,
-  "win_accuracy": 59.4,
+  "mae": 9.55,
+  "rmse": 11.97,
+  "win_accuracy": 60.7,
   "margin_sigma": 15.02,
-  "test_games": 451,
-  "test_from": "2026-04-27",
+  "test_games": 450,
+  "test_from": "2026-04-28",
   "test_to": "2026-12-19"
 }
