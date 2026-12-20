@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:45:45-0500",
+ "generated": "2026-12-20T18:45:45-0500",
  "teams": {
   "ATL": [
    {
@@ -1291,6 +1291,12 @@
     "jersey": "5"
    },
    {
+    "player_id": "4683935",
+    "player": "Blake Wesley",
+    "position": "G",
+    "jersey": "8"
+   },
+   {
     "player_id": "4017837",
     "player": "Ivica Zubac",
     "position": "C",
@@ -1404,7 +1410,7 @@
     "player_id": "4683935",
     "player": "Blake Wesley",
     "position": "G",
-    "jersey": "20"
+    "jersey": "8"
    }
   ],
   "LAL": [

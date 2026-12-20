@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:45:51-05:00",
+ "generated": "2026-12-20T18:45:51-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -175,7 +175,7 @@
   "BKN": {
    "roster": -5.55,
    "market": -6.3,
-   "prior": -5.92,
+   "prior": -5.93,
    "rotation": [
     {
      "player": "Trey Murphy III",
@@ -889,7 +889,7 @@
      "rating": 0.8,
      "o": 0.4,
      "d": 0.4,
-     "min": 19.4
+     "min": 19.3
     },
     {
      "player": "Clint Capela",
@@ -910,7 +910,7 @@
      "rating": 1.3,
      "o": 1.0,
      "d": 0.3,
-     "min": 9.3
+     "min": 9.4
     }
    ]
   },
@@ -1176,7 +1176,7 @@
      "rating": 1.4,
      "o": 1.9,
      "d": -0.4,
-     "min": 29.0
+     "min": 29.1
     },
     {
      "player": "Ty Jerome",
@@ -1197,7 +1197,7 @@
      "rating": 1.1,
      "o": 2.1,
      "d": -1.0,
-     "min": 25.5
+     "min": 25.6
     },
     {
      "player": "Kris Murray",
@@ -1211,14 +1211,14 @@
      "rating": 0.4,
      "o": 1.0,
      "d": -0.6,
-     "min": 21.8
+     "min": 21.7
     },
     {
      "player": "Taylor Hendricks",
      "rating": 0.2,
      "o": 0.1,
      "d": 0.1,
-     "min": 19.7
+     "min": 19.6
     },
     {
      "player": "Cameron Boozer",
@@ -1904,7 +1904,7 @@
      "rating": 0.5,
      "o": -1.2,
      "d": 1.8,
-     "min": 25.8
+     "min": 25.9
     },
     {
      "player": "Luke Kennard",
@@ -1939,7 +1939,7 @@
      "rating": 0.5,
      "o": -0.4,
      "d": 0.9,
-     "min": 20.5
+     "min": 20.6
     },
     {
      "player": "Dillon Brooks",
@@ -1960,7 +1960,7 @@
      "rating": -1.3,
      "o": -0.4,
      "d": -0.9,
-     "min": 2.6
+     "min": 2.5
     }
    ]
   },
@@ -2198,7 +2198,7 @@
   "TOR": {
    "roster": 3.7,
    "market": 1.67,
-   "prior": 2.68,
+   "prior": 2.69,
    "rotation": [
     {
      "player": "Scottie Barnes",
@@ -2240,7 +2240,7 @@
      "rating": 0.6,
      "o": -0.2,
      "d": 0.8,
-     "min": 23.2
+     "min": 23.3
     },
     {
      "player": "Jamal Shead",
@@ -2268,7 +2268,7 @@
      "rating": -0.6,
      "o": -0.6,
      "d": -0.0,
-     "min": 8.6
+     "min": 8.4
     }
    ]
   },
