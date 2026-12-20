@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T15:45:39-0500",
+ "generated": "2026-12-20T17:45:45-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -96,9 +96,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Hamstring Strain",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-10T22:44Z",
-   "comment": "Knueppel (hamstring) remains without a timetable for a return, Owen O'Connor of SI.com reports."
+   "return_date": "2026-12-23",
+   "updated": "2026-12-20T22:08Z",
+   "comment": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers."
   },
   {
    "team": "CHI",
@@ -108,19 +108,30 @@
    "status_raw": "Day-To-Day",
    "injury": "Pelvis Bruise",
    "return_date": "2026-12-21",
-   "updated": "2026-12-20T15:27Z",
-   "comment": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
+   "updated": "2026-12-20T22:23Z",
+   "comment": "Essengue (pelvis) is listed as questionable for Monday's game against Miami."
+  },
+  {
+   "team": "CHI",
+   "player_id": "4278067",
+   "player": "Nic Claxton",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Groin Soreness",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-20T22:13Z",
+   "comment": "Claxton is probable for Monday's game against the Heat due to right groin soreness."
   },
   {
    "team": "CHI",
    "player_id": "4397189",
    "player": "Jalen Smith",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Calf Soreness",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-20T15:26Z",
-   "comment": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Strain",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-20T22:12Z",
+   "comment": "Smith (calf) has been ruled out for Monday's game at Miami."
   },
   {
    "team": "CHI",
@@ -355,6 +366,17 @@
   },
   {
    "team": "HOU",
+   "player_id": "4432639",
+   "player": "Jabari Smith Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-20T22:10Z",
+   "comment": "Smith (ankle) won't return to Sunday's game versus Toronto, Adam Wexler of Sportstalk 790 Houston reports."
+  },
+  {
+   "team": "HOU",
    "player_id": "2991235",
    "player": "Steven Adams",
    "status": "out",
@@ -421,25 +443,14 @@
   },
   {
    "team": "LAC",
-   "player_id": "4432170",
-   "player": "Isaiah Jackson",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Head Bruise",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-20T20:26Z",
-   "comment": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports."
-  },
-  {
-   "team": "LAC",
    "player_id": "5108024",
    "player": "Yanic Konan Niederhauser",
    "status": "out",
    "status_raw": "Out",
    "injury": "Toe",
    "return_date": "2026-12-21",
-   "updated": "2026-12-20T01:43Z",
-   "comment": "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers."
+   "updated": "2026-12-20T20:33Z",
+   "comment": "Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
@@ -449,8 +460,19 @@
    "status_raw": "Day-To-Day",
    "injury": "Head Bruise",
    "return_date": "2026-12-20",
-   "updated": "2026-12-20T01:29Z",
-   "comment": "Ingram (head) is questionable for Sunday's game against the Pacers."
+   "updated": "2026-12-20T20:27Z",
+   "comment": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports."
+  },
+  {
+   "team": "LAC",
+   "player_id": "4432170",
+   "player": "Isaiah Jackson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Head Bruise",
+   "return_date": "2026-12-20",
+   "updated": "2026-12-20T20:26Z",
+   "comment": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
@@ -607,6 +629,17 @@
    "comment": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
   },
   {
+   "team": "MIA",
+   "player_id": "3059319",
+   "player": "Andrew Wiggins",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Back Spasms",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-20T22:18Z",
+   "comment": "Wiggins (back) has been ruled out for Sunday's game against the Kings."
+  },
+  {
    "team": "MIL",
    "player_id": "2991043",
    "player": "Caris LeVert",
@@ -696,6 +729,17 @@
   },
   {
    "team": "NOP",
+   "player_id": "4431675",
+   "player": "Trendon Watford",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-20T22:31Z",
+   "comment": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports."
+  },
+  {
+   "team": "NOP",
    "player_id": "4683634",
    "player": "Bennedict Mathurin",
    "status": "out",
@@ -718,28 +762,6 @@
   },
   {
    "team": "NOP",
-   "player_id": "4576086",
-   "player": "Bryce McGowens",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T22:23Z",
-   "comment": "McGowens (illness) is probable to face the Spurs on Sunday."
-  },
-  {
-   "team": "NOP",
-   "player_id": "4431675",
-   "player": "Trendon Watford",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T22:23Z",
-   "comment": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain."
-  },
-  {
-   "team": "NOP",
    "player_id": "5170947",
    "player": "AJ Johnson",
    "status": "day-to-day",
@@ -748,6 +770,17 @@
    "return_date": "2026-12-20",
    "updated": "2026-12-16T17:28Z",
    "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday."
+  },
+  {
+   "team": "NYK",
+   "player_id": "3934672",
+   "player": "Jalen Brunson",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Wrist Soreness",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-20T22:42Z",
+   "comment": "Brunson provided 28 points (10-22 FG, 2-7 3Pt, 6-10 FT), one rebound and four assists across 37 minutes during Friday's 108-105 loss to Washington."
   },
   {
    "team": "NYK",
@@ -795,6 +828,17 @@
   },
   {
    "team": "OKC",
+   "player_id": "4432823",
+   "player": "Jaylin Williams",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Back Spasms",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-20T22:34Z",
+   "comment": "Williams (back) is listed as questionable for Sunday's game against the Hawks."
+  },
+  {
+   "team": "OKC",
    "player_id": "2991350",
    "player": "Alex Caruso",
    "status": "out",
@@ -803,17 +847,6 @@
    "return_date": "2026-12-22",
    "updated": "2026-12-19T22:54Z",
    "comment": "Caruso (ankle) is out for Sunday's game in Atlanta."
-  },
-  {
-   "team": "OKC",
-   "player_id": "4432823",
-   "player": "Jaylin Williams",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back Spasms",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T22:52Z",
-   "comment": "Williams (back) is listed as questionable for Sunday's game against the Hawks."
   },
   {
    "team": "OKC",
@@ -938,36 +971,36 @@
   },
   {
    "team": "PHI",
+   "player_id": "5099752",
+   "player": "Rayan Rupert",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Personal",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-20T22:18Z",
+   "comment": "Rupert (personal) is listed as doubtful for Monday's game versus Charlotte."
+  },
+  {
+   "team": "PHI",
+   "player_id": "3059318",
+   "player": "Joel Embiid",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-20T22:08Z",
+   "comment": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
+  },
+  {
+   "team": "PHI",
    "player_id": "4870562",
    "player": "Dominick Barlow",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-12-21",
-   "updated": "2026-12-20T17:16Z",
-   "comment": "Barlow (illness) didn't practice Sunday, Adam Aaronson of PhillyVoice.com reports."
-  },
-  {
-   "team": "PHI",
-   "player_id": "3059318",
-   "player": "Joel Embiid",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-20T17:13Z",
-   "comment": "Embiid didn't practice Sunday due to a left ankle injury, Adam Aaronson of PhillyVoice.com reports."
-  },
-  {
-   "team": "PHI",
-   "player_id": "4432446",
-   "player": "Jabari Walker",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-18T04:18Z",
-   "comment": "Walker (illness) is out Thursday against Dallas."
+   "updated": "2026-12-20T22:05Z",
+   "comment": "Barlow (illness) is probable for Monday's game against the Hornets."
   },
   {
    "team": "PHI",
