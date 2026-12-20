@@ -1,5 +1,29 @@
 [
  {
+  "kind": "signed",
+  "team": "TOR",
+  "player": "Tyreke Key",
+  "time": "2026-12-20T15:15:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "ORL",
+  "player": "Goga Bitadze",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Pectoral Ruptured",
+  "time": "2026-12-20T15:15:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHX",
+  "player": "Dillon Brooks",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee Soreness",
+  "time": "2026-12-20T15:15:40-0500"
+ },
+ {
   "kind": "status_change",
   "team": "CHI",
   "player": "Noa Essengue",
@@ -8062,28 +8086,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Lower Leg Bruise",
-  "time": "2026-11-24T18:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "WAS",
-  "player": "Tre Mann",
-  "to": "day-to-day",
-  "injury": "Illness",
-  "time": "2026-11-24T18:45:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "CHA",
-  "player": "Grant Williams",
-  "from": "day-to-day",
-  "time": "2026-11-24T18:45:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "IND",
-  "player": "Johnny Furphy",
-  "from": "out",
   "time": "2026-11-24T18:45:52-0500"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T14:45:35-0500",
+ "generated": "2026-12-20T15:15:40-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -885,12 +885,12 @@
    "team": "ORL",
    "player_id": "4348700",
    "player": "Goga Bitadze",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Shoulder",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-20T15:25Z",
-   "comment": "Bitadze exited Saturday's 99-91 loss to the Hawks with a left shoulder strain and did not return, finishing with four points (2-2 FG), 12 rebounds, one assist and two turnovers in 23 minutes."
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Pectoral Ruptured",
+   "return_date": "2027-10-01",
+   "updated": "2026-12-20T20:01Z",
+   "comment": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
   },
   {
    "team": "ORL",
@@ -997,10 +997,21 @@
    "player": "Luke Kennard",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Back Sprain",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-20T19:26Z",
+   "injury": "",
+   "return_date": null,
+   "updated": "2026-12-20T19:53Z",
    "comment": "Kennard (back) is questionable to play Sunday against the Grizzlies."
+  },
+  {
+   "team": "PHX",
+   "player_id": "3155526",
+   "player": "Dillon Brooks",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Soreness",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-20T19:47Z",
+   "comment": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports."
   },
   {
    "team": "PHX",
@@ -1023,17 +1034,6 @@
    "return_date": "2026-12-21",
    "updated": "2026-12-19T23:55Z",
    "comment": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis."
-  },
-  {
-   "team": "PHX",
-   "player_id": "3155526",
-   "player": "Dillon Brooks",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Soreness",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-19T23:52Z",
-   "comment": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies."
   },
   {
    "team": "PHX",
