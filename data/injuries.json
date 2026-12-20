@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:45:38-0500",
+ "generated": "2026-12-19T19:45:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -102,69 +102,25 @@
   },
   {
    "team": "CHI",
-   "player_id": "4395626",
-   "player": "Tre Jones",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "",
-   "return_date": null,
-   "updated": "2026-12-19T23:26Z",
-   "comment": "Jones (illness) has been upgraded to probable ahead of Saturday's matchup with the Mavericks."
-  },
-  {
-   "team": "CHI",
-   "player_id": "2595516",
-   "player": "Norman Powell",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "",
-   "return_date": null,
-   "updated": "2026-12-19T19:47Z",
-   "comment": "Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks."
-  },
-  {
-   "team": "CHI",
-   "player_id": "4431687",
-   "player": "Patrick Williams",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring Strain",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-19T19:44Z",
-   "comment": "Williams (hamstring) is listed as probable for Saturday's game against the Mavericks."
+   "player_id": "5242496",
+   "player": "Noa Essengue",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Pelvis Bruise",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-19T23:46Z",
+   "comment": "Essengue (pelvic contusion) won't play in Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
   },
   {
    "team": "CHI",
    "player_id": "4397189",
    "player": "Jalen Smith",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Calf Soreness",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-19T19:43Z",
-   "comment": "Smith (calf) is listed as doubtful for Saturday's game versus Dallas."
-  },
-  {
-   "team": "CHI",
-   "player_id": "5242496",
-   "player": "Noa Essengue",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Pelvis Bruise",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-19T19:36Z",
-   "comment": "Essengue is listed as questionable for Saturday's game against the Mavericks due to a left pelvic contusion."
-  },
-  {
-   "team": "CHI",
-   "player_id": "4871145",
-   "player": "Josh Giddey",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Shoulder Soreness",
-   "return_date": "2026-12-19",
-   "updated": "2026-12-19T19:36Z",
-   "comment": "Giddey (shoulder) is listed as probable for Saturday's game in Dallas."
+   "return_date": "2026-12-21",
+   "updated": "2026-12-19T23:44Z",
+   "comment": "Smith (calf) has been ruled out for Saturday's game against the Mavericks, K.C. Johnson of Chicago Sports Network reports."
   },
   {
    "team": "CHI",
@@ -1010,30 +966,8 @@
    "status_raw": "Out",
    "injury": "Back Sprain",
    "return_date": "2026-12-20",
-   "updated": "2026-12-19T23:36Z",
-   "comment": "Kennard (back) won't play in Friday's game against the Bucks, Duane Rankin of The Arizona Republic reports."
-  },
-  {
-   "team": "PHX",
-   "player_id": "4278585",
-   "player": "Collin Gillespie",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T05:00Z",
-   "comment": "Gillespie (ankle) has been ruled out for Friday's game against the Bucks."
-  },
-  {
-   "team": "PHX",
-   "player_id": "3155526",
-   "player": "Dillon Brooks",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-19T02:24Z",
-   "comment": "Brooks (knee) has been ruled out for the remainder of Friday's game against Milwaukee, Duane Rankin of The Arizona Republic reports."
+   "updated": "2026-12-20T00:37Z",
+   "comment": "Kennard (back) is questionable to play Sunday against the Grizzlies."
   },
   {
    "team": "PHX",
@@ -1042,9 +976,31 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Soreness",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-19T23:57Z",
+   "comment": "Peat (ankle) has been ruled out for Sunday's game against the Grizzlies."
+  },
+  {
+   "team": "PHX",
+   "player_id": "4278585",
+   "player": "Collin Gillespie",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-19T23:55Z",
+   "comment": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis."
+  },
+  {
+   "team": "PHX",
+   "player_id": "3155526",
+   "player": "Dillon Brooks",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee Soreness",
    "return_date": "2026-12-20",
-   "updated": "2026-12-17T23:27Z",
-   "comment": "Peat (ankle) has been ruled out for Friday's game against the Bucks."
+   "updated": "2026-12-19T23:52Z",
+   "comment": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies."
   },
   {
    "team": "PHX",
@@ -1111,6 +1067,17 @@
    "return_date": "2027-10-01",
    "updated": "2026-10-21T04:22Z",
    "comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
+  },
+  {
+   "team": "SAS",
+   "player_id": "6440",
+   "player": "Tobias Harris",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-20T00:07Z",
+   "comment": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports."
   },
   {
    "team": "SAS",
