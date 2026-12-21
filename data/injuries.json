@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:45:45-0500",
+ "generated": "2026-12-20T21:45:41-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -225,12 +225,12 @@
    "team": "DEN",
    "player_id": "4698719",
    "player": "Trevon Brazile",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Thumb Sprain",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-20T15:30Z",
-   "comment": "Brazile has been ruled out for Saturday's game against the Lakers due to a right thumb sprain."
+   "return_date": "2026-12-23",
+   "updated": "2026-12-21T01:10Z",
+   "comment": "Brazile (thumb) is out for Monday's game against the Clippers."
   },
   {
    "team": "DET",
@@ -355,17 +355,6 @@
   },
   {
    "team": "IND",
-   "player_id": "5157066",
-   "player": "Johnny Furphy",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-20T01:05Z",
-   "comment": "Furphy (reconditioning) is listed as questionable for Sunday's game against the Clippers."
-  },
-  {
-   "team": "IND",
    "player_id": "4396993",
    "player": "Tyrese Haliburton",
    "status": "out",
@@ -410,28 +399,6 @@
   },
   {
    "team": "LAC",
-   "player_id": "3913176",
-   "player": "Brandon Ingram",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Head Bruise",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-20T20:27Z",
-   "comment": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports."
-  },
-  {
-   "team": "LAC",
-   "player_id": "4432170",
-   "player": "Isaiah Jackson",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Head Bruise",
-   "return_date": "2026-12-20",
-   "updated": "2026-12-20T20:26Z",
-   "comment": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports."
-  },
-  {
-   "team": "LAC",
    "player_id": "3064290",
    "player": "Aaron Gordon",
    "status": "out",
@@ -465,47 +432,25 @@
   },
   {
    "team": "LAL",
-   "player_id": "5060631",
-   "player": "Adou Thiero",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Face",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-20T15:30Z",
-   "comment": "Thiero (face) is out for Saturday's game against the Nuggets."
-  },
-  {
-   "team": "LAL",
    "player_id": "3907498",
    "player": "Matisse Thybulle",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee Bruise",
    "return_date": "2026-12-21",
-   "updated": "2026-12-20T15:29Z",
-   "comment": "Thybulle (knee) has been ruled out for Saturday's game against the Nuggets, Ryan Ward of SI.com reports."
+   "updated": "2026-12-21T01:20Z",
+   "comment": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports."
   },
   {
    "team": "LAL",
-   "player_id": "3945274",
-   "player": "Luka Doncic",
+   "player_id": "5060631",
+   "player": "Adou Thiero",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Calf Bruise",
+   "injury": "Face",
    "return_date": "2026-12-21",
-   "updated": "2026-12-20T15:29Z",
-   "comment": "Doncic has been ruled out for Saturday's game against the Nuggets due to a right calf contusion, Dave McMenamin of ESPN.com reports."
-  },
-  {
-   "team": "LAL",
-   "player_id": "4683774",
-   "player": "Bronny James",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Illness",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-19T20:13Z",
-   "comment": "James (illness) is out for Saturday's game in Denver, Dave McMenamin of ESPN.com reports."
+   "updated": "2026-12-21T01:16Z",
+   "comment": "Thiero (face) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports."
   },
   {
    "team": "MEM",
@@ -1034,6 +979,17 @@
    "return_date": "2027-02-03",
    "updated": "2026-09-11T16:03Z",
    "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "POR",
+   "player_id": "3995",
+   "player": "Jrue Holiday",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Shoulder Soreness",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-21T01:34Z",
+   "comment": "Holiday is questionable for Monday's game against the Nets due to left shoulder soreness."
   },
   {
    "team": "POR",
