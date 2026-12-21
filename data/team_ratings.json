@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T21:45:47-05:00",
+ "generated": "2026-12-20T23:00:43-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -89,7 +89,7 @@
    ]
   },
   "BOS": {
-   "roster": 6.43,
+   "roster": 6.44,
    "market": 3.7,
    "prior": 5.07,
    "rotation": [
@@ -154,7 +154,7 @@
      "rating": -0.1,
      "o": -1.2,
      "d": 1.1,
-     "min": 13.4
+     "min": 13.3
     },
     {
      "player": "Baylor Scheierman",
@@ -714,7 +714,7 @@
      "rating": 0.4,
      "o": 0.8,
      "d": -0.4,
-     "min": 23.4
+     "min": 23.5
     },
     {
      "player": "Javonte Green",
@@ -749,12 +749,12 @@
      "rating": -0.6,
      "o": -1.1,
      "d": 0.5,
-     "min": 6.3
+     "min": 6.2
     }
    ]
   },
   "GSW": {
-   "roster": 0.74,
+   "roster": 0.75,
    "market": -0.37,
    "prior": 0.19,
    "rotation": [
@@ -833,7 +833,7 @@
      "rating": -1.4,
      "o": -2.0,
      "d": 0.7,
-     "min": 1.0
+     "min": 0.9
     }
    ]
   },
@@ -1335,7 +1335,7 @@
    ]
   },
   "MIL": {
-   "roster": -6.95,
+   "roster": -6.96,
    "market": -5.74,
    "prior": -6.35,
    "rotation": [
@@ -1358,14 +1358,14 @@
      "rating": 0.2,
      "o": 0.6,
      "d": -0.3,
-     "min": 27.6
+     "min": 27.3
     },
     {
      "player": "Brayden Burries",
      "rating": -0.1,
      "o": 0.3,
      "d": -0.4,
-     "min": 26.6
+     "min": 26.7
     },
     {
      "player": "Myles Turner",
@@ -1400,7 +1400,7 @@
      "rating": -1.6,
      "o": -0.6,
      "d": -1.0,
-     "min": 15.1
+     "min": 15.2
     },
     {
      "player": "Kyle Kuzma",
@@ -1414,7 +1414,7 @@
      "rating": -1.5,
      "o": -0.8,
      "d": -0.7,
-     "min": 4.9
+     "min": 5.1
     }
    ]
   },
@@ -2198,7 +2198,7 @@
   "TOR": {
    "roster": 3.7,
    "market": 1.67,
-   "prior": 2.68,
+   "prior": 2.69,
    "rotation": [
     {
      "player": "Scottie Barnes",
