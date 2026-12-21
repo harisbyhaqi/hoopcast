@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:45:45-0500",
+ "generated": "2026-12-20T19:45:45-0500",
  "teams": {
   "ATL": [
    {
@@ -1405,12 +1405,6 @@
     "player": "Keaton Wagler",
     "position": "G",
     "jersey": "1"
-   },
-   {
-    "player_id": "4683935",
-    "player": "Blake Wesley",
-    "position": "G",
-    "jersey": "8"
    }
   ],
   "LAL": [

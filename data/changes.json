@@ -1,5 +1,59 @@
 [
  {
+  "kind": "traded",
+  "team": "IND",
+  "player": "Blake Wesley",
+  "from": "LAC",
+  "to": "IND",
+  "time": "2026-12-20T19:45:45-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "GSW",
+  "player": "De'Anthony Melton",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee Soreness",
+  "time": "2026-12-20T19:45:45-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIL",
+  "player": "Tyler Herro",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Back Spasms",
+  "time": "2026-12-20T19:45:45-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "DET",
+  "player": "Javonte Green",
+  "from": "out",
+  "time": "2026-12-20T19:45:45-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "DET",
+  "player": "Paul Reed",
+  "from": "out",
+  "time": "2026-12-20T19:45:45-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Gui Santos",
+  "from": "day-to-day",
+  "time": "2026-12-20T19:45:45-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Stephen Curry",
+  "from": "day-to-day",
+  "time": "2026-12-20T19:45:45-0500"
+ },
+ {
   "kind": "status_change",
   "team": "BOS",
   "player": "Neemias Queta",
@@ -8031,60 +8085,5 @@
   "to": "out",
   "injury": "Hamstring",
   "time": "2026-11-25T18:45:49-0500"
- },
- {
-  "kind": "status_change",
-  "team": "SAC",
-  "player": "Zach LaVine",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee Soreness",
-  "time": "2026-11-25T18:45:49-0500"
- },
- {
-  "kind": "cleared",
-  "team": "CHA",
-  "player": "Sion James",
-  "from": "day-to-day",
-  "time": "2026-11-25T18:45:49-0500"
- },
- {
-  "kind": "cleared",
-  "team": "NYK",
-  "player": "Jalen Brunson",
-  "from": "day-to-day",
-  "time": "2026-11-25T18:45:49-0500"
- },
- {
-  "kind": "cleared",
-  "team": "NYK",
-  "player": "Josh Hart",
-  "from": "day-to-day",
-  "time": "2026-11-25T18:45:49-0500"
- },
- {
-  "kind": "cleared",
-  "team": "NYK",
-  "player": "Karl-Anthony Towns",
-  "from": "day-to-day",
-  "time": "2026-11-25T18:45:49-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CHA",
-  "player": "Ryan Kalkbrenner",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hip Soreness",
-  "time": "2026-11-25T16:45:44-0500"
- },
- {
-  "kind": "status_change",
-  "team": "DET",
-  "player": "Cade Cunningham",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee",
-  "time": "2026-11-25T16:45:44-0500"
  }
 ]
