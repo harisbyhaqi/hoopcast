@@ -1,5 +1,20 @@
 [
  {
+  "kind": "injury_new",
+  "team": "LAC",
+  "player": "Isaiah Jackson",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2026-12-21T02:00:37-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "SAS",
+  "player": "Tobias Harris",
+  "from": "out",
+  "time": "2026-12-21T02:00:37-0500"
+ },
+ {
   "kind": "status_change",
   "team": "IND",
   "player": "Braden Smith",
@@ -8065,21 +8080,5 @@
   "to": "day-to-day",
   "injury": "Ankle",
   "time": "2026-11-25T23:00:53-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BKN",
-  "player": "Moritz Wagner",
-  "to": "out",
-  "injury": "Knee Soreness",
-  "time": "2026-11-25T21:45:51-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "NYK",
-  "player": "Andre Drummond",
-  "to": "day-to-day",
-  "injury": "Head Not Specified",
-  "time": "2026-11-25T21:45:51-0500"
  }
 ]

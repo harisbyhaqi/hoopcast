@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T23:00:38-0500",
+ "generated": "2026-12-21T02:00:37-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -349,7 +349,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Shoulder Strain",
-   "return_date": "2026-12-20",
+   "return_date": "2026-12-21",
    "updated": "2026-12-21T02:55Z",
    "comment": "Smith (shoulder) is listed as out for Sunday's game versus the Clippers."
   },
@@ -385,6 +385,17 @@
    "return_date": "2027-01-02",
    "updated": "2026-10-28T21:41Z",
    "comment": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports."
+  },
+  {
+   "team": "LAC",
+   "player_id": "4432170",
+   "player": "Isaiah Jackson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-21T04:33Z",
+   "comment": "Jackson will not return to Sunday's game against the Pacers due to an illness, Tomer Azarly of ClutchPoints.com reports."
   },
   {
    "team": "LAC",
@@ -690,7 +701,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee Soreness",
-   "return_date": "2026-12-20",
+   "return_date": "2026-12-21",
    "updated": "2026-12-16T17:28Z",
    "comment": "New Orleans recalled Johnson from the G League's Laketown Squadron on Wednesday."
   },
@@ -1045,17 +1056,6 @@
    "return_date": "2027-10-01",
    "updated": "2026-10-21T04:22Z",
    "comment": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
-  },
-  {
-   "team": "SAS",
-   "player_id": "6440",
-   "player": "Tobias Harris",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "",
-   "return_date": null,
-   "updated": "2026-12-20T00:07Z",
-   "comment": "Harris (calf) has been ruled out for Sunday's game against the Pelicans, Carolina Teague reports."
   },
   {
    "team": "SAS",
