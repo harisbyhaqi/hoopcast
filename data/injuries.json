@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T19:15:39-0500",
+ "generated": "2026-12-21T19:45:44-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -179,6 +179,50 @@
   },
   {
    "team": "DAL",
+   "player_id": "4278594",
+   "player": "Naji Marshall",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Shoulder Stinger",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-22T00:38Z",
+   "comment": "Marshall (shoulder) is listed as questionable for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports."
+  },
+  {
+   "team": "DAL",
+   "player_id": "5105806",
+   "player": "Jett Howard",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Sprain",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-22T00:36Z",
+   "comment": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
+  },
+  {
+   "team": "DAL",
+   "player_id": "5279129",
+   "player": "Sergio de Larrea",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Strain",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-22T00:35Z",
+   "comment": "De Larrea (knee) is probable for Tuesday's game against the Warriors."
+  },
+  {
+   "team": "DAL",
+   "player_id": "5148538",
+   "player": "Tarik Biberovic",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Heel Inflammation",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-22T00:35Z",
+   "comment": "Biberovic (heel) is listed as doubtful for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports."
+  },
+  {
+   "team": "DAL",
    "player_id": "6442",
    "player": "Kyrie Irving",
    "status": "out",
@@ -198,39 +242,6 @@
    "return_date": "2026-12-26",
    "updated": "2026-12-21T15:08Z",
    "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages."
-  },
-  {
-   "team": "DAL",
-   "player_id": "5279129",
-   "player": "Sergio de Larrea",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee Strain",
-   "return_date": "2026-12-22",
-   "updated": "2026-12-19T23:24Z",
-   "comment": "De Larrea (knee) won't play Saturday versus the Bulls."
-  },
-  {
-   "team": "DAL",
-   "player_id": "5148538",
-   "player": "Tarik Biberovic",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Heel Inflammation",
-   "return_date": "2026-12-22",
-   "updated": "2026-12-19T19:25Z",
-   "comment": "Biberovic (heel) has been ruled out for Saturday's game against Chicago."
-  },
-  {
-   "team": "DAL",
-   "player_id": "5105806",
-   "player": "Jett Howard",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee Sprain",
-   "return_date": "2026-12-22",
-   "updated": "2026-12-18T23:18Z",
-   "comment": "Howard (knee) has been ruled out for Saturday's game against the Bulls."
   },
   {
    "team": "DAL",
@@ -498,17 +509,6 @@
   },
   {
    "team": "MEM",
-   "player_id": "5041935",
-   "player": "Cameron Boozer",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-21T19:18Z",
-   "comment": "Boozer (ankle) is listed as questionable for Monday's game against New Orleans."
-  },
-  {
-   "team": "MEM",
    "player_id": "5231919",
    "player": "Karim Lopez",
    "status": "out",
@@ -528,17 +528,6 @@
    "return_date": "2026-12-23",
    "updated": "2026-12-21T19:08Z",
    "comment": "Post (ankle) has been ruled out for Monday's game against New Orleans."
-  },
-  {
-   "team": "MEM",
-   "player_id": "4432810",
-   "player": "Isaiah Stewart",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Soreness",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-21T19:06Z",
-   "comment": "Stewart (knee) is questionable for Monday's game against the Pelicans."
   },
   {
    "team": "MEM",
@@ -682,28 +671,6 @@
    "return_date": "2026-12-25",
    "updated": "2026-12-16T17:45Z",
    "comment": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
-  },
-  {
-   "team": "NOP",
-   "player_id": "4431675",
-   "player": "Trendon Watford",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-21T18:25Z",
-   "comment": "Watford (ankle) is listed as questionable for Monday's game against Memphis."
-  },
-  {
-   "team": "NOP",
-   "player_id": "4278104",
-   "player": "Michael Porter Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-21T18:24Z",
-   "comment": "Porter (illness) is questionable for Monday's game against the Grizzlies."
   },
   {
    "team": "NOP",
