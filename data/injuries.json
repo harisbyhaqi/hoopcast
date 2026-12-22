@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:45:47-0500",
+ "generated": "2026-12-21T22:15:47-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -982,25 +982,25 @@
   },
   {
    "team": "POR",
-   "player_id": "4279888",
-   "player": "Ja Morant",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Nose Bruise",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-22T02:28Z",
-   "comment": "Morant is questionable to return to Monday's game in Brooklyn due to a nose contusion."
-  },
-  {
-   "team": "POR",
    "player_id": "4066211",
    "player": "Robert Williams III",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee",
    "return_date": "2026-12-21",
-   "updated": "2026-12-22T01:54Z",
-   "comment": "Williams is questionable to return to Monday's game against the Nets due to a left knee injury."
+   "updated": "2026-12-22T02:29Z",
+   "comment": "Williams (knee) has been ruled out for the remainder of Monday's game against Brooklyn."
+  },
+  {
+   "team": "POR",
+   "player_id": "4279888",
+   "player": "Ja Morant",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Nose Bruise",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-22T02:27Z",
+   "comment": "Morant (nose) won't return to Monday's game versus the Nets."
   },
   {
    "team": "POR",
