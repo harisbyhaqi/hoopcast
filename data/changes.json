@@ -1,5 +1,12 @@
 [
  {
+  "kind": "cleared",
+  "team": "BKN",
+  "player": "Egor Demin",
+  "from": "day-to-day",
+  "time": "2026-12-21T19:15:39-0500"
+ },
+ {
   "kind": "status_change",
   "team": "BOS",
   "player": "Neemias Queta",
@@ -8073,12 +8080,5 @@
   "to": "out",
   "injury": "Hip Soreness",
   "time": "2026-11-27T19:45:43-0500"
- },
- {
-  "kind": "cleared",
-  "team": "IND",
-  "player": "Larry Nance Jr.",
-  "from": "day-to-day",
-  "time": "2026-11-27T19:15:57-0500"
  }
 ]

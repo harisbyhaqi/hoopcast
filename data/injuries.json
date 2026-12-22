@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T18:45:39-0500",
+ "generated": "2026-12-21T19:15:39-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -88,17 +88,6 @@
    "return_date": "2026-12-23",
    "updated": "2026-12-21T21:38Z",
    "comment": "Sharpe (hip) has been ruled out for Monday's game against the Trail Blazers."
-  },
-  {
-   "team": "BKN",
-   "player_id": "5175643",
-   "player": "Egor Demin",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hip Bruise",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-21T18:32Z",
-   "comment": "Demin is listed as probable for Monday's game against Portland due to a right hip contusion."
   },
   {
    "team": "BKN",
@@ -971,6 +960,17 @@
   },
   {
    "team": "PHX",
+   "player_id": "4278585",
+   "player": "Collin Gillespie",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-21T23:51Z",
+   "comment": "Gillespie (ankle) has been ruled out for Monday's game against the Timberwolves."
+  },
+  {
+   "team": "PHX",
    "player_id": "5041953",
    "player": "Koa Peat",
    "status": "out",
@@ -979,17 +979,6 @@
    "return_date": "2026-12-23",
    "updated": "2026-12-21T19:37Z",
    "comment": "Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema."
-  },
-  {
-   "team": "PHX",
-   "player_id": "4278585",
-   "player": "Collin Gillespie",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-21T19:36Z",
-   "comment": "Gillespie (ankle) is listed as doubtful for Monday's game at Minnesota."
   },
   {
    "team": "PHX",
