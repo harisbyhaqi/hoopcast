@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T19:45:44-0500",
+ "generated": "2026-12-21T21:45:47-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -300,14 +300,14 @@
   },
   {
    "team": "GSW",
-   "player_id": "6589",
-   "player": "Draymond Green",
+   "player_id": "3134903",
+   "player": "Gary Payton II",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Abdomen",
+   "injury": "Ankle Sprain",
    "return_date": "2026-12-22",
-   "updated": "2026-12-21T15:26Z",
-   "comment": "Green (abdomen) has been ruled out for Sunday's game against the Bucks."
+   "updated": "2026-12-22T01:28Z",
+   "comment": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain."
   },
   {
    "team": "GSW",
@@ -317,8 +317,30 @@
    "status_raw": "Out",
    "injury": "Knee Soreness",
    "return_date": "2026-12-22",
-   "updated": "2026-12-21T00:20Z",
-   "comment": "Melton (knee) is listed as out for Sunday's game versus Milwaukee."
+   "updated": "2026-12-22T01:25Z",
+   "comment": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports."
+  },
+  {
+   "team": "GSW",
+   "player_id": "3213",
+   "player": "Al Horford",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Back",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-22T01:23Z",
+   "comment": "Horford (back) is questionable for Tuesday's game against the Mavericks."
+  },
+  {
+   "team": "GSW",
+   "player_id": "6589",
+   "player": "Draymond Green",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Abdomen",
+   "return_date": "2026-12-22",
+   "updated": "2026-12-22T01:23Z",
+   "comment": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports."
   },
   {
    "team": "GSW",
@@ -377,25 +399,14 @@
   },
   {
    "team": "IND",
-   "player_id": "5157066",
-   "player": "Johnny Furphy",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-21T21:11Z",
-   "comment": "Furphy (left knee injury management) is listed as questionable for Monday's game against the Lakers."
-  },
-  {
-   "team": "IND",
    "player_id": "2530530",
    "player": "T.J. McConnell",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Hamstring",
-   "return_date": "2026-12-21",
-   "updated": "2026-12-21T21:06Z",
-   "comment": "McConnell (hamstring) is questionable for Monday's game against the Lakers."
+   "return_date": "2026-12-23",
+   "updated": "2026-12-22T02:18Z",
+   "comment": "McConnell (hamstring) is out for Monday's meeting with the Lakers."
   },
   {
    "team": "IND",
@@ -497,15 +508,15 @@
    "comment": "Thiero (face) has been ruled out for Monday's game against the Pacers."
   },
   {
-   "team": "LAL",
-   "player_id": "3907498",
-   "player": "Matisse Thybulle",
+   "team": "MEM",
+   "player_id": "5112087",
+   "player": "Jaylen Wells",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Knee Bruise",
+   "injury": "Neck",
    "return_date": "2026-12-21",
-   "updated": "2026-12-21T01:20Z",
-   "comment": "Thybulle (knee) is questionable for Monday's game against the Pacers, Thuc Nhi Nguyen of the Los Angeles Times reports."
+   "updated": "2026-12-22T02:33Z",
+   "comment": "Wells is doubtful to return to Monday's game in New Orleans due to a neck injury."
   },
   {
    "team": "MEM",
@@ -968,6 +979,28 @@
    "return_date": "2027-02-03",
    "updated": "2026-09-11T16:03Z",
    "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "POR",
+   "player_id": "4279888",
+   "player": "Ja Morant",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Nose Bruise",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-22T02:28Z",
+   "comment": "Morant is questionable to return to Monday's game in Brooklyn due to a nose contusion."
+  },
+  {
+   "team": "POR",
+   "player_id": "4066211",
+   "player": "Robert Williams III",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee",
+   "return_date": "2026-12-21",
+   "updated": "2026-12-22T01:54Z",
+   "comment": "Williams is questionable to return to Monday's game against the Nets due to a left knee injury."
   },
   {
    "team": "POR",
