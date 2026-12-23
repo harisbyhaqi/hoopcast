@@ -1,5 +1,224 @@
 [
  {
+  "kind": "injury_new",
+  "team": "BOS",
+  "player": "Amari Williams",
+  "to": "out",
+  "injury": "Teeth Surgery",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "CHI",
+  "player": "Patrick Williams",
+  "to": "out",
+  "injury": "Hamstring Soreness",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "CHI",
+  "player": "Noa Essengue",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Hip Bruise",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "CLE",
+  "player": "Jaylon Tyson",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "DAL",
+  "player": "Tobi Lawal",
+  "to": "out",
+  "injury": "Ankle",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "DAL",
+  "player": "Naji Marshall",
+  "to": "day-to-day",
+  "injury": "Shoulder",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "GSW",
+  "player": "Charles Bassey",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "GSW",
+  "player": "Stephen Curry",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Elbow",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "IND",
+  "player": "Kelly Oubre Jr.",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIN",
+  "player": "Terrence Shannon Jr.",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Wrist Bruise",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "NOP",
+  "player": "Zion Williamson",
+  "to": "out",
+  "injury": "Personal",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "ORL",
+  "player": "Jase Richardson",
+  "to": "out",
+  "injury": "Concussion",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "PHX",
+  "player": "Miles Bridges",
+  "to": "day-to-day",
+  "injury": "Foot",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "POR",
+  "player": "Ja Morant",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Nose Bruise",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "SAC",
+  "player": "Leaky Black",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle Soreness",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "TOR",
+  "player": "Jamison Battle",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "WAS",
+  "player": "Anthony Davis",
+  "to": "out",
+  "injury": "Back Soreness",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "BOS",
+  "player": "Neemias Queta",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "BKN",
+  "player": "Day'Ron Sharpe",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "CLE",
+  "player": "Peyton Watson",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Al Horford",
+  "from": "out",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "HOU",
+  "player": "Marcus Smart",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "HOU",
+  "player": "Tari Eason",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NYK",
+  "player": "Jalen Brunson",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "PHI",
+  "player": "Rayan Rupert",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "POR",
+  "player": "Robert Williams III",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "SAC",
+  "player": "Domantas Sabonis",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "SAC",
+  "player": "Daeqwon Plowden",
+  "from": "day-to-day",
+  "time": "2026-12-23T18:45:40-0500"
+ },
+ {
   "kind": "status_change",
   "team": "DEN",
   "player": "Trevon Brazile",
@@ -7843,234 +8062,5 @@
   "player": "Miles McBride",
   "from": "out",
   "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "cleared",
-  "team": "NYK",
-  "player": "OG Anunoby",
-  "from": "out",
-  "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "cleared",
-  "team": "POR",
-  "player": "Ja Morant",
-  "from": "out",
-  "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "cleared",
-  "team": "TOR",
-  "player": "Immanuel Quickley",
-  "from": "day-to-day",
-  "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "cleared",
-  "team": "TOR",
-  "player": "Collin Murray-Boyles",
-  "from": "day-to-day",
-  "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "cleared",
-  "team": "TOR",
-  "player": "Ja'Kobe Walter",
-  "from": "day-to-day",
-  "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "cleared",
-  "team": "UTA",
-  "player": "Mo Bamba",
-  "from": "day-to-day",
-  "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIA",
-  "player": "Giannis Antetokounmpo",
-  "to": "day-to-day",
-  "injury": "Achilles",
-  "time": "2026-11-29T15:45:52-0500"
- },
- {
-  "kind": "released",
-  "team": "NYK",
-  "player": "Mohamed Diawara",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "BKN",
-  "player": "Moritz Wagner",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee Soreness",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "DAL",
-  "player": "Kyrie Irving",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee Not Specified",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MEM",
-  "player": "Zach Edey",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Ankle Soreness",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIN",
-  "player": "Rocco Zikarsky",
-  "to": "day-to-day",
-  "injury": "Ankle Sprain",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "ORL",
-  "player": "Kevin Porter Jr.",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Not Injury Related",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "SAC",
-  "player": "Zach LaVine",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee Soreness",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "CHA",
-  "player": "Michael Ajayi",
-  "from": "day-to-day",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MEM",
-  "player": "Isaiah Stewart",
-  "from": "day-to-day",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "cleared",
-  "team": "SAS",
-  "player": "Keldon Johnson",
-  "from": "day-to-day",
-  "time": "2026-11-29T15:15:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CHI",
-  "player": "Josh Giddey",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Ankle Soreness",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "HOU",
-  "player": "Steven Adams",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "IND",
-  "player": "Quenton Jackson",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Personal",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIL",
-  "player": "Kyle Kuzma",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Foot Soreness",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIL",
-  "player": "Jaime Jaquez Jr.",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Ankle",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIL",
-  "player": "Kasparas Jakucionis",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Ankle",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIL",
-  "player": "Tyler Herro",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Foot Soreness",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "PHI",
-  "player": "Dean Wade",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Hamstring",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "PHI",
-  "player": "LeBron James",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Back",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "PHI",
-  "player": "Joel Embiid",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Foot Plantar Fasciitis",
-  "time": "2026-11-29T02:00:50-0500"
- },
- {
-  "kind": "status_change",
-  "team": "PHI",
-  "player": "Jaylen Brown",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Hamstring",
-  "time": "2026-11-29T02:00:50-0500"
  }
 ]
