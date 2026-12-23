@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:00:40-05:00",
+ "generated": "2026-12-23T02:00:39-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -567,7 +567,7 @@
      "rating": -1.1,
      "o": -0.5,
      "d": -0.6,
-     "min": 19.9
+     "min": 20.0
     },
     {
      "player": "Moussa Cisse",
@@ -600,7 +600,7 @@
    ]
   },
   "DEN": {
-   "roster": 3.5,
+   "roster": 3.49,
    "market": 2.96,
    "prior": 3.23,
    "rotation": [
@@ -812,7 +812,7 @@
      "rating": 0.9,
      "o": 0.5,
      "d": 0.4,
-     "min": 22.2
+     "min": 22.3
     },
     {
      "player": "De'Anthony Melton",
@@ -833,7 +833,7 @@
      "rating": 0.2,
      "o": -0.5,
      "d": 0.7,
-     "min": 11.6
+     "min": 11.5
     }
    ]
   },
@@ -999,7 +999,7 @@
    ]
   },
   "LAC": {
-   "roster": -4.6,
+   "roster": -4.61,
    "market": -5.37,
    "prior": -4.99,
    "rotation": [
