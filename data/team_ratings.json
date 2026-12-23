@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:15:41-05:00",
+ "generated": "2026-12-22T23:00:40-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -742,7 +742,7 @@
      "rating": -0.4,
      "o": -1.5,
      "d": 1.1,
-     "min": 16.9
+     "min": 16.8
     },
     {
      "player": "Kevin Huerter",
@@ -1496,7 +1496,7 @@
    ]
   },
   "NOP": {
-   "roster": -4.34,
+   "roster": -4.35,
    "market": -5.19,
    "prior": -4.77,
    "rotation": [
@@ -1650,7 +1650,7 @@
    ]
   },
   "OKC": {
-   "roster": 7.38,
+   "roster": 7.39,
    "market": 7.22,
    "prior": 7.3,
    "rotation": [
@@ -1722,7 +1722,7 @@
      "rating": -0.2,
      "o": 0.7,
      "d": -0.9,
-     "min": 12.2
+     "min": 12.1
     }
    ]
   },
