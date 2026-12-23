@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T18:45:38-0500",
+ "generated": "2026-12-22T19:45:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -278,17 +278,6 @@
   },
   {
    "team": "DET",
-   "player_id": "3908845",
-   "player": "John Collins",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring",
-   "return_date": "2026-12-22",
-   "updated": "2026-12-22T18:48Z",
-   "comment": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder."
-  },
-  {
-   "team": "DET",
    "player_id": "4433621",
    "player": "Jalen Duren",
    "status": "out",
@@ -454,25 +443,47 @@
   },
   {
    "team": "IND",
-   "player_id": "5105854",
-   "player": "Braden Smith",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-22T15:55Z",
-   "comment": "Smith (illness) has been ruled out for Monday's game against the Lakers."
-  },
-  {
-   "team": "IND",
    "player_id": "2530530",
    "player": "T.J. McConnell",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Hamstring",
    "return_date": "2026-12-23",
-   "updated": "2026-12-22T15:55Z",
-   "comment": "McConnell (hamstring) is out for Monday's meeting with the Lakers."
+   "updated": "2026-12-23T00:13Z",
+   "comment": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix."
+  },
+  {
+   "team": "IND",
+   "player_id": "5157066",
+   "player": "Johnny Furphy",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-23T00:10Z",
+   "comment": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns."
+  },
+  {
+   "team": "IND",
+   "player_id": "5105854",
+   "player": "Braden Smith",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-23T00:05Z",
+   "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
+  },
+  {
+   "team": "IND",
+   "player_id": "4017837",
+   "player": "Ivica Zubac",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Soreness",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-23T00:03Z",
+   "comment": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
   },
   {
    "team": "IND",
@@ -1028,12 +1039,23 @@
    "team": "PHX",
    "player_id": "3155526",
    "player": "Dillon Brooks",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Knee Strain",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-22T15:54Z",
-   "comment": "Brooks (knee) has been ruled out for Monday's game at Minnesota."
+   "return_date": "2026-12-26",
+   "updated": "2026-12-23T00:20Z",
+   "comment": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers."
+  },
+  {
+   "team": "PHX",
+   "player_id": "5041953",
+   "player": "Koa Peat",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-23T00:20Z",
+   "comment": "Peat (ankle) has been ruled out for Wednesday's game against Pacers."
   },
   {
    "team": "PHX",
@@ -1043,19 +1065,8 @@
    "status_raw": "Out",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-23",
-   "updated": "2026-12-21T23:51Z",
-   "comment": "Gillespie (ankle) has been ruled out for Monday's game against the Timberwolves."
-  },
-  {
-   "team": "PHX",
-   "player_id": "5041953",
-   "player": "Koa Peat",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Soreness",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-21T19:37Z",
-   "comment": "Peat (ankle) has been ruled out for Monday's game against Minnesota due to left ankle bone edema."
+   "updated": "2026-12-23T00:19Z",
+   "comment": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers."
   },
   {
    "team": "PHX",

@@ -1,5 +1,37 @@
 [
  {
+  "kind": "injury_new",
+  "team": "IND",
+  "player": "Johnny Furphy",
+  "to": "day-to-day",
+  "injury": "Knee",
+  "time": "2026-12-22T19:45:38-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "IND",
+  "player": "Ivica Zubac",
+  "to": "day-to-day",
+  "injury": "Ankle Soreness",
+  "time": "2026-12-22T19:45:38-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHX",
+  "player": "Dillon Brooks",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee Strain",
+  "time": "2026-12-22T19:45:38-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "DET",
+  "player": "John Collins",
+  "from": "day-to-day",
+  "time": "2026-12-22T19:45:38-0500"
+ },
+ {
   "kind": "status_change",
   "team": "BKN",
   "player": "Day'Ron Sharpe",
@@ -8049,39 +8081,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Ankle Soreness",
-  "time": "2026-11-28T19:45:58-0500"
- },
- {
-  "kind": "status_change",
-  "team": "DET",
-  "player": "Cade Cunningham",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee",
-  "time": "2026-11-28T19:45:58-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MEM",
-  "player": "Zach Edey",
-  "to": "day-to-day",
-  "injury": "Ankle Soreness",
-  "time": "2026-11-28T19:45:58-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "NYK",
-  "player": "Josh Hart",
-  "to": "day-to-day",
-  "injury": "Calf",
-  "time": "2026-11-28T19:45:58-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAS",
-  "player": "Keldon Johnson",
-  "to": "day-to-day",
-  "injury": "Knee Soreness",
   "time": "2026-11-28T19:45:58-0500"
  }
 ]
