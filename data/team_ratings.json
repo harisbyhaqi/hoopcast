@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T22:15:46-05:00",
+ "generated": "2026-12-23T23:00:40-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -89,9 +89,9 @@
    ]
   },
   "BOS": {
-   "roster": 6.5,
+   "roster": 6.51,
    "market": 3.7,
-   "prior": 5.1,
+   "prior": 5.11,
    "rotation": [
     {
      "player": "Jayson Tatum",
@@ -168,7 +168,7 @@
      "rating": -0.2,
      "o": -1.4,
      "d": 1.2,
-     "min": 4.4
+     "min": 4.3
     }
    ]
   },
@@ -665,7 +665,7 @@
   "DET": {
    "roster": 2.67,
    "market": 2.96,
-   "prior": 2.82,
+   "prior": 2.81,
    "rotation": [
     {
      "player": "Cade Cunningham",
@@ -1160,9 +1160,9 @@
    ]
   },
   "MEM": {
-   "roster": -0.89,
+   "roster": -0.9,
    "market": -4.63,
-   "prior": -2.76,
+   "prior": -2.77,
    "rotation": [
     {
      "player": "Cedric Coward",
@@ -1190,7 +1190,7 @@
      "rating": 0.4,
      "o": 0.1,
      "d": 0.2,
-     "min": 25.1
+     "min": 24.8
     },
     {
      "player": "Cam Spencer",
@@ -1204,7 +1204,7 @@
      "rating": 1.1,
      "o": -0.9,
      "d": 1.9,
-     "min": 24.4
+     "min": 24.5
     },
     {
      "player": "Javon Small",
@@ -1239,7 +1239,7 @@
      "rating": -0.6,
      "o": -0.7,
      "d": 0.1,
-     "min": 10.0
+     "min": 10.3
     }
    ]
   },
@@ -1328,7 +1328,7 @@
    ]
   },
   "MIL": {
-   "roster": -7.14,
+   "roster": -7.13,
    "market": -5.74,
    "prior": -6.44,
    "rotation": [
@@ -1344,7 +1344,7 @@
      "rating": 0.5,
      "o": 0.5,
      "d": -0.0,
-     "min": 29.3
+     "min": 29.4
     },
     {
      "player": "Myles Turner",
@@ -1372,7 +1372,7 @@
      "rating": -0.4,
      "o": -0.0,
      "d": -0.3,
-     "min": 24.3
+     "min": 24.5
     },
     {
      "player": "Jaime Jaquez Jr.",
@@ -1393,7 +1393,7 @@
      "rating": -1.1,
      "o": -0.5,
      "d": -0.6,
-     "min": 15.7
+     "min": 15.8
     },
     {
      "player": "Kyle Kuzma",
@@ -1407,14 +1407,14 @@
      "rating": -1.6,
      "o": -0.5,
      "d": -1.1,
-     "min": 4.7
+     "min": 4.3
     }
    ]
   },
   "MIN": {
-   "roster": 5.78,
+   "roster": 5.79,
    "market": 2.59,
-   "prior": 4.18,
+   "prior": 4.19,
    "rotation": [
     {
      "player": "Anthony Edwards",
@@ -1428,7 +1428,7 @@
      "rating": 2.7,
      "o": -1.5,
      "d": 4.2,
-     "min": 31.6
+     "min": 31.7
     },
     {
      "player": "LaMelo Ball",
@@ -1484,12 +1484,12 @@
      "rating": -0.6,
      "o": -0.7,
      "d": 0.0,
-     "min": 9.5
+     "min": 9.4
     }
    ]
   },
   "NOP": {
-   "roster": -4.33,
+   "roster": -4.34,
    "market": -5.19,
    "prior": -4.76,
    "rotation": [
@@ -1540,7 +1540,7 @@
      "rating": -0.4,
      "o": -0.3,
      "d": -0.0,
-     "min": 21.5
+     "min": 21.6
     },
     {
      "player": "Karlo Matkovic",
@@ -1662,17 +1662,17 @@
      "min": 30.9
     },
     {
-     "player": "Jalen Williams",
-     "rating": 1.6,
-     "o": 1.1,
-     "d": 0.5,
-     "min": 27.5
-    },
-    {
      "player": "Isaiah Hartenstein",
      "rating": 2.0,
      "o": -0.6,
      "d": 2.6,
+     "min": 27.5
+    },
+    {
+     "player": "Jalen Williams",
+     "rating": 1.6,
+     "o": 1.1,
+     "d": 0.5,
      "min": 27.5
     },
     {
@@ -1708,14 +1708,14 @@
      "rating": 0.0,
      "o": 0.7,
      "d": -0.7,
-     "min": 16.2
+     "min": 16.3
     },
     {
      "player": "Jared McCain",
      "rating": -0.1,
      "o": 1.0,
      "d": -1.1,
-     "min": 12.8
+     "min": 12.7
     }
    ]
   },
@@ -1874,7 +1874,7 @@
    ]
   },
   "PHX": {
-   "roster": -2.55,
+   "roster": -2.56,
    "market": -0.19,
    "prior": -1.37,
    "rotation": [
@@ -1951,7 +1951,7 @@
    ]
   },
   "POR": {
-   "roster": 1.88,
+   "roster": 1.89,
    "market": 0.56,
    "prior": 1.22,
    "rotation": [
@@ -1960,7 +1960,7 @@
      "rating": 2.9,
      "o": 3.2,
      "d": -0.3,
-     "min": 32.8
+     "min": 32.9
     },
     {
      "player": "Damian Lillard",
@@ -1995,7 +1995,7 @@
      "rating": 0.7,
      "o": -0.0,
      "d": 0.7,
-     "min": 25.6
+     "min": 25.7
     },
     {
      "player": "Robert Williams III",
@@ -2023,7 +2023,7 @@
      "rating": -1.0,
      "o": -0.8,
      "d": -0.2,
-     "min": 1.3
+     "min": 1.2
     }
    ]
   },
@@ -2205,7 +2205,7 @@
      "rating": 0.9,
      "o": 1.3,
      "d": -0.4,
-     "min": 29.9
+     "min": 29.8
     },
     {
      "player": "Jakob Poeltl",
@@ -2254,7 +2254,7 @@
      "rating": -0.5,
      "o": -0.6,
      "d": 0.1,
-     "min": 8.2
+     "min": 8.3
     }
    ]
   },
