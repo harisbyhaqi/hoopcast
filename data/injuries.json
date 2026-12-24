@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:45:51-0500",
+ "generated": "2026-12-23T20:45:41-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -69,6 +69,17 @@
   },
   {
    "team": "BOS",
+   "player_id": "3078576",
+   "player": "Derrick White",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Eye",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-24T01:37Z",
+   "comment": "White closed Sunday's 118-115 victory over the Pistons with 16 points (6-16 FG, 3-9 3Pt, 1-1 FT), five rebounds, seven assists and one block over 35 minutes."
+  },
+  {
+   "team": "BOS",
    "player_id": "4702745",
    "player": "Amari Williams",
    "status": "out",
@@ -91,14 +102,25 @@
   },
   {
    "team": "CHA",
+   "player_id": "4395651",
+   "player": "Coby White",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Groin",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-24T01:36Z",
+   "comment": "White won't return to Wednesday's game against the Magic due to a left groin injury."
+  },
+  {
+   "team": "CHA",
    "player_id": "3135045",
    "player": "Grayson Allen",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Undisclosed",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-24T00:21Z",
-   "comment": "Allen (undisclosed) exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede of the Orlando Sentinel reports."
+   "injury": "Knee",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-24T01:31Z",
+   "comment": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast."
   },
   {
    "team": "CHA",
@@ -399,58 +421,14 @@
   },
   {
    "team": "IND",
-   "player_id": "3133603",
-   "player": "Kelly Oubre Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T19:18Z",
-   "comment": "Oubre (illness) is questionable for Wednesday's game against the Suns."
-  },
-  {
-   "team": "IND",
-   "player_id": "2530530",
-   "player": "T.J. McConnell",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T00:13Z",
-   "comment": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix."
-  },
-  {
-   "team": "IND",
-   "player_id": "5157066",
-   "player": "Johnny Furphy",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T00:10Z",
-   "comment": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns."
-  },
-  {
-   "team": "IND",
    "player_id": "5105854",
    "player": "Braden Smith",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T00:05Z",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-24T01:04Z",
    "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-  },
-  {
-   "team": "IND",
-   "player_id": "4017837",
-   "player": "Ivica Zubac",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Soreness",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T00:03Z",
-   "comment": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
   },
   {
    "team": "IND",
@@ -528,17 +506,6 @@
    "return_date": "2027-03-02",
    "updated": "2026-08-26T20:04Z",
    "comment": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic."
-  },
-  {
-   "team": "LAL",
-   "player_id": "5060631",
-   "player": "Adou Thiero",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Face Bruise",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T01:06Z",
-   "comment": "Thiero (face) is questionable for Wednesday's game versus the Nuggets."
   },
   {
    "team": "MEM",
@@ -1004,17 +971,6 @@
   },
   {
    "team": "PHX",
-   "player_id": "4066383",
-   "player": "Miles Bridges",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Foot",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T17:16Z",
-   "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana."
-  },
-  {
-   "team": "PHX",
    "player_id": "4701232",
    "player": "Mark Williams",
    "status": "out",
@@ -1070,6 +1026,17 @@
   },
   {
    "team": "SAC",
+   "player_id": "4594327",
+   "player": "Keegan Murray",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle",
+   "return_date": "2026-12-31",
+   "updated": "2026-12-24T01:01Z",
+   "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
+  },
+  {
+   "team": "SAC",
    "player_id": "4395650",
    "player": "Leaky Black",
    "status": "out",
@@ -1078,17 +1045,6 @@
    "return_date": "2026-12-27",
    "updated": "2026-12-23T21:22Z",
    "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas."
-  },
-  {
-   "team": "SAC",
-   "player_id": "4594327",
-   "player": "Keegan Murray",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-23T01:21Z",
-   "comment": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks."
   },
   {
    "team": "SAC",
