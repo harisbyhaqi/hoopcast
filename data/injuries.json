@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:45:40-0500",
+ "generated": "2026-12-23T19:15:39-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -186,7 +186,7 @@
    "injury": "Ankle",
    "return_date": "2026-12-26",
    "updated": "2026-12-23T23:36Z",
-   "comment": "Lawal (ankle) is off the injury report for Saturday's game against the Bulls."
+   "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
   },
   {
    "team": "DAL",
@@ -619,6 +619,17 @@
   },
   {
    "team": "MIL",
+   "player_id": "5164559",
+   "player": "Nate Ament",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Back",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-24T00:00Z",
+   "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
+  },
+  {
+   "team": "MIL",
    "player_id": "4395725",
    "player": "Tyler Herro",
    "status": "out",
@@ -652,17 +663,6 @@
   },
   {
    "team": "MIL",
-   "player_id": "5164559",
-   "player": "Nate Ament",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-22T22:48Z",
-   "comment": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm."
-  },
-  {
-   "team": "MIL",
    "player_id": "3133628",
    "player": "Myles Turner",
    "status": "out",
@@ -682,17 +682,6 @@
    "return_date": "2026-12-25",
    "updated": "2026-12-23T17:14Z",
    "comment": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
-  },
-  {
-   "team": "MIN",
-   "player_id": "4592492",
-   "player": "Bones Hyland",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-22T22:59Z",
-   "comment": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee."
   },
   {
    "team": "MIN",
@@ -1169,6 +1158,17 @@
   },
   {
    "team": "TOR",
+   "player_id": "4431893",
+   "player": "Jamison Battle",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-23T23:40Z",
+   "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
+  },
+  {
+   "team": "TOR",
    "player_id": "3134908",
    "player": "Jakob Poeltl",
    "status": "out",
@@ -1176,18 +1176,7 @@
    "injury": "Oblique Strain",
    "return_date": "2026-12-26",
    "updated": "2026-12-23T23:39Z",
-   "comment": "Poeltl (oblique) is questionable for Wednesday's game versus the Grizzlies, per Vivek Jacob of the Raptors' official site."
-  },
-  {
-   "team": "TOR",
-   "player_id": "4431893",
-   "player": "Jamison Battle",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T18:57Z",
-   "comment": "Battle (ankle) is questionable to play Wednesday against the Grizzlies, Vivek Jacob of the Raptors' official site reports."
+   "comment": "Poeltl (oblique) has been ruled out for Wednesday's game at Memphis, Vivek Jacob of the Raptors' official site reports."
   },
   {
    "team": "TOR",
