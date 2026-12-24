@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:15:39-0500",
+ "generated": "2026-12-23T19:45:51-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -88,6 +88,17 @@
    "return_date": "2027-01-27",
    "updated": "2026-11-23T15:22Z",
    "comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
+  },
+  {
+   "team": "CHA",
+   "player_id": "3135045",
+   "player": "Grayson Allen",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Undisclosed",
+   "return_date": "2026-12-23",
+   "updated": "2026-12-24T00:21Z",
+   "comment": "Allen (undisclosed) exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede of the Orlando Sentinel reports."
   },
   {
    "team": "CHA",
@@ -531,17 +542,6 @@
   },
   {
    "team": "MEM",
-   "player_id": "5112087",
-   "player": "Jaylen Wells",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Neck Soreness",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T19:04Z",
-   "comment": "Wells (neck) is now questionable for Wednesday's game against Toronto."
-  },
-  {
-   "team": "MEM",
    "player_id": "4593016",
    "player": "Quinten Post",
    "status": "out",
@@ -550,17 +550,6 @@
    "return_date": "2026-12-26",
    "updated": "2026-12-22T23:08Z",
    "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
-  },
-  {
-   "team": "MEM",
-   "player_id": "4903027",
-   "player": "Cedric Coward",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Neck",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-22T23:08Z",
-   "comment": "Coward (neck) is questionable for Wednesday's game against the Raptors."
   },
   {
    "team": "MEM",
@@ -982,25 +971,14 @@
   },
   {
    "team": "PHX",
-   "player_id": "4066383",
-   "player": "Miles Bridges",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Foot",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T17:16Z",
-   "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana."
-  },
-  {
-   "team": "PHX",
    "player_id": "3155526",
    "player": "Dillon Brooks",
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Strain",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-23T00:20Z",
-   "comment": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers."
+   "return_date": "2026-12-30",
+   "updated": "2026-12-24T00:34Z",
+   "comment": "Brooks remains week-to-week in his recovery from a left knee strain, Hayden Cilley of ClutchPoints.com reports."
   },
   {
    "team": "PHX",
@@ -1009,9 +987,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-23T00:20Z",
-   "comment": "Peat (ankle) has been ruled out for Wednesday's game against Pacers."
+   "return_date": "2026-12-30",
+   "updated": "2026-12-24T00:29Z",
+   "comment": "Peat (ankle) remains week-to-week in his recover from a left ankle boney edema, Hayden Cilley of ClutchPoints.com reports."
   },
   {
    "team": "PHX",
@@ -1020,9 +998,20 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-24T00:23Z",
+   "comment": "Gillespie (ankle) won't suit up for Wednesday's game versus the Pacers, Dustin Dopirak of The Indianapolis Star reports."
+  },
+  {
+   "team": "PHX",
+   "player_id": "4066383",
+   "player": "Miles Bridges",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Foot",
    "return_date": "2026-12-23",
-   "updated": "2026-12-23T00:19Z",
-   "comment": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers."
+   "updated": "2026-12-23T17:16Z",
+   "comment": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana."
   },
   {
    "team": "PHX",

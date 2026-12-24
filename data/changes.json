@@ -1,5 +1,27 @@
 [
  {
+  "kind": "injury_new",
+  "team": "CHA",
+  "player": "Grayson Allen",
+  "to": "day-to-day",
+  "injury": "Undisclosed",
+  "time": "2026-12-23T19:45:51-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MEM",
+  "player": "Jaylen Wells",
+  "from": "day-to-day",
+  "time": "2026-12-23T19:45:51-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MEM",
+  "player": "Cedric Coward",
+  "from": "day-to-day",
+  "time": "2026-12-23T19:45:51-0500"
+ },
+ {
   "kind": "status_change",
   "team": "MIL",
   "player": "Nate Ament",
@@ -8039,32 +8061,6 @@
   "player": "Zion Williamson",
   "to": "day-to-day",
   "injury": "Thigh",
-  "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "status_change",
-  "team": "NYK",
-  "player": "Josh Hart",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Calf",
-  "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "POR",
-  "player": "Robert Williams III",
-  "to": "day-to-day",
-  "injury": "Illness",
-  "time": "2026-11-29T16:45:44-0500"
- },
- {
-  "kind": "status_change",
-  "team": "UTA",
-  "player": "Svi Mykhailiuk",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Calf Strain",
   "time": "2026-11-29T16:45:44-0500"
  }
 ]
