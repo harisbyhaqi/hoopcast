@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:45:36-0500",
+ "generated": "2026-12-23T22:15:42-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -201,6 +201,28 @@
   },
   {
    "team": "DAL",
+   "player_id": "5148538",
+   "player": "Tarik Biberovic",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Heel Inflammation",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-24T02:50Z",
+   "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
+  },
+  {
+   "team": "DAL",
+   "player_id": "4278594",
+   "player": "Naji Marshall",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Shoulder Stinger",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-24T02:48Z",
+   "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
+  },
+  {
+   "team": "DAL",
    "player_id": "5106040",
    "player": "Tobi Lawal",
    "status": "out",
@@ -212,17 +234,6 @@
   },
   {
    "team": "DAL",
-   "player_id": "5148538",
-   "player": "Tarik Biberovic",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Heel Inflammation",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T21:08Z",
-   "comment": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings."
-  },
-  {
-   "team": "DAL",
    "player_id": "5105806",
    "player": "Jett Howard",
    "status": "out",
@@ -231,17 +242,6 @@
    "return_date": "2026-12-29",
    "updated": "2026-12-23T21:07Z",
    "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
-  },
-  {
-   "team": "DAL",
-   "player_id": "4278594",
-   "player": "Naji Marshall",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Shoulder",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T20:56Z",
-   "comment": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings."
   },
   {
    "team": "DAL",
@@ -322,17 +322,6 @@
   },
   {
    "team": "GSW",
-   "player_id": "4397886",
-   "player": "Charles Bassey",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T21:03Z",
-   "comment": "Bassey (illness) is probable for Wednesday's game against the Clippers."
-  },
-  {
-   "team": "GSW",
    "player_id": "4066436",
    "player": "De'Anthony Melton",
    "status": "out",
@@ -341,28 +330,6 @@
    "return_date": "2026-12-25",
    "updated": "2026-12-23T20:54Z",
    "comment": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
-  },
-  {
-   "team": "GSW",
-   "player_id": "6589",
-   "player": "Draymond Green",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Abdomen",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T20:52Z",
-   "comment": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers"
-  },
-  {
-   "team": "GSW",
-   "player_id": "3975",
-   "player": "Stephen Curry",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Elbow",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-23T20:50Z",
-   "comment": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers."
   },
   {
    "team": "GSW",
