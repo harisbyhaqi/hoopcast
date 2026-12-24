@@ -1,5 +1,12 @@
 [
  {
+  "kind": "cleared",
+  "team": "BOS",
+  "player": "Derrick White",
+  "from": "day-to-day",
+  "time": "2026-12-23T21:45:36-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "BOS",
   "player": "Derrick White",
@@ -8046,15 +8053,6 @@
   "kind": "signed",
   "team": "NYK",
   "player": "Mohamed Diawara",
-  "time": "2026-11-29T17:45:56-0500"
- },
- {
-  "kind": "status_change",
-  "team": "BKN",
-  "player": "Moritz Wagner",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee Soreness",
   "time": "2026-11-29T17:45:56-0500"
  }
 ]

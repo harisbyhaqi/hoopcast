@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:45:41-0500",
+ "generated": "2026-12-23T21:45:36-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -69,17 +69,6 @@
   },
   {
    "team": "BOS",
-   "player_id": "3078576",
-   "player": "Derrick White",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Eye",
-   "return_date": "2026-12-23",
-   "updated": "2026-12-24T01:37Z",
-   "comment": "White closed Sunday's 118-115 victory over the Pistons with 16 points (6-16 FG, 3-9 3Pt, 1-1 FT), five rebounds, seven assists and one block over 35 minutes."
-  },
-  {
-   "team": "BOS",
    "player_id": "4702745",
    "player": "Amari Williams",
    "status": "out",
@@ -119,8 +108,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Knee",
    "return_date": "2026-12-26",
-   "updated": "2026-12-24T01:31Z",
-   "comment": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast."
+   "updated": "2026-12-24T01:33Z",
+   "comment": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one rebound, one assist and one steal in eight minutes."
   },
   {
    "team": "CHA",
@@ -465,6 +454,17 @@
   },
   {
    "team": "LAC",
+   "player_id": "5254165",
+   "player": "Keaton Wagler",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Groin Soreness",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-24T01:47Z",
+   "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
+  },
+  {
+   "team": "LAC",
    "player_id": "4432170",
    "player": "Isaiah Jackson",
    "status": "out",
@@ -473,17 +473,6 @@
    "return_date": "2026-12-26",
    "updated": "2026-12-23T01:07Z",
    "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-  },
-  {
-   "team": "LAC",
-   "player_id": "5254165",
-   "player": "Keaton Wagler",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Groin Soreness",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-23T01:04Z",
-   "comment": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
