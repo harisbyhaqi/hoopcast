@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:15:42-05:00",
+ "generated": "2026-12-25T16:45:53-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -1573,7 +1573,7 @@
    ]
   },
   "NYK": {
-   "roster": 2.92,
+   "roster": 2.93,
    "market": 4.07,
    "prior": 3.5,
    "rotation": [
@@ -2112,7 +2112,7 @@
    ]
   },
   "SAS": {
-   "roster": 5.04,
+   "roster": 5.05,
    "market": 7.04,
    "prior": 6.04,
    "rotation": [
@@ -2128,7 +2128,7 @@
      "rating": 6.6,
      "o": 4.1,
      "d": 2.5,
-     "min": 32.3
+     "min": 32.4
     },
     {
      "player": "Devin Vassell",
@@ -2156,7 +2156,7 @@
      "rating": 0.1,
      "o": -0.4,
      "d": 0.5,
-     "min": 25.2
+     "min": 25.1
     },
     {
      "player": "Julian Champagnie",
@@ -2184,7 +2184,7 @@
      "rating": -0.9,
      "o": -1.6,
      "d": 0.7,
-     "min": 4.7
+     "min": 4.6
     }
    ]
   },

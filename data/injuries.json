@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:15:37-0500",
+ "generated": "2026-12-25T16:45:45-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -275,6 +275,17 @@
    "return_date": "2026-12-29",
    "updated": "2026-12-16T23:07Z",
    "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
+  },
+  {
+   "team": "DEN",
+   "player_id": "4066648",
+   "player": "Rui Hachimura",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Illness",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-25T20:34Z",
+   "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors."
   },
   {
    "team": "DEN",
@@ -652,6 +663,17 @@
   },
   {
    "team": "MIN",
+   "player_id": "4433247",
+   "player": "Jonathan Kuminga",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Foot",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-25T19:20Z",
+   "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
+  },
+  {
+   "team": "MIN",
    "player_id": "3934673",
    "player": "Donte DiVincenzo",
    "status": "out",
@@ -693,17 +715,6 @@
    "return_date": "2026-12-27",
    "updated": "2026-12-24T23:06Z",
    "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City."
-  },
-  {
-   "team": "MIN",
-   "player_id": "4433247",
-   "player": "Jonathan Kuminga",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Foot",
-   "return_date": "2026-12-25",
-   "updated": "2026-12-24T23:06Z",
-   "comment": "Kuminga (right foot / heel injury management) is questionable for Friday's game against the Thunder."
   },
   {
    "team": "MIN",
@@ -935,28 +946,6 @@
    "return_date": "2026-12-29",
    "updated": "2026-12-25T16:11Z",
    "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
-  },
-  {
-   "team": "PHI",
-   "player_id": "5105637",
-   "player": "Adem Bona",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring Soreness",
-   "return_date": "2026-12-25",
-   "updated": "2026-12-25T01:23Z",
-   "comment": "Bona (hamstring) is probable for Friday's game against the Lakers."
-  },
-  {
-   "team": "PHI",
-   "player_id": "1966",
-   "player": "LeBron James",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-25",
-   "updated": "2026-12-25T01:07Z",
-   "comment": "James (back) is probable for Friday's game against the Lakers."
   },
   {
    "team": "PHI",
