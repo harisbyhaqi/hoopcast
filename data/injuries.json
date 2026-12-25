@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T10:00:39-0500",
+ "generated": "2026-12-25T11:45:39-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -91,6 +91,17 @@
   },
   {
    "team": "CHA",
+   "player_id": "4433249",
+   "player": "Moussa Diabate",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Concussion",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-25T15:45Z",
+   "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
+  },
+  {
+   "team": "CHA",
    "player_id": "4395651",
    "player": "Coby White",
    "status": "day-to-day",
@@ -113,17 +124,6 @@
   },
   {
    "team": "CHA",
-   "player_id": "4433249",
-   "player": "Moussa Diabate",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Concussion",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-22T22:05Z",
-   "comment": "Diabate (concussion) is out for Wednesday's game against the Magic."
-  },
-  {
-   "team": "CHA",
    "player_id": "5061575",
    "player": "Kon Knueppel",
    "status": "out",
@@ -135,25 +135,25 @@
   },
   {
    "team": "CHI",
-   "player_id": "4431687",
-   "player": "Patrick Williams",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring Soreness",
+   "player_id": "5242496",
+   "player": "Noa Essengue",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hip Bruise",
    "return_date": "2026-12-26",
-   "updated": "2026-12-23T23:20Z",
-   "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
+   "updated": "2026-12-25T16:06Z",
+   "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
   },
   {
    "team": "CHI",
-   "player_id": "5242496",
-   "player": "Noa Essengue",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hip Bruise",
+   "player_id": "4431687",
+   "player": "Patrick Williams",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hamstring Soreness",
    "return_date": "2026-12-26",
-   "updated": "2026-12-23T23:19Z",
-   "comment": "Essengue (hip) has been ruled out for Wednesday's game at Miami."
+   "updated": "2026-12-25T16:05Z",
+   "comment": "Williams (hamstring) has been ruled out for Wednesday's game at Miami."
   },
   {
    "team": "CHI",
@@ -201,6 +201,28 @@
   },
   {
    "team": "DAL",
+   "player_id": "5106040",
+   "player": "Tobi Lawal",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-25T16:03Z",
+   "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
+  },
+  {
+   "team": "DAL",
+   "player_id": "4278594",
+   "player": "Naji Marshall",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Shoulder Stinger",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-25T16:02Z",
+   "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
+  },
+  {
+   "team": "DAL",
    "player_id": "5148538",
    "player": "Tarik Biberovic",
    "status": "out",
@@ -209,28 +231,6 @@
    "return_date": "2026-12-26",
    "updated": "2026-12-24T02:50Z",
    "comment": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings."
-  },
-  {
-   "team": "DAL",
-   "player_id": "4278594",
-   "player": "Naji Marshall",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Shoulder Stinger",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-24T02:48Z",
-   "comment": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings."
-  },
-  {
-   "team": "DAL",
-   "player_id": "5106040",
-   "player": "Tobi Lawal",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-23T23:36Z",
-   "comment": "Lawal (ankle) has been ruled out for Wednesday's game against the Kings."
   },
   {
    "team": "DAL",
@@ -423,11 +423,11 @@
    "team": "IND",
    "player_id": "5105854",
    "player": "Braden Smith",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-12-26",
-   "updated": "2026-12-24T01:04Z",
+   "updated": "2026-12-25T15:49Z",
    "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
   },
   {
@@ -465,6 +465,28 @@
   },
   {
    "team": "LAC",
+   "player_id": "4432170",
+   "player": "Isaiah Jackson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-25T16:10Z",
+   "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
+  },
+  {
+   "team": "LAC",
+   "player_id": "5254165",
+   "player": "Keaton Wagler",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Groin Soreness",
+   "return_date": "2026-12-26",
+   "updated": "2026-12-25T16:09Z",
+   "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
+  },
+  {
+   "team": "LAC",
    "player_id": "4396907",
    "player": "Darius Garland",
    "status": "day-to-day",
@@ -473,28 +495,6 @@
    "return_date": "2026-12-26",
    "updated": "2026-12-24T15:59Z",
    "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
-  },
-  {
-   "team": "LAC",
-   "player_id": "5254165",
-   "player": "Keaton Wagler",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Groin Soreness",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-24T01:47Z",
-   "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
-  },
-  {
-   "team": "LAC",
-   "player_id": "4432170",
-   "player": "Isaiah Jackson",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Illness",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-23T01:07Z",
-   "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
@@ -720,11 +720,11 @@
    "team": "NOP",
    "player_id": "4395628",
    "player": "Zion Williamson",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Personal",
    "return_date": "2026-12-26",
-   "updated": "2026-12-23T17:51Z",
+   "updated": "2026-12-25T15:53Z",
    "comment": "Williamson (personal) has been ruled out for Wednesday's game against Oklahoma City, according to the Pelicans."
   },
   {
@@ -770,17 +770,6 @@
    "return_date": "2026-12-27",
    "updated": "2026-12-24T21:50Z",
    "comment": "Shamet (calf) won't play Friday against the Spurs."
-  },
-  {
-   "team": "NYK",
-   "player_id": "2528426",
-   "player": "Jordan Clarkson",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Foot Plantar Fasciitis",
-   "return_date": "2026-12-25",
-   "updated": "2026-12-24T21:48Z",
-   "comment": "Clarkson (right plantar fasciitis) is questionable for Friday's game against the Spurs."
   },
   {
    "team": "NYK",
@@ -863,11 +852,11 @@
    "team": "ORL",
    "player_id": "5239561",
    "player": "Jase Richardson",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Concussion",
    "return_date": "2026-12-26",
-   "updated": "2026-12-23T17:24Z",
+   "updated": "2026-12-25T15:57Z",
    "comment": "Richardson (concussion) has been ruled out for Wednesday's game against Charlotte."
   },
   {
@@ -938,6 +927,17 @@
   },
   {
    "team": "PHI",
+   "player_id": "3059318",
+   "player": "Joel Embiid",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-25T16:11Z",
+   "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
+  },
+  {
+   "team": "PHI",
    "player_id": "5105637",
    "player": "Adem Bona",
    "status": "day-to-day",
@@ -957,17 +957,6 @@
    "return_date": "2026-12-25",
    "updated": "2026-12-25T01:07Z",
    "comment": "James (back) is probable for Friday's game against the Lakers."
-  },
-  {
-   "team": "PHI",
-   "player_id": "3059318",
-   "player": "Joel Embiid",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-20T22:08Z",
-   "comment": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
   },
   {
    "team": "PHI",
@@ -1028,11 +1017,11 @@
    "team": "POR",
    "player_id": "4279888",
    "player": "Ja Morant",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Nose Bruise",
    "return_date": "2026-12-26",
-   "updated": "2026-12-23T18:19Z",
+   "updated": "2026-12-25T15:43Z",
    "comment": "Morant (nose) is out for Wednesday's game against the Celtics."
   },
   {
@@ -1149,11 +1138,11 @@
    "team": "TOR",
    "player_id": "4431893",
    "player": "Jamison Battle",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle",
    "return_date": "2026-12-26",
-   "updated": "2026-12-23T23:40Z",
+   "updated": "2026-12-25T15:56Z",
    "comment": "Battle (ankle) is out for Wednesday's game in Memphis, Vivek Jacob of the Raptors' official site reports."
   },
   {
@@ -1226,11 +1215,11 @@
    "team": "WAS",
    "player_id": "6583",
    "player": "Anthony Davis",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Back Soreness",
    "return_date": "2026-12-26",
-   "updated": "2026-12-23T23:01Z",
+   "updated": "2026-12-25T15:44Z",
    "comment": "Davis (back) has been ruled out for Wednesday's game against Cleveland."
   },
   {
