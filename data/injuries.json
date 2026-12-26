@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T16:45:39-0500",
+ "generated": "2026-12-26T17:45:42-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -322,6 +322,17 @@
   },
   {
    "team": "DET",
+   "player_id": "4432166",
+   "player": "Cade Cunningham",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee",
+   "return_date": "2027-01-10",
+   "updated": "2026-12-26T22:11Z",
+   "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
+  },
+  {
+   "team": "DET",
    "player_id": "4433621",
    "player": "Jalen Duren",
    "status": "out",
@@ -330,17 +341,6 @@
    "return_date": "2026-12-27",
    "updated": "2026-12-25T22:58Z",
    "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
-  },
-  {
-   "team": "DET",
-   "player_id": "4432166",
-   "player": "Cade Cunningham",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-10T20:24Z",
-   "comment": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
   },
   {
    "team": "DET",
@@ -564,25 +564,14 @@
   },
   {
    "team": "MIL",
-   "player_id": "5164559",
-   "player": "Nate Ament",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T16:33Z",
-   "comment": "Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports."
-  },
-  {
-   "team": "MIL",
-   "player_id": "4395725",
-   "player": "Tyler Herro",
+   "player_id": "3134907",
+   "player": "Kyle Kuzma",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Back Spasms",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-23T19:07Z",
-   "comment": "Herro (lumbar spine spasm) is out for Wednesday's game against the Timberwolves."
+   "injury": "Abdomen Soreness",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-26T22:28Z",
+   "comment": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
   },
   {
    "team": "MIL",
@@ -592,8 +581,30 @@
    "status_raw": "Out",
    "injury": "Knee",
    "return_date": "2026-12-27",
-   "updated": "2026-12-22T22:51Z",
-   "comment": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota."
+   "updated": "2026-12-26T22:27Z",
+   "comment": "LeVert (knee) is probable for Sunday's game against Orlando."
+  },
+  {
+   "team": "MIL",
+   "player_id": "4997526",
+   "player": "Ousmane Dieng",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Finger Fracture",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-26T22:26Z",
+   "comment": "Dieng (finger) won't play in Sunday's game against the Magic."
+  },
+  {
+   "team": "MIL",
+   "player_id": "5105623",
+   "player": "Kel'el Ware",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hamstring Soreness",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-26T22:25Z",
+   "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic."
   },
   {
    "team": "MIL",
@@ -602,9 +613,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Inflammation",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-22T22:51Z",
-   "comment": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
+   "return_date": "2026-12-29",
+   "updated": "2026-12-26T22:22Z",
+   "comment": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
   },
   {
    "team": "MIL",
@@ -685,6 +696,17 @@
   },
   {
    "team": "NYK",
+   "player_id": "5289900",
+   "player": "Mohamed Diawara",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Strain",
+   "return_date": "2026-12-30",
+   "updated": "2026-12-26T21:39Z",
+   "comment": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
+  },
+  {
+   "team": "NYK",
    "player_id": "3914044",
    "player": "Landry Shamet",
    "status": "out",
@@ -704,17 +726,6 @@
    "return_date": "2026-12-30",
    "updated": "2026-12-26T21:36Z",
    "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
-  },
-  {
-   "team": "NYK",
-   "player_id": "5289900",
-   "player": "Mohamed Diawara",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Strain",
-   "return_date": "2026-12-30",
-   "updated": "2026-12-18T22:56Z",
-   "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
   },
   {
    "team": "OKC",
@@ -962,12 +973,12 @@
    "team": "SAC",
    "player_id": "4395650",
    "player": "Leaky Black",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle Soreness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T16:36Z",
-   "comment": "Black (ankle) is listed as out for Wednesday's game against Dallas."
+   "return_date": "2026-12-29",
+   "updated": "2026-12-26T22:02Z",
+   "comment": "Black (ankle) won't play in Sunday's game against the Jazz."
   },
   {
    "team": "SAC",
