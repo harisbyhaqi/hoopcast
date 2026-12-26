@@ -1,6 +1,49 @@
 [
  {
   "kind": "status_change",
+  "team": "MIN",
+  "player": "Jonathan Kuminga",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Foot",
+  "time": "2026-12-25T23:00:43-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIN",
+  "player": "Jaylen Clark",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Hamstring Soreness",
+  "time": "2026-12-25T23:00:43-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIN",
+  "player": "Terrence Shannon Jr.",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Wrist Bruise",
+  "time": "2026-12-25T23:00:43-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIN",
+  "player": "Bones Hyland",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle Sprain",
+  "time": "2026-12-25T23:00:43-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "IND",
+  "player": "Braden Smith",
+  "from": "day-to-day",
+  "time": "2026-12-25T23:00:43-0500"
+ },
+ {
+  "kind": "status_change",
   "team": "LAC",
   "player": "Darius Garland",
   "from": "day-to-day",
@@ -8018,47 +8061,6 @@
   "player": "De'Anthony Melton",
   "to": "day-to-day",
   "injury": "Ankle Soreness",
-  "time": "2026-11-30T18:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "HOU",
-  "player": "Isaiah Crawford",
-  "to": "out",
-  "injury": "Knee Not Specified",
-  "time": "2026-11-30T18:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "IND",
-  "player": "T.J. McConnell",
-  "to": "day-to-day",
-  "injury": "Hamstring",
-  "time": "2026-11-30T18:45:52-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MEM",
-  "player": "Zach Edey",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Ankle Soreness",
-  "time": "2026-11-30T18:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MEM",
-  "player": "Isaiah Stewart",
-  "to": "day-to-day",
-  "injury": "Hip",
-  "time": "2026-11-30T18:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIA",
-  "player": "Pelle Larsson",
-  "to": "day-to-day",
-  "injury": "Hip Inflammation",
   "time": "2026-11-30T18:45:52-0500"
  }
 ]

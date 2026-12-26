@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:15:35-0500",
+ "generated": "2026-12-25T23:00:43-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -410,17 +410,6 @@
   },
   {
    "team": "IND",
-   "player_id": "5105854",
-   "player": "Braden Smith",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-25T15:49Z",
-   "comment": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
-  },
-  {
-   "team": "IND",
    "player_id": "4396993",
    "player": "Tyrese Haliburton",
    "status": "out",
@@ -630,46 +619,46 @@
   },
   {
    "team": "MIN",
-   "player_id": "4432247",
-   "player": "Jaylen Clark",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring Soreness",
+   "player_id": "4433247",
+   "player": "Jonathan Kuminga",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Foot",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T02:50Z",
-   "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes."
+   "updated": "2026-12-26T03:56Z",
+   "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
   },
   {
    "team": "MIN",
-   "player_id": "4433247",
-   "player": "Jonathan Kuminga",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Foot",
+   "player_id": "4432247",
+   "player": "Jaylen Clark",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hamstring Soreness",
    "return_date": "2026-12-27",
-   "updated": "2026-12-25T19:20Z",
-   "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
+   "updated": "2026-12-26T03:56Z",
+   "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes."
   },
   {
    "team": "MIN",
    "player_id": "4432847",
    "player": "Terrence Shannon Jr.",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Wrist Bruise",
    "return_date": "2026-12-27",
-   "updated": "2026-12-24T23:12Z",
+   "updated": "2026-12-26T03:55Z",
    "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
   },
   {
    "team": "MIN",
    "player_id": "4592492",
    "player": "Bones Hyland",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-27",
-   "updated": "2026-12-24T23:09Z",
+   "updated": "2026-12-26T03:55Z",
    "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
   },
   {

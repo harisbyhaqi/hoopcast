@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:15:39-05:00",
+ "generated": "2026-12-25T23:00:49-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -595,7 +595,7 @@
   "DEN": {
    "roster": 3.51,
    "market": 2.96,
-   "prior": 3.24,
+   "prior": 3.23,
    "rotation": [
     {
      "player": "Nikola Jokic",
@@ -1419,7 +1419,7 @@
    ]
   },
   "MIN": {
-   "roster": 5.57,
+   "roster": 5.58,
    "market": 2.59,
    "prior": 4.08,
    "rotation": [
@@ -1442,7 +1442,7 @@
      "rating": 3.4,
      "o": 2.7,
      "d": 0.7,
-     "min": 31.3
+     "min": 31.4
     },
     {
      "player": "Donte DiVincenzo",
@@ -1456,7 +1456,7 @@
      "rating": 0.8,
      "o": -0.2,
      "d": 1.0,
-     "min": 25.8
+     "min": 25.9
     },
     {
      "player": "Ayo Dosunmu",
@@ -1491,7 +1491,7 @@
      "rating": -0.7,
      "o": -0.8,
      "d": 0.1,
-     "min": 9.4
+     "min": 9.3
     }
    ]
   },
@@ -1650,7 +1650,7 @@
    ]
   },
   "OKC": {
-   "roster": 7.28,
+   "roster": 7.29,
    "market": 7.22,
    "prior": 7.25,
    "rotation": [
@@ -1659,7 +1659,7 @@
      "rating": 5.9,
      "o": 5.6,
      "d": 0.3,
-     "min": 33.9
+     "min": 34.0
     },
     {
      "player": "Chet Holmgren",
@@ -1673,7 +1673,7 @@
      "rating": 2.1,
      "o": -0.6,
      "d": 2.7,
-     "min": 27.5
+     "min": 27.6
     },
     {
      "player": "Jalen Williams",
@@ -1687,7 +1687,7 @@
      "rating": 2.8,
      "o": 0.4,
      "d": 2.4,
-     "min": 26.3
+     "min": 26.4
     },
     {
      "player": "Cason Wallace",
@@ -1715,14 +1715,14 @@
      "rating": -0.1,
      "o": 1.0,
      "d": -1.1,
-     "min": 15.0
+     "min": 15.1
     },
     {
      "player": "Kenrich Williams",
      "rating": -0.1,
      "o": -0.5,
      "d": 0.5,
-     "min": 14.0
+     "min": 13.9
     }
    ]
   },
@@ -1881,7 +1881,7 @@
    ]
   },
   "PHX": {
-   "roster": -2.85,
+   "roster": -2.86,
    "market": -0.19,
    "prior": -1.52,
    "rotation": [
