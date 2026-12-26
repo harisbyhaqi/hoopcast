@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T10:00:29-0500",
+ "generated": "2026-12-26T12:45:39-0500",
  "teams": {
   "ATL": [
    {
@@ -2682,6 +2682,12 @@
     "player_id": "4593043",
     "player": "John Tonje",
     "position": "F",
+    "jersey": "4"
+   },
+   {
+    "player_id": "4277843",
+    "player": "Gary Trent Jr.",
+    "position": "G",
     "jersey": "2"
    },
    {
