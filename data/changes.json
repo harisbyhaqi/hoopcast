@@ -1,5 +1,12 @@
 [
  {
+  "kind": "cleared",
+  "team": "GSW",
+  "player": "Draymond Green",
+  "from": "out",
+  "time": "2026-12-26T10:00:29-0500"
+ },
+ {
   "kind": "released",
   "team": "MIL",
   "player": "Gary Trent Jr.",
@@ -8051,14 +8058,6 @@
   "player": "Kevin Huerter",
   "to": "day-to-day",
   "injury": "Calf Bruise",
-  "time": "2026-11-30T18:45:52-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "GSW",
-  "player": "Gui Santos",
-  "to": "day-to-day",
-  "injury": "Knee Soreness",
   "time": "2026-11-30T18:45:52-0500"
  }
 ]
