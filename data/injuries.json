@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T19:45:37-0500",
+ "generated": "2026-12-25T22:15:35-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -366,28 +366,6 @@
   },
   {
    "team": "GSW",
-   "player_id": "6589",
-   "player": "Draymond Green",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Abdomen",
-   "return_date": "2026-12-25",
-   "updated": "2026-12-25T00:48Z",
-   "comment": "Green (abdomen) is probable for Friday's game against the Nuggets."
-  },
-  {
-   "team": "GSW",
-   "player_id": "3975",
-   "player": "Stephen Curry",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Elbow",
-   "return_date": "2026-12-25",
-   "updated": "2026-12-25T00:43Z",
-   "comment": "Curry (elbow) is questionable for Friday's game against Denver."
-  },
-  {
-   "team": "GSW",
    "player_id": "4432171",
    "player": "Moses Moody",
    "status": "out",
@@ -476,36 +454,25 @@
   },
   {
    "team": "LAC",
-   "player_id": "4432170",
-   "player": "Isaiah Jackson",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-25T16:10Z",
-   "comment": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
-  },
-  {
-   "team": "LAC",
-   "player_id": "5254165",
-   "player": "Keaton Wagler",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Groin Soreness",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-25T16:09Z",
-   "comment": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports."
-  },
-  {
-   "team": "LAC",
    "player_id": "4396907",
    "player": "Darius Garland",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Not Specified",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-24T15:59Z",
-   "comment": "Garland (ankle) appeared to tweak his ankle during Wednesday's 114-109 win over the Warriors, Farbod Esnaashari of SI.com reports."
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-26T01:43Z",
+   "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
+  },
+  {
+   "team": "LAC",
+   "player_id": "4432170",
+   "player": "Isaiah Jackson",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Illness",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-26T01:37Z",
+   "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies."
   },
   {
    "team": "LAC",
@@ -547,9 +514,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-22T23:08Z",
-   "comment": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
+   "return_date": "2026-12-27",
+   "updated": "2026-12-26T01:09Z",
+   "comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers."
   },
   {
    "team": "MEM",
@@ -660,6 +627,17 @@
    "return_date": "2027-01-12",
    "updated": "2026-11-30T19:18Z",
    "comment": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
+  },
+  {
+   "team": "MIN",
+   "player_id": "4432247",
+   "player": "Jaylen Clark",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hamstring Soreness",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-26T02:50Z",
+   "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes."
   },
   {
    "team": "MIN",
