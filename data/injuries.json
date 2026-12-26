@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T23:00:43-0500",
+ "generated": "2026-12-26T02:00:40-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -352,6 +352,17 @@
    "return_date": "2026-12-27",
    "updated": "2026-11-24T18:33Z",
    "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
+  },
+  {
+   "team": "GSW",
+   "player_id": "6589",
+   "player": "Draymond Green",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "",
+   "return_date": null,
+   "updated": "2026-12-26T04:22Z",
+   "comment": "Green (undisclosed) returned to Friday's game against Denver, Kenzo Fukuda of ClutchPoints.com reports."
   },
   {
    "team": "GSW",
