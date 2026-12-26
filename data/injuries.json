@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:15:43-0500",
+ "generated": "2026-12-26T16:45:39-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -685,25 +685,25 @@
   },
   {
    "team": "NYK",
+   "player_id": "3914044",
+   "player": "Landry Shamet",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Strain",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-26T21:36Z",
+   "comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets."
+  },
+  {
+   "team": "NYK",
    "player_id": "4431823",
    "player": "Miles McBride",
    "status": "out",
    "status_raw": "Out",
    "injury": "Groin",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-24T21:52Z",
-   "comment": "McBride (groin) won't play in Friday's game against the Spurs."
-  },
-  {
-   "team": "NYK",
-   "player_id": "3914044",
-   "player": "Landry Shamet",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-24T21:50Z",
-   "comment": "Shamet (calf) won't play Friday against the Spurs."
+   "return_date": "2026-12-30",
+   "updated": "2026-12-26T21:36Z",
+   "comment": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
   },
   {
    "team": "NYK",
@@ -712,7 +712,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Calf Strain",
-   "return_date": "2026-12-27",
+   "return_date": "2026-12-30",
    "updated": "2026-12-18T22:56Z",
    "comment": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
   },
@@ -1092,25 +1092,14 @@
   },
   {
    "team": "UTA",
-   "player_id": "4066336",
-   "player": "Lauri Markkanen",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Calf Bruise",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-26T00:21Z",
-   "comment": "Markkanen (calf) is listed as questionable for Saturday's game versus Indiana."
-  },
-  {
-   "team": "UTA",
    "player_id": "3102530",
    "player": "Jusuf Nurkic",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Foot",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-26T00:15Z",
-   "comment": "Nurkic is questionable for Saturday's game against the Pacers due to a right foot injury."
+   "return_date": "2026-12-27",
+   "updated": "2026-12-26T21:14Z",
+   "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
   },
   {
    "team": "UTA",
@@ -1120,8 +1109,8 @@
    "status_raw": "Out",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-30",
-   "updated": "2026-12-22T18:34Z",
-   "comment": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune."
+   "updated": "2026-12-26T20:08Z",
+   "comment": "Green (ankle) was cleared to return to practice Saturday."
   },
   {
    "team": "UTA",
@@ -1131,8 +1120,8 @@
    "status_raw": "Out",
    "injury": "Groin Strain",
    "return_date": "2027-01-04",
-   "updated": "2026-12-15T17:32Z",
-   "comment": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
+   "updated": "2026-12-26T20:06Z",
+   "comment": "Peterson (adductor) will be re-evaluated in one week."
   },
   {
    "team": "WAS",
