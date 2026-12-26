@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:45:47-05:00",
+ "generated": "2026-12-26T18:45:44-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -77,14 +77,14 @@
      "rating": -0.4,
      "o": -0.5,
      "d": 0.1,
-     "min": 13.7
+     "min": 13.8
     },
     {
      "player": "Asa Newell",
      "rating": -0.4,
      "o": -0.6,
      "d": 0.2,
-     "min": 2.6
+     "min": 2.5
     }
    ]
   },
@@ -264,7 +264,7 @@
    ]
   },
   "CHA": {
-   "roster": -1.29,
+   "roster": -1.28,
    "market": -0.74,
    "prior": -1.01,
    "rotation": [
@@ -308,7 +308,7 @@
      "rating": 1.2,
      "o": -0.7,
      "d": 1.8,
-     "min": 25.7
+     "min": 25.8
     },
     {
      "player": "Grayson Allen",
@@ -329,7 +329,7 @@
      "rating": -0.4,
      "o": -0.9,
      "d": 0.5,
-     "min": 16.6
+     "min": 16.5
     },
     {
      "player": "Dennis Schroder",

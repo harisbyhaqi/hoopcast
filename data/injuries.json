@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:45:42-0500",
+ "generated": "2026-12-26T18:45:39-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -91,36 +91,36 @@
   },
   {
    "team": "CHA",
-   "player_id": "4395651",
-   "player": "Coby White",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Groin Strain",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-26T19:42Z",
-   "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+   "player_id": "4433249",
+   "player": "Moussa Diabate",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Concussion",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-26T23:10Z",
+   "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
   },
   {
    "team": "CHA",
    "player_id": "3135045",
    "player": "Grayson Allen",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Knee Inflammation",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T19:03Z",
+   "updated": "2026-12-26T23:09Z",
    "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
   },
   {
    "team": "CHA",
-   "player_id": "4433249",
-   "player": "Moussa Diabate",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Concussion",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-25T22:28Z",
-   "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
+   "player_id": "4395651",
+   "player": "Coby White",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Groin Strain",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-26T23:08Z",
+   "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
   },
   {
    "team": "CHA",
@@ -157,17 +157,6 @@
   },
   {
    "team": "CHI",
-   "player_id": "5095151",
-   "player": "Caleb Wilson",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hand",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-26T17:38Z",
-   "comment": "Wilson (hand) has been upgraded to probable for Saturday's game against the Pistons."
-  },
-  {
-   "team": "CHI",
    "player_id": "4397189",
    "player": "Jalen Smith",
    "status": "out",
@@ -201,17 +190,6 @@
   },
   {
    "team": "DAL",
-   "player_id": "5148538",
-   "player": "Tarik Biberovic",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Heel Inflammation",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-26T17:57Z",
-   "comment": "Biberovic (heel) has been upgraded to probable for Saturday's game against the Suns."
-  },
-  {
-   "team": "DAL",
    "player_id": "5106040",
    "player": "Tobi Lawal",
    "status": "day-to-day",
@@ -220,17 +198,6 @@
    "return_date": "2026-12-26",
    "updated": "2026-12-26T17:53Z",
    "comment": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix."
-  },
-  {
-   "team": "DAL",
-   "player_id": "4278594",
-   "player": "Naji Marshall",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Shoulder Stinger",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-26T17:44Z",
-   "comment": "Marshall (shoulder) has been upgraded to probable for Saturday's game against Phoenix."
   },
   {
    "team": "DAL",
@@ -405,8 +372,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T18:28Z",
-   "comment": "Head coach Ime Udoka said Saturday that Smith (ankle) was a full participant in practice and will likely be listed as probable for Sunday's game against the Thunder, Ben DuBose of USA Today reports."
+   "updated": "2026-12-26T23:14Z",
+   "comment": "Smith (ankle) is listed as probable for Sunday's game against the Thunder."
   },
   {
    "team": "IND",
@@ -729,14 +696,47 @@
   },
   {
    "team": "OKC",
+   "player_id": "4222252",
+   "player": "Isaiah Hartenstein",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Back Soreness",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-26T23:31Z",
+   "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets."
+  },
+  {
+   "team": "OKC",
    "player_id": "4432823",
    "player": "Jaylin Williams",
    "status": "out",
    "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-24T22:04Z",
-   "comment": "Williams (illness) is out for Friday's game against the Timberwolves, per Clemente Almanza of USA Today."
+   "return_date": "2026-12-29",
+   "updated": "2026-12-26T23:28Z",
+   "comment": "Williams (illness) won't play in Sunday's game against the Rockets."
+  },
+  {
+   "team": "OKC",
+   "player_id": "2991350",
+   "player": "Alex Caruso",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Soreness",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-26T23:27Z",
+   "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
+  },
+  {
+   "team": "OKC",
+   "player_id": "4278073",
+   "player": "Shai Gilgeous-Alexander",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-26T23:23Z",
+   "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
   },
   {
    "team": "OKC",
@@ -1004,6 +1004,17 @@
   },
   {
    "team": "SAS",
+   "player_id": "5104157",
+   "player": "Victor Wembanyama",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-26T22:44Z",
+   "comment": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports."
+  },
+  {
+   "team": "SAS",
    "player_id": "5105337",
    "player": "Maliq Brown",
    "status": "day-to-day",
@@ -1050,23 +1061,12 @@
    "team": "TOR",
    "player_id": "4431893",
    "player": "Jamison Battle",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-25T22:11Z",
-   "comment": "Battle (ankle) is considered questionable for Saturday's game against the Magic."
-  },
-  {
-   "team": "TOR",
-   "player_id": "3134908",
-   "player": "Jakob Poeltl",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Oblique Strain",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-25T21:55Z",
-   "comment": "Poeltl (oblique) is questionable for Saturday's game against Orlando."
+   "injury": "Ankle",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-26T22:59Z",
+   "comment": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports."
   },
   {
    "team": "TOR",
@@ -1138,22 +1138,22 @@
    "team": "WAS",
    "player_id": "5174563",
    "player": "Kyshawn George",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Groin Soreness",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T17:07Z",
+   "updated": "2026-12-26T23:08Z",
    "comment": "George (groin) has been ruled out for Saturday's game against Portland."
   },
   {
    "team": "WAS",
    "player_id": "6583",
    "player": "Anthony Davis",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Back Soreness",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T17:07Z",
+   "updated": "2026-12-26T23:08Z",
    "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers."
   },
   {
