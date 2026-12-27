@@ -1,5 +1,68 @@
 [
  {
+  "kind": "status_change",
+  "team": "CHI",
+  "player": "Patrick Williams",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Hamstring Soreness",
+  "time": "2026-12-27T02:00:35-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DAL",
+  "player": "Tobi Lawal",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle Pinched Nerve",
+  "time": "2026-12-27T02:00:35-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DET",
+  "player": "John Collins",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-27T02:00:35-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "LAC",
+  "player": "Darius Garland",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle Sprain",
+  "time": "2026-12-27T02:00:35-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "ORL",
+  "player": "Jase Richardson",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Concussion",
+  "time": "2026-12-27T02:00:35-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "ORL",
+  "player": "Kevin Porter Jr.",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Hip Soreness",
+  "time": "2026-12-27T02:00:35-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "TOR",
+  "player": "Jamison Battle",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-27T02:00:35-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "DET",
   "player": "John Collins",
@@ -8009,55 +8072,6 @@
   "kind": "cleared",
   "team": "CHI",
   "player": "Josh Giddey",
-  "from": "day-to-day",
-  "time": "2026-12-01T18:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DEN",
-  "player": "Jamal Murray",
-  "from": "day-to-day",
-  "time": "2026-12-01T18:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DEN",
-  "player": "Aaron Gordon",
-  "from": "day-to-day",
-  "time": "2026-12-01T18:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DEN",
-  "player": "DeMar DeRozan",
-  "from": "day-to-day",
-  "time": "2026-12-01T18:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "IND",
-  "player": "T.J. McConnell",
-  "from": "day-to-day",
-  "time": "2026-12-01T18:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "IND",
-  "player": "Tyrese Haliburton",
-  "from": "out",
-  "time": "2026-12-01T18:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MEM",
-  "player": "Isaiah Stewart",
-  "from": "day-to-day",
-  "time": "2026-12-01T18:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MIA",
-  "player": "Pelle Larsson",
   "from": "day-to-day",
   "time": "2026-12-01T18:45:55-0500"
  }

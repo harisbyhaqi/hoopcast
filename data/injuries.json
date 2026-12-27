@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T23:00:49-0500",
+ "generated": "2026-12-27T02:00:35-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -135,6 +135,17 @@
   },
   {
    "team": "CHI",
+   "player_id": "4431687",
+   "player": "Patrick Williams",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hamstring Soreness",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T06:02Z",
+   "comment": "Williams (hamstring) has been ruled out for Saturday's game against Detroit."
+  },
+  {
+   "team": "CHI",
    "player_id": "4397189",
    "player": "Jalen Smith",
    "status": "out",
@@ -143,17 +154,6 @@
    "return_date": "2027-01-04",
    "updated": "2026-12-27T00:30Z",
    "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
-  },
-  {
-   "team": "CHI",
-   "player_id": "4431687",
-   "player": "Patrick Williams",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring Soreness",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-26T17:46Z",
-   "comment": "Williams (hamstring) has been ruled out for Saturday's game against Detroit."
   },
   {
    "team": "CLE",
@@ -181,11 +181,11 @@
    "team": "DAL",
    "player_id": "5106040",
    "player": "Tobi Lawal",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle Pinched Nerve",
    "return_date": "2026-12-29",
-   "updated": "2026-12-27T00:20Z",
+   "updated": "2026-12-27T05:41Z",
    "comment": "Lawal (ankle) is out for Saturday's game against the Suns."
   },
   {
@@ -280,11 +280,11 @@
    "team": "DET",
    "player_id": "3908845",
    "player": "John Collins",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle",
    "return_date": "2026-12-27",
-   "updated": "2026-12-27T01:49Z",
+   "updated": "2026-12-27T05:41Z",
    "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports."
   },
   {
@@ -423,11 +423,11 @@
    "team": "LAC",
    "player_id": "4396907",
    "player": "Darius Garland",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T01:43Z",
+   "updated": "2026-12-27T06:01Z",
    "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
   },
   {
@@ -828,25 +828,25 @@
   },
   {
    "team": "ORL",
-   "player_id": "4397140",
-   "player": "Kevin Porter Jr.",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hip Soreness",
+   "player_id": "5239561",
+   "player": "Jase Richardson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Concussion",
    "return_date": "2026-12-27",
-   "updated": "2026-12-27T01:39Z",
-   "comment": "Porter (hip) won't return to Saturday's game against Toronto."
+   "updated": "2026-12-27T05:39Z",
+   "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto."
   },
   {
    "team": "ORL",
-   "player_id": "5239561",
-   "player": "Jase Richardson",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Concussion",
+   "player_id": "4397140",
+   "player": "Kevin Porter Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hip Soreness",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T16:51Z",
-   "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto."
+   "updated": "2026-12-27T05:39Z",
+   "comment": "Porter (hip) won't return to Saturday's game against Toronto."
   },
   {
    "team": "ORL",
@@ -1094,11 +1094,11 @@
    "team": "TOR",
    "player_id": "4431893",
    "player": "Jamison Battle",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Ankle",
    "return_date": "2026-12-28",
-   "updated": "2026-12-26T22:59Z",
+   "updated": "2026-12-27T05:39Z",
    "comment": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports."
   },
   {
