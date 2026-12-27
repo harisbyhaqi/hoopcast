@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:45:41-0500",
+ "generated": "2026-12-27T18:45:39-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -234,6 +234,17 @@
   },
   {
    "team": "DEN",
+   "player_id": "4066648",
+   "player": "Rui Hachimura",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Illness",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-27T23:24Z",
+   "comment": "Hachimura (illness) is out for Sunday's game against the Pacers, Vic Lombardi of Altitude Sports reports."
+  },
+  {
+   "team": "DEN",
    "player_id": "4592427",
    "player": "Spencer Jones",
    "status": "out",
@@ -253,17 +264,6 @@
    "return_date": "2026-12-28",
    "updated": "2026-12-27T00:11Z",
    "comment": "Brazile (thumb) is out for Sunday's game against the Pacers."
-  },
-  {
-   "team": "DEN",
-   "player_id": "4066648",
-   "player": "Rui Hachimura",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-27T00:10Z",
-   "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers."
   },
   {
    "team": "DEN",
@@ -786,12 +786,34 @@
    "team": "OKC",
    "player_id": "4222252",
    "player": "Isaiah Hartenstein",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Back Soreness",
    "return_date": "2026-12-29",
-   "updated": "2026-12-26T23:31Z",
+   "updated": "2026-12-27T23:21Z",
    "comment": "Hartenstein (back) has been ruled out for Sunday's game against the Rockets."
+  },
+  {
+   "team": "OKC",
+   "player_id": "4278073",
+   "player": "Shai Gilgeous-Alexander",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T23:21Z",
+   "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
+  },
+  {
+   "team": "OKC",
+   "player_id": "2991350",
+   "player": "Alex Caruso",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Soreness",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T23:21Z",
+   "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
   },
   {
    "team": "OKC",
@@ -803,28 +825,6 @@
    "return_date": "2026-12-29",
    "updated": "2026-12-26T23:28Z",
    "comment": "Williams (illness) won't play in Sunday's game against the Rockets."
-  },
-  {
-   "team": "OKC",
-   "player_id": "2991350",
-   "player": "Alex Caruso",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Soreness",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-26T23:27Z",
-   "comment": "Caruso is out for Sunday's game against the Rockets due to left ankle soreness."
-  },
-  {
-   "team": "OKC",
-   "player_id": "4278073",
-   "player": "Shai Gilgeous-Alexander",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-26T23:23Z",
-   "comment": "Gilgeous-Alexander (ankle) has been ruled out for Sunday's game against the Rockets."
   },
   {
    "team": "OKC",
@@ -1111,17 +1111,6 @@
    "return_date": "2026-12-29",
    "updated": "2026-12-27T20:52Z",
    "comment": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta."
-  },
-  {
-   "team": "SAS",
-   "player_id": "4845367",
-   "player": "Stephon Castle",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Biceps Bruise",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-27T20:50Z",
-   "comment": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks."
   },
   {
    "team": "SAS",
