@@ -1,5 +1,124 @@
 [
  {
+  "kind": "status_change",
+  "team": "DET",
+  "player": "Tolu Smith",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee Sprain",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "IND",
+  "player": "T.J. McConnell",
+  "to": "day-to-day",
+  "injury": "Hamstring",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "IND",
+  "player": "Aaron Nesmith",
+  "to": "out",
+  "injury": "Ankle Soreness",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "LAC",
+  "player": "Baba Miller",
+  "to": "day-to-day",
+  "injury": "Foot Soreness",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "LAC",
+  "player": "Brandon Ingram",
+  "to": "out",
+  "injury": "Heel",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "LAC",
+  "player": "Darius Garland",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle Sprain",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "MEM",
+  "player": "Scotty Pippen Jr.",
+  "to": "day-to-day",
+  "injury": "Back Soreness",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "MEM",
+  "player": "Kris Murray",
+  "to": "day-to-day",
+  "injury": "Back Soreness",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "PHI",
+  "player": "LeBron James",
+  "to": "out",
+  "injury": "Back",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "SAS",
+  "player": "Jordan McLaughlin",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Illness",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "SAS",
+  "player": "Stephon Castle",
+  "to": "day-to-day",
+  "injury": "Biceps Bruise",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "BOS",
+  "player": "Amari Williams",
+  "from": "day-to-day",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NYK",
+  "player": "Landry Shamet",
+  "from": "out",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "ORL",
+  "player": "Kevin Porter Jr.",
+  "from": "day-to-day",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "WAS",
+  "player": "Will Riley",
+  "from": "day-to-day",
+  "time": "2026-12-27T17:45:41-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "ATL",
   "player": "Corey Kispert",
@@ -7960,115 +8079,5 @@
   "player": "Paul Reed",
   "from": "day-to-day",
   "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DET",
-  "player": "Kevin Huerter",
-  "from": "day-to-day",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "cleared",
-  "team": "LAL",
-  "player": "Matisse Thybulle",
-  "from": "day-to-day",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MEM",
-  "player": "Zach Edey",
-  "from": "out",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "cleared",
-  "team": "NYK",
-  "player": "Josh Hart",
-  "from": "out",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "status_change",
-  "team": "UTA",
-  "player": "Josh Green",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Ankle Sprain",
-  "time": "2026-12-02T10:01:04-0500"
- },
- {
-  "kind": "cleared",
-  "team": "TOR",
-  "player": "Scottie Barnes",
-  "from": "day-to-day",
-  "time": "2026-12-02T02:00:57-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "UTA",
-  "player": "Josh Green",
-  "to": "out",
-  "injury": "Ankle Sprain",
-  "time": "2026-12-01T23:01:01-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "IND",
-  "player": "Tyrese Haliburton",
-  "to": "out",
-  "injury": "Rest",
-  "time": "2026-12-01T22:45:55-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "TOR",
-  "player": "Scottie Barnes",
-  "to": "day-to-day",
-  "injury": "Knee",
-  "time": "2026-12-01T22:45:55-0500"
- },
- {
-  "kind": "cleared",
-  "team": "GSW",
-  "player": "Gui Santos",
-  "from": "day-to-day",
-  "time": "2026-12-01T21:45:57-0500"
- },
- {
-  "kind": "cleared",
-  "team": "GSW",
-  "player": "Brandin Podziemski",
-  "from": "day-to-day",
-  "time": "2026-12-01T21:45:57-0500"
- },
- {
-  "kind": "cleared",
-  "team": "GSW",
-  "player": "De'Anthony Melton",
-  "from": "day-to-day",
-  "time": "2026-12-01T21:45:57-0500"
- },
- {
-  "kind": "cleared",
-  "team": "POR",
-  "player": "Deni Avdija",
-  "from": "day-to-day",
-  "time": "2026-12-01T21:45:57-0500"
- },
- {
-  "kind": "cleared",
-  "team": "SAC",
-  "player": "Maxime Raynaud",
-  "from": "out",
-  "time": "2026-12-01T20:15:53-0500"
- },
- {
-  "kind": "cleared",
-  "team": "TOR",
-  "player": "Allen Graves",
-  "from": "day-to-day",
-  "time": "2026-12-01T19:45:51-0500"
  }
 ]

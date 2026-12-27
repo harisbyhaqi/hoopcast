@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T15:15:42-0500",
+ "generated": "2026-12-27T17:45:41-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -77,17 +77,6 @@
    "return_date": "2027-07-01",
    "updated": "2026-09-21T19:50Z",
    "comment": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
-  },
-  {
-   "team": "BOS",
-   "player_id": "4702745",
-   "player": "Amari Williams",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Teeth Surgery",
-   "return_date": "2026-12-28",
-   "updated": "2026-12-26T16:29Z",
-   "comment": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
   },
   {
    "team": "BKN",
@@ -289,6 +278,17 @@
   },
   {
    "team": "DET",
+   "player_id": "4397882",
+   "player": "Tolu Smith",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Sprain",
+   "return_date": "2026-12-30",
+   "updated": "2026-12-27T22:20Z",
+   "comment": "Smith (knee) has been ruled out for Sunday's game against Portland."
+  },
+  {
+   "team": "DET",
    "player_id": "2990962",
    "player": "Taurean Prince",
    "status": "out",
@@ -297,17 +297,6 @@
    "return_date": "2027-01-05",
    "updated": "2026-12-27T18:43Z",
    "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
-  },
-  {
-   "team": "DET",
-   "player_id": "4397882",
-   "player": "Tolu Smith",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Sprain",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-27T18:39Z",
-   "comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain."
   },
   {
    "team": "DET",
@@ -399,14 +388,14 @@
   },
   {
    "team": "IND",
-   "player_id": "3149673",
-   "player": "Pascal Siakam",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Personal",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-27T20:08Z",
-   "comment": "Siakam finished with 20 points (6-16 FG, 2-7 3Pt, 6-6 FT), five rebounds, eight assists and one block across 34 minutes in Saturday's 118-114 win over Utah."
+   "player_id": "2530530",
+   "player": "T.J. McConnell",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hamstring",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-27T20:24Z",
+   "comment": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets."
   },
   {
    "team": "IND",
@@ -416,8 +405,30 @@
    "status_raw": "Day-To-Day",
    "injury": "Knee",
    "return_date": "2026-12-27",
-   "updated": "2026-12-27T20:06Z",
-   "comment": "Furphy (knee) is available for Wednesday's game in Phoenix."
+   "updated": "2026-12-27T20:21Z",
+   "comment": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets."
+  },
+  {
+   "team": "IND",
+   "player_id": "4396909",
+   "player": "Aaron Nesmith",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Soreness",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T20:17Z",
+   "comment": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets."
+  },
+  {
+   "team": "IND",
+   "player_id": "3149673",
+   "player": "Pascal Siakam",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Personal",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T20:09Z",
+   "comment": "Siakam (personal) has been ruled out for Sunday's game at Denver."
   },
   {
    "team": "IND",
@@ -454,14 +465,14 @@
   },
   {
    "team": "LAC",
-   "player_id": "4396907",
-   "player": "Darius Garland",
+   "player_id": "5075626",
+   "player": "Baba Miller",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
+   "injury": "Foot Soreness",
    "return_date": "2026-12-27",
-   "updated": "2026-12-27T06:01Z",
-   "comment": "Garland (ankle) is listed as out for Saturday's game versus Memphis."
+   "updated": "2026-12-27T21:26Z",
+   "comment": "Miller (foot) is listed as questionable for Sunday's game against Philadelphia, NBA writer Justin Russo reports."
   },
   {
    "team": "LAC",
@@ -470,9 +481,31 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T01:37Z",
-   "comment": "Jackson (illness) has been ruled out for Saturday's game against the Grizzlies."
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T21:23Z",
+   "comment": "Jackson (illness) has been ruled out for Sunday's game against Philadelphia."
+  },
+  {
+   "team": "LAC",
+   "player_id": "3913176",
+   "player": "Brandon Ingram",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Heel",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T21:20Z",
+   "comment": "Ingram (heel injury management) has been ruled out for Sunday's game against the 76ers."
+  },
+  {
+   "team": "LAC",
+   "player_id": "4396907",
+   "player": "Darius Garland",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T21:18Z",
+   "comment": "Garland (ankle) has been ruled out for Sunday's game against Philadelphia."
   },
   {
    "team": "LAC",
@@ -520,14 +553,36 @@
   },
   {
    "team": "MEM",
+   "player_id": "4431785",
+   "player": "Scotty Pippen Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Back Soreness",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-27T21:10Z",
+   "comment": "Pippen (back) is listed as questionable for Sunday's game against the Lakers."
+  },
+  {
+   "team": "MEM",
    "player_id": "4593016",
    "player": "Quinten Post",
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T21:08Z",
+   "comment": "Post (ankle) has been ruled out for Sunday's game against the Lakers."
+  },
+  {
+   "team": "MEM",
+   "player_id": "4594326",
+   "player": "Kris Murray",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Back Soreness",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T01:09Z",
-   "comment": "Post (ankle) is listed as out for Saturday's game versus the Clippers."
+   "updated": "2026-12-27T21:06Z",
+   "comment": "Murray (back) is listed as questionable for Sunday's game against the Lakers."
   },
   {
    "team": "MEM",
@@ -718,17 +773,6 @@
   },
   {
    "team": "NYK",
-   "player_id": "3914044",
-   "player": "Landry Shamet",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Strain",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T21:36Z",
-   "comment": "Shamet (calf) is listed as questionable for Sunday's game against the Nets."
-  },
-  {
-   "team": "NYK",
    "player_id": "4431823",
    "player": "Miles McBride",
    "status": "out",
@@ -850,17 +894,6 @@
   },
   {
    "team": "ORL",
-   "player_id": "4397140",
-   "player": "Kevin Porter Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hip Soreness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-27T16:53Z",
-   "comment": "Porter (hip) is listed as questionable for Sunday's game against the Bucks."
-  },
-  {
-   "team": "ORL",
    "player_id": "4566434",
    "player": "Franz Wagner",
    "status": "out",
@@ -924,6 +957,17 @@
    "return_date": "2027-01-01",
    "updated": "2026-12-11T04:48Z",
    "comment": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
+  },
+  {
+   "team": "PHI",
+   "player_id": "1966",
+   "player": "LeBron James",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Back",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T21:05Z",
+   "comment": "James (back) has been ruled out for Sunday's game against the Clippers."
   },
   {
    "team": "PHI",
@@ -1061,12 +1105,23 @@
    "team": "SAS",
    "player_id": "3134916",
    "player": "Jordan McLaughlin",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Illness",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T20:52Z",
+   "comment": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta."
+  },
+  {
+   "team": "SAS",
+   "player_id": "4845367",
+   "player": "Stephon Castle",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Illness",
+   "injury": "Biceps Bruise",
    "return_date": "2026-12-27",
-   "updated": "2026-12-27T18:23Z",
-   "comment": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
+   "updated": "2026-12-27T20:50Z",
+   "comment": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks."
   },
   {
    "team": "SAS",
@@ -1131,8 +1186,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Ankle",
    "return_date": "2026-12-28",
-   "updated": "2026-12-27T05:39Z",
-   "comment": "Battle (ankle) has been ruled out for Saturday's game against Orlando, Vivek Jacob of the Raptors' official site reports."
+   "updated": "2026-12-27T21:21Z",
+   "comment": "Battle (ankle) is listed as questionable for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports."
   },
   {
    "team": "TOR",
@@ -1141,9 +1196,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
-   "return_date": "2026-12-28",
-   "updated": "2026-12-21T21:33Z",
-   "comment": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
+   "return_date": "2026-12-30",
+   "updated": "2026-12-27T21:19Z",
+   "comment": "Jackson-Davis (ankle) has been ruled out for Monday's game against New Orleans, Vivek Jacob of the Raptors' official site reports."
   },
   {
    "team": "TOR",
@@ -1152,9 +1207,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee",
-   "return_date": "2026-12-28",
-   "updated": "2026-12-20T19:05Z",
-   "comment": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided structural damage, per NBA reporter Marc Stein."
+   "return_date": "2026-12-30",
+   "updated": "2026-12-27T21:16Z",
+   "comment": "Barnes (knee) has been ruled out for Monday's game against the Pelicans, Vivek Jacob of the Raptors' official site reports."
   },
   {
    "team": "TOR",
@@ -1210,17 +1265,6 @@
    "return_date": "2027-01-05",
    "updated": "2026-12-27T17:43Z",
    "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
-  },
-  {
-   "team": "WAS",
-   "player_id": "5144126",
-   "player": "Will Riley",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Head",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-27T17:41Z",
-   "comment": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland."
   },
   {
    "team": "WAS",
