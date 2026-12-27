@@ -1,6 +1,17 @@
 {
- "generated": "2026-12-27T10:00:36-0500",
+ "generated": "2026-12-27T15:15:42-0500",
  "injuries": [
+  {
+   "team": "ATL",
+   "player_id": "4280151",
+   "player": "Corey Kispert",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Personal",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T19:05Z",
+   "comment": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
+  },
   {
    "team": "ATL",
    "player_id": "4397183",
@@ -91,35 +102,35 @@
   },
   {
    "team": "CHA",
-   "player_id": "4433249",
-   "player": "Moussa Diabate",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Concussion",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T23:10Z",
-   "comment": "Diabate (concussion) has been ruled out for Saturday's game against the Hawks."
+   "player_id": "4396971",
+   "player": "Naz Reid",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Tendinitis",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T18:11Z",
+   "comment": "Reid (knee) has been ruled out for Sunday's game against the Heat."
   },
   {
    "team": "CHA",
-   "player_id": "3135045",
-   "player": "Grayson Allen",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Inflammation",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T23:09Z",
-   "comment": "Allen (knee) has been ruled out for Saturday's game at Atlanta."
+   "player_id": "4433249",
+   "player": "Moussa Diabate",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Concussion",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T18:08Z",
+   "comment": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami."
   },
   {
    "team": "CHA",
    "player_id": "4395651",
    "player": "Coby White",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Groin Strain",
    "return_date": "2026-12-29",
-   "updated": "2026-12-26T23:08Z",
+   "updated": "2026-12-27T15:15Z",
    "comment": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
   },
   {
@@ -179,6 +190,17 @@
   },
   {
    "team": "DAL",
+   "player_id": "4683688",
+   "player": "Dereck Lively II",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Foot Surgery",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T18:55Z",
+   "comment": "Lively (foot) was assigned to the G League's Texas Legends on Sunday."
+  },
+  {
+   "team": "DAL",
    "player_id": "5106040",
    "player": "Tobi Lawal",
    "status": "day-to-day",
@@ -212,17 +234,6 @@
   },
   {
    "team": "DAL",
-   "player_id": "4683688",
-   "player": "Dereck Lively II",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Foot Surgery",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-21T15:08Z",
-   "comment": "Lively (foot) has been cleared for full-contact practices and scrimmages."
-  },
-  {
-   "team": "DAL",
    "player_id": "4278078",
    "player": "P.J. Washington",
    "status": "out",
@@ -231,6 +242,17 @@
    "return_date": "2026-12-29",
    "updated": "2026-12-16T23:07Z",
    "comment": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
+  },
+  {
+   "team": "DEN",
+   "player_id": "4592427",
+   "player": "Spencer Jones",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Thumb Sprain",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-27T15:05Z",
+   "comment": "Jones (thumb) has been ruled out for Sunday's game against Indiana."
   },
   {
    "team": "DEN",
@@ -256,17 +278,6 @@
   },
   {
    "team": "DEN",
-   "player_id": "4592427",
-   "player": "Spencer Jones",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Thumb Sprain",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-25T01:03Z",
-   "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State."
-  },
-  {
-   "team": "DEN",
    "player_id": "3978",
    "player": "DeMar DeRozan",
    "status": "out",
@@ -278,14 +289,47 @@
   },
   {
    "team": "DET",
-   "player_id": "3908845",
-   "player": "John Collins",
+   "player_id": "2990962",
+   "player": "Taurean Prince",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Surgery",
+   "return_date": "2027-01-05",
+   "updated": "2026-12-27T18:43Z",
+   "comment": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
+  },
+  {
+   "team": "DET",
+   "player_id": "4397882",
+   "player": "Tolu Smith",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Ankle",
+   "injury": "Knee Sprain",
    "return_date": "2026-12-27",
-   "updated": "2026-12-27T05:41Z",
-   "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports."
+   "updated": "2026-12-27T18:39Z",
+   "comment": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain."
+  },
+  {
+   "team": "DET",
+   "player_id": "3908845",
+   "player": "John Collins",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-30",
+   "updated": "2026-12-27T18:36Z",
+   "comment": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
+  },
+  {
+   "team": "DET",
+   "player_id": "4433621",
+   "player": "Jalen Duren",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hamstring",
+   "return_date": "2026-12-30",
+   "updated": "2026-12-27T18:33Z",
+   "comment": "Duren (hamstring) has been ruled out for Sunday's game against Portland."
   },
   {
    "team": "DET",
@@ -297,28 +341,6 @@
    "return_date": "2027-01-10",
    "updated": "2026-12-26T22:11Z",
    "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
-  },
-  {
-   "team": "DET",
-   "player_id": "4433621",
-   "player": "Jalen Duren",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hamstring",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-25T22:58Z",
-   "comment": "Duren (hamstring) has been ruled out for Saturday's game against the Bulls"
-  },
-  {
-   "team": "DET",
-   "player_id": "2990962",
-   "player": "Taurean Prince",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee Surgery",
-   "return_date": "2026-12-27",
-   "updated": "2026-11-24T18:33Z",
-   "comment": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
   },
   {
    "team": "GSW",
@@ -376,15 +398,26 @@
    "comment": "Porzingis announced on his social media that he's stepping away from basketball."
   },
   {
-   "team": "HOU",
-   "player_id": "4432639",
-   "player": "Jabari Smith Jr.",
+   "team": "IND",
+   "player_id": "3149673",
+   "player": "Pascal Siakam",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Personal",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T20:08Z",
+   "comment": "Siakam finished with 20 points (6-16 FG, 2-7 3Pt, 6-6 FT), five rebounds, eight assists and one block across 34 minutes in Saturday's 118-114 win over Utah."
+  },
+  {
+   "team": "IND",
+   "player_id": "5157066",
+   "player": "Johnny Furphy",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
+   "injury": "Knee",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T23:14Z",
-   "comment": "Smith (ankle) is listed as probable for Sunday's game against the Thunder."
+   "updated": "2026-12-27T20:06Z",
+   "comment": "Furphy (knee) is available for Wednesday's game in Phoenix."
   },
   {
    "team": "IND",
@@ -564,17 +597,6 @@
   },
   {
    "team": "MIL",
-   "player_id": "2991043",
-   "player": "Caris LeVert",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T22:27Z",
-   "comment": "LeVert (knee) is probable for Sunday's game against Orlando."
-  },
-  {
-   "team": "MIL",
    "player_id": "4997526",
    "player": "Ousmane Dieng",
    "status": "out",
@@ -583,17 +605,6 @@
    "return_date": "2026-12-29",
    "updated": "2026-12-26T22:26Z",
    "comment": "Dieng (finger) won't play in Sunday's game against the Magic."
-  },
-  {
-   "team": "MIL",
-   "player_id": "5105623",
-   "player": "Kel'el Ware",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring Soreness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T22:25Z",
-   "comment": "Ware (hamstring) is listed as questionable for Sunday's game against the Magic."
   },
   {
    "team": "MIL",
@@ -830,12 +841,12 @@
    "team": "ORL",
    "player_id": "5239561",
    "player": "Jase Richardson",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Concussion",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-27T05:39Z",
-   "comment": "Richardson (concussion) has been ruled out for Saturday's game against Toronto."
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T16:57Z",
+   "comment": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks."
   },
   {
    "team": "ORL",
@@ -845,8 +856,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Hip Soreness",
    "return_date": "2026-12-27",
-   "updated": "2026-12-27T05:39Z",
-   "comment": "Porter (hip) won't return to Saturday's game against Toronto."
+   "updated": "2026-12-27T16:53Z",
+   "comment": "Porter (hip) is listed as questionable for Sunday's game against the Bucks."
   },
   {
    "team": "ORL",
@@ -921,7 +932,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Ankle Sprain",
-   "return_date": "2026-12-29",
+   "return_date": "2026-12-27",
    "updated": "2026-12-27T01:16Z",
    "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
   },
@@ -968,6 +979,17 @@
    "return_date": "2027-02-03",
    "updated": "2026-09-11T16:03Z",
    "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "POR",
+   "player_id": "4066211",
+   "player": "Robert Williams III",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Rest",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T18:25Z",
+   "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit."
   },
   {
    "team": "POR",
@@ -1037,14 +1059,25 @@
   },
   {
    "team": "SAS",
-   "player_id": "5104157",
-   "player": "Victor Wembanyama",
+   "player_id": "3134916",
+   "player": "Jordan McLaughlin",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
+   "injury": "Illness",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T22:44Z",
-   "comment": "Wembanyama (ankle) is listed as doubtful for Sunday's game against the Hawks, NBA reporter Matthew Tynan reports."
+   "updated": "2026-12-27T18:23Z",
+   "comment": "McLaughlin (illness) has been downgraded to doubtful for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
+  },
+  {
+   "team": "SAS",
+   "player_id": "5104157",
+   "player": "Victor Wembanyama",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T18:21Z",
+   "comment": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
   },
   {
    "team": "SAS",
@@ -1141,9 +1174,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Foot",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T21:14Z",
-   "comment": "Nurkic (foot) has been ruled out for Saturday's game against the Pacers."
+   "return_date": "2026-12-30",
+   "updated": "2026-12-27T18:06Z",
+   "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
   },
   {
    "team": "UTA",
@@ -1169,36 +1202,36 @@
   },
   {
    "team": "WAS",
-   "player_id": "5174563",
-   "player": "Kyshawn George",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Groin Soreness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T23:08Z",
-   "comment": "George (groin) has been ruled out for Saturday's game against Portland."
-  },
-  {
-   "team": "WAS",
-   "player_id": "6583",
-   "player": "Anthony Davis",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back Soreness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T23:08Z",
-   "comment": "Davis (back) has been ruled out for Saturday's game against the Trail Blazers."
-  },
-  {
-   "team": "WAS",
    "player_id": "4997537",
    "player": "Tristan Vukcevic",
    "status": "out",
    "status_raw": "Out",
    "injury": "Hip Pinched Nerve",
+   "return_date": "2027-01-05",
+   "updated": "2026-12-27T17:43Z",
+   "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
+  },
+  {
+   "team": "WAS",
+   "player_id": "5144126",
+   "player": "Will Riley",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Head",
    "return_date": "2026-12-27",
-   "updated": "2026-12-02T20:48Z",
-   "comment": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
+   "updated": "2026-12-27T17:41Z",
+   "comment": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland."
+  },
+  {
+   "team": "WAS",
+   "player_id": "5174563",
+   "player": "Kyshawn George",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Groin Soreness",
+   "return_date": "2026-12-30",
+   "updated": "2026-12-27T17:40Z",
+   "comment": "George (groin) has been ruled out for Sunday's game at Cleveland."
   },
   {
    "team": "WAS",
