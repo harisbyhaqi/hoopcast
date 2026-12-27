@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T19:45:43-0500",
+ "generated": "2026-12-26T22:15:30-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -278,6 +278,17 @@
   },
   {
    "team": "DET",
+   "player_id": "3908845",
+   "player": "John Collins",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-27T01:49Z",
+   "comment": "Collins (ankle) won't return to Saturday's game versus the Bulls, Hunter Patterson of The Athletic reports."
+  },
+  {
+   "team": "DET",
    "player_id": "4432166",
    "player": "Cade Cunningham",
    "status": "out",
@@ -316,9 +327,20 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Soreness",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-27T00:58Z",
+   "comment": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves."
+  },
+  {
+   "team": "GSW",
+   "player_id": "3975",
+   "player": "Stephen Curry",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Elbow",
    "return_date": "2026-12-27",
-   "updated": "2026-12-25T00:52Z",
-   "comment": "Melton (knee) has been ruled out for Friday's game against Denver."
+   "updated": "2026-12-27T00:52Z",
+   "comment": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management."
   },
   {
    "team": "GSW",
@@ -443,14 +465,25 @@
   },
   {
    "team": "LAL",
+   "player_id": "5113969",
+   "player": "Cameron Carr",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hip Bruise",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-27T01:13Z",
+   "comment": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies."
+  },
+  {
+   "team": "LAL",
    "player_id": "3945274",
    "player": "Luka Doncic",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Quadriceps Bruise",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T16:30Z",
-   "comment": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers."
+   "updated": "2026-12-27T01:11Z",
+   "comment": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis."
   },
   {
    "team": "MEM",
@@ -586,47 +619,58 @@
   },
   {
    "team": "MIN",
+   "player_id": "4432847",
+   "player": "Terrence Shannon Jr.",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Wrist Bruise",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-27T01:54Z",
+   "comment": "Shannon (wrist) is listed as out for Sunday's game against the Warriors."
+  },
+  {
+   "team": "MIN",
+   "player_id": "4592492",
+   "player": "Bones Hyland",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-27T01:44Z",
+   "comment": "Hyland (ankle) is listed as out for Sunday's game versus Golden State."
+  },
+  {
+   "team": "MIN",
+   "player_id": "3934673",
+   "player": "Donte DiVincenzo",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Achilles",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-27T01:34Z",
+   "comment": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors."
+  },
+  {
+   "team": "MIN",
    "player_id": "4433247",
    "player": "Jonathan Kuminga",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Foot",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T03:56Z",
-   "comment": "Kuminga (foot/heel) has been ruled out for Friday's game against the Thunder."
+   "updated": "2026-12-27T01:23Z",
+   "comment": "Kuminga (foot) is questionable for Sunday's game against Golden State."
   },
   {
    "team": "MIN",
    "player_id": "4432247",
    "player": "Jaylen Clark",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hamstring Soreness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T03:56Z",
-   "comment": "Clark (hamstring) won't return to Friday's game versus the Thunder. He finished with three points (1-6 FG, 1-5 3Pt), two rebounds, two assists and one steal over 16 minutes."
-  },
-  {
-   "team": "MIN",
-   "player_id": "4432847",
-   "player": "Terrence Shannon Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Wrist Bruise",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T03:55Z",
-   "comment": "Shannon (wrist) has been ruled out for Friday's game against Oklahoma City."
-  },
-  {
-   "team": "MIN",
-   "player_id": "4592492",
-   "player": "Bones Hyland",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-26T03:55Z",
-   "comment": "Hyland (right ankle sprain) is out for Friday's game against the Thunder."
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hamstring Strain",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-27T01:23Z",
+   "comment": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors."
   },
   {
    "team": "MIN",
@@ -635,9 +679,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Sprain",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-24T23:06Z",
-   "comment": "Beringer (knee) has been ruled out for Friday's game against Oklahoma City."
+   "return_date": "2026-12-28",
+   "updated": "2026-12-27T01:18Z",
+   "comment": "Beringer (knee) has been ruled out for Sunday's game against the Warriors."
   },
   {
    "team": "MIN",
@@ -784,6 +828,17 @@
   },
   {
    "team": "ORL",
+   "player_id": "4397140",
+   "player": "Kevin Porter Jr.",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hip Soreness",
+   "return_date": "2026-12-27",
+   "updated": "2026-12-27T01:39Z",
+   "comment": "Porter (hip) won't return to Saturday's game against Toronto."
+  },
+  {
+   "team": "ORL",
    "player_id": "5239561",
    "player": "Jase Richardson",
    "status": "out",
@@ -867,8 +922,8 @@
    "status_raw": "Out",
    "injury": "Ankle Sprain",
    "return_date": "2026-12-29",
-   "updated": "2026-12-25T16:11Z",
-   "comment": "Embiid (ankle) has been ruled out for Friday's game against the Lakers, per the official NBA injury report."
+   "updated": "2026-12-27T01:16Z",
+   "comment": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
   },
   {
    "team": "PHI",
