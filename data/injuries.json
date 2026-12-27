@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:45:39-0500",
+ "generated": "2026-12-26T19:45:43-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -135,14 +135,14 @@
   },
   {
    "team": "CHI",
-   "player_id": "5242496",
-   "player": "Noa Essengue",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hip Bruise",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-26T17:50Z",
-   "comment": "Essengue (hip) has been upgraded to probable for Saturday's game against Detroit."
+   "player_id": "4397189",
+   "player": "Jalen Smith",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf Strain",
+   "return_date": "2027-01-04",
+   "updated": "2026-12-27T00:30Z",
+   "comment": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports."
   },
   {
    "team": "CHI",
@@ -154,17 +154,6 @@
    "return_date": "2026-12-29",
    "updated": "2026-12-26T17:46Z",
    "comment": "Williams (hamstring) has been ruled out for Saturday's game against Detroit."
-  },
-  {
-   "team": "CHI",
-   "player_id": "4397189",
-   "player": "Jalen Smith",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Calf Strain",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-25T23:13Z",
-   "comment": "Smith (calf) has been ruled out for Saturday's game against the Pistons."
   },
   {
    "team": "CLE",
@@ -192,12 +181,12 @@
    "team": "DAL",
    "player_id": "5106040",
    "player": "Tobi Lawal",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle Pinched Nerve",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-26T17:53Z",
-   "comment": "Lawal (ankle) has been downgraded to doubtful for Saturday's game against Phoenix."
+   "return_date": "2026-12-29",
+   "updated": "2026-12-27T00:20Z",
+   "comment": "Lawal (ankle) is out for Saturday's game against the Suns."
   },
   {
    "team": "DAL",
@@ -245,14 +234,25 @@
   },
   {
    "team": "DEN",
+   "player_id": "4698719",
+   "player": "Trevon Brazile",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Thumb Sprain",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-27T00:11Z",
+   "comment": "Brazile (thumb) is out for Sunday's game against the Pacers."
+  },
+  {
+   "team": "DEN",
    "player_id": "4066648",
    "player": "Rui Hachimura",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-12-27",
-   "updated": "2026-12-26T16:31Z",
-   "comment": "Hachimura (illness) has been ruled out for Friday's game against the Warriors."
+   "updated": "2026-12-27T00:10Z",
+   "comment": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers."
   },
   {
    "team": "DEN",
@@ -264,17 +264,6 @@
    "return_date": "2026-12-27",
    "updated": "2026-12-25T01:03Z",
    "comment": "Jones (thumb) has been ruled out for Friday's game against Golden State."
-  },
-  {
-   "team": "DEN",
-   "player_id": "4698719",
-   "player": "Trevon Brazile",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Thumb Sprain",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-25T00:53Z",
-   "comment": "Brazile (thumb) has been ruled out for Friday's game against Golden State."
   },
   {
    "team": "DEN",
@@ -891,17 +880,6 @@
    "return_date": "2027-10-01",
    "updated": "2026-10-06T19:17Z",
    "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
-  },
-  {
-   "team": "PHX",
-   "player_id": "4278585",
-   "player": "Collin Gillespie",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-26",
-   "updated": "2026-12-25T23:48Z",
-   "comment": "Gillespie (ankle) is questionable for Saturday's game against the Mavericks."
   },
   {
    "team": "PHX",
