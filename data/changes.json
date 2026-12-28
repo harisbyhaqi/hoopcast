@@ -1,6 +1,44 @@
 [
  {
   "kind": "status_change",
+  "team": "MEM",
+  "player": "Kris Murray",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Back Soreness",
+  "time": "2026-12-27T20:15:39-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "WAS",
+  "player": "Will Riley",
+  "to": "day-to-day",
+  "injury": "Head",
+  "time": "2026-12-27T20:15:39-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MEM",
+  "player": "Scotty Pippen Jr.",
+  "from": "day-to-day",
+  "time": "2026-12-27T20:15:39-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "MIN",
+  "player": "Jonathan Kuminga",
+  "from": "day-to-day",
+  "time": "2026-12-27T20:15:39-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NYK",
+  "player": "Jalen Brunson",
+  "from": "day-to-day",
+  "time": "2026-12-27T20:15:39-0500"
+ },
+ {
+  "kind": "status_change",
   "team": "IND",
   "player": "Johnny Furphy",
   "from": "day-to-day",
@@ -8041,48 +8079,6 @@
   "player": "Rui Hachimura",
   "to": "day-to-day",
   "injury": "Hamstring",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "LAC",
-  "player": "Brandon Ingram",
-  "to": "out",
-  "injury": "Achilles",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIL",
-  "player": "Cormac Ryan",
-  "to": "day-to-day",
-  "injury": "Ankle Soreness",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIN",
-  "player": "Rudy Gobert",
-  "to": "day-to-day",
-  "injury": "Foot",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "status_change",
-  "team": "NOP",
-  "player": "Bennedict Mathurin",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Foot",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "status_change",
-  "team": "NOP",
-  "player": "Herbert Jones",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee Tendinitis",
   "time": "2026-12-02T18:45:43-0500"
  }
 ]
