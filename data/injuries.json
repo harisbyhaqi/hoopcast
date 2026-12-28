@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:45:43-0500",
+ "generated": "2026-12-27T23:00:36-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -652,6 +652,17 @@
   },
   {
    "team": "MIN",
+   "player_id": "4433247",
+   "player": "Jonathan Kuminga",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Shoulder",
+   "return_date": "2026-12-28",
+   "updated": "2026-12-28T03:12Z",
+   "comment": "Kuminga will not return to Sunday's game against the Warriors due to a right shoulder injury."
+  },
+  {
+   "team": "MIN",
    "player_id": "4432847",
    "player": "Terrence Shannon Jr.",
    "status": "out",
@@ -968,6 +979,17 @@
    "return_date": "2027-02-03",
    "updated": "2026-09-11T16:03Z",
    "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "POR",
+   "player_id": "5105565",
+   "player": "Donovan Clingan",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-28T02:15Z",
+   "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
   },
   {
    "team": "POR",

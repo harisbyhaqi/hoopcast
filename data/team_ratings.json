@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:45:50-05:00",
+ "generated": "2026-12-27T23:00:41-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -28,7 +28,7 @@
      "rating": 0.7,
      "o": -0.8,
      "d": 1.5,
-     "min": 30.2
+     "min": 30.1
     },
     {
      "player": "Jalen Johnson",
@@ -70,14 +70,14 @@
      "rating": 0.1,
      "o": -0.0,
      "d": 0.1,
-     "min": 15.8
+     "min": 16.1
     },
     {
      "player": "Corey Kispert",
      "rating": -0.7,
      "o": 0.5,
      "d": -1.1,
-     "min": 12.6
+     "min": 12.4
     }
    ]
   },
@@ -497,7 +497,7 @@
   "DAL": {
    "roster": -1.66,
    "market": -2.41,
-   "prior": -2.03,
+   "prior": -2.04,
    "rotation": [
     {
      "player": "Cooper Flagg",
@@ -588,7 +588,7 @@
      "rating": 7.0,
      "o": 4.7,
      "d": 2.3,
-     "min": 34.8
+     "min": 34.7
     },
     {
      "player": "Jamal Murray",
@@ -679,14 +679,14 @@
      "rating": 1.6,
      "o": -0.1,
      "d": 1.8,
-     "min": 27.3
+     "min": 27.4
     },
     {
      "player": "Paul Reed",
      "rating": 2.3,
      "o": 0.3,
      "d": 2.0,
-     "min": 24.6
+     "min": 24.7
     },
     {
      "player": "Isaiah Joe",
@@ -714,7 +714,7 @@
      "rating": 0.1,
      "o": -1.2,
      "d": 1.3,
-     "min": 16.9
+     "min": 16.8
     },
     {
      "player": "John Collins",
@@ -735,7 +735,7 @@
      "rating": -0.4,
      "o": -1.0,
      "d": 0.6,
-     "min": 6.3
+     "min": 6.2
     }
    ]
   },
@@ -770,7 +770,7 @@
      "rating": 0.8,
      "o": 1.0,
      "d": -0.2,
-     "min": 26.2
+     "min": 26.3
     },
     {
      "player": "Moses Moody",
@@ -784,7 +784,7 @@
      "rating": 1.0,
      "o": 0.6,
      "d": 0.3,
-     "min": 22.3
+     "min": 22.4
     },
     {
      "player": "De'Anthony Melton",
@@ -798,7 +798,7 @@
      "rating": -0.6,
      "o": 0.2,
      "d": -0.8,
-     "min": 16.0
+     "min": 16.1
     },
     {
      "player": "Gary Payton II",
@@ -819,7 +819,7 @@
      "rating": -0.3,
      "o": -0.4,
      "d": 0.1,
-     "min": 3.7
+     "min": 3.6
     }
    ]
   },
@@ -945,7 +945,7 @@
      "rating": 0.5,
      "o": -0.8,
      "d": 1.3,
-     "min": 21.3
+     "min": 21.4
     },
     {
      "player": "Quenton Jackson",
@@ -973,7 +973,7 @@
      "rating": 0.2,
      "o": -1.2,
      "d": 1.4,
-     "min": 17.5
+     "min": 17.6
     },
     {
      "player": "Johnny Furphy",
@@ -1069,7 +1069,7 @@
    ]
   },
   "LAL": {
-   "roster": 2.97,
+   "roster": 2.96,
    "market": 1.67,
    "prior": 2.32,
    "rotation": [
@@ -1449,7 +1449,7 @@
      "rating": -0.0,
      "o": 0.0,
      "d": -0.1,
-     "min": 20.7
+     "min": 20.8
     },
     {
      "player": "Joan Beringer",
@@ -1967,7 +1967,7 @@
      "rating": 1.3,
      "o": 2.2,
      "d": -0.9,
-     "min": 29.6
+     "min": 29.7
     },
     {
      "player": "Donovan Clingan",
@@ -2016,7 +2016,7 @@
      "rating": -0.5,
      "o": -0.7,
      "d": 0.1,
-     "min": 3.2
+     "min": 3.1
     }
    ]
   },
@@ -2098,9 +2098,9 @@
    ]
   },
   "SAS": {
-   "roster": 5.26,
+   "roster": 5.28,
    "market": 7.04,
-   "prior": 6.15,
+   "prior": 6.16,
    "rotation": [
     {
      "player": "De'Aaron Fox",
@@ -2163,14 +2163,14 @@
      "rating": -0.6,
      "o": -1.5,
      "d": 0.9,
-     "min": 13.1
+     "min": 15.1
     },
     {
      "player": "Harrison Barnes",
      "rating": -1.1,
      "o": -0.9,
      "d": -0.2,
-     "min": 5.0
+     "min": 3.0
     }
    ]
   },
