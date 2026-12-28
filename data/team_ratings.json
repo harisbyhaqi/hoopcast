@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:15:45-05:00",
+ "generated": "2026-12-27T20:45:50-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -213,6 +213,13 @@
      "min": 19.5
     },
     {
+     "player": "Tyler Bilodeau",
+     "rating": -0.8,
+     "o": -0.4,
+     "d": -0.3,
+     "min": 19.1
+    },
+    {
      "player": "Danny Wolf",
      "rating": -0.9,
      "o": -1.2,
@@ -220,25 +227,18 @@
      "min": 19.0
     },
     {
-     "player": "Tyler Bilodeau",
-     "rating": -0.8,
-     "o": -0.4,
-     "d": -0.3,
-     "min": 18.9
-    },
-    {
      "player": "Grant Nelson",
      "rating": -0.8,
      "o": -1.5,
      "d": 0.7,
-     "min": 17.2
+     "min": 17.1
     },
     {
      "player": "Jordan Poole",
      "rating": -1.7,
      "o": -0.6,
      "d": -1.1,
-     "min": 16.3
+     "min": 16.2
     },
     {
      "player": "Egor Demin",
@@ -250,7 +250,7 @@
    ]
   },
   "CHA": {
-   "roster": -1.64,
+   "roster": -1.63,
    "market": -0.74,
    "prior": -1.19,
    "rotation": [
@@ -322,7 +322,7 @@
      "rating": -2.3,
      "o": -1.2,
      "d": -1.2,
-     "min": 12.0
+     "min": 11.9
     }
    ]
   },
@@ -411,7 +411,7 @@
    ]
   },
   "CLE": {
-   "roster": 0.54,
+   "roster": 0.55,
    "market": 2.59,
    "prior": 1.57,
    "rotation": [
@@ -483,7 +483,7 @@
      "rating": -1.8,
      "o": -0.7,
      "d": -1.1,
-     "min": 11.0
+     "min": 10.9
     },
     {
      "player": "Jaylon Tyson",
@@ -1288,7 +1288,7 @@
      "rating": -0.9,
      "o": 0.2,
      "d": -1.1,
-     "min": 18.8
+     "min": 18.7
     },
     {
      "player": "Keshad Johnson",
@@ -1321,9 +1321,9 @@
    ]
   },
   "MIL": {
-   "roster": -7.18,
+   "roster": -7.2,
    "market": -5.74,
-   "prior": -6.46,
+   "prior": -6.47,
    "rotation": [
     {
      "player": "Tyler Herro",
@@ -1351,14 +1351,14 @@
      "rating": 0.3,
      "o": 0.7,
      "d": -0.4,
-     "min": 26.6
+     "min": 26.1
     },
     {
      "player": "AJ Green",
      "rating": -0.3,
      "o": 0.5,
      "d": -0.8,
-     "min": 25.6
+     "min": 25.7
     },
     {
      "player": "Brayden Burries",
@@ -1379,7 +1379,7 @@
      "rating": -1.2,
      "o": -0.4,
      "d": -0.8,
-     "min": 17.2
+     "min": 17.3
     },
     {
      "player": "Pete Nance",
@@ -1400,14 +1400,14 @@
      "rating": -1.6,
      "o": -0.5,
      "d": -1.1,
-     "min": 4.3
+     "min": 4.8
     }
    ]
   },
   "MIN": {
    "roster": 5.5,
    "market": 2.59,
-   "prior": 4.05,
+   "prior": 4.04,
    "rotation": [
     {
      "player": "Anthony Edwards",
@@ -1624,7 +1624,7 @@
      "rating": -1.2,
      "o": -0.4,
      "d": -0.8,
-     "min": 13.7
+     "min": 13.6
     },
     {
      "player": "Tyler Kolek",
@@ -2021,7 +2021,7 @@
    ]
   },
   "SAC": {
-   "roster": -7.98,
+   "roster": -7.99,
    "market": -7.59,
    "prior": -7.79,
    "rotation": [
@@ -2037,7 +2037,7 @@
      "rating": -0.3,
      "o": -0.4,
      "d": 0.0,
-     "min": 32.4
+     "min": 32.3
     },
     {
      "player": "Darius Acuff Jr.",
@@ -2047,18 +2047,18 @@
      "min": 28.3
     },
     {
-     "player": "Dylan Cardwell",
-     "rating": 0.3,
-     "o": -1.4,
-     "d": 1.7,
-     "min": 25.9
-    },
-    {
      "player": "Precious Achiuwa",
      "rating": -0.6,
      "o": -0.7,
      "d": 0.1,
      "min": 25.9
+    },
+    {
+     "player": "Dylan Cardwell",
+     "rating": 0.3,
+     "o": -1.4,
+     "d": 1.7,
+     "min": 25.8
     },
     {
      "player": "Ben Simmons",
@@ -2093,7 +2093,7 @@
      "rating": -1.2,
      "o": -1.5,
      "d": 0.3,
-     "min": 16.4
+     "min": 16.5
     }
    ]
   },
@@ -2268,14 +2268,7 @@
      "rating": 0.1,
      "o": -0.2,
      "d": 0.3,
-     "min": 31.5
-    },
-    {
-     "player": "Kyle Filipowski",
-     "rating": 0.0,
-     "o": 0.1,
-     "d": -0.1,
-     "min": 25.8
+     "min": 31.4
     },
     {
      "player": "Jusuf Nurkic",
@@ -2283,6 +2276,13 @@
      "o": -1.9,
      "d": 1.6,
      "min": 25.8
+    },
+    {
+     "player": "Kyle Filipowski",
+     "rating": 0.0,
+     "o": 0.1,
+     "d": -0.1,
+     "min": 25.7
     },
     {
      "player": "Josh Green",

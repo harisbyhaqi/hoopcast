@@ -1,5 +1,19 @@
 [
  {
+  "kind": "cleared",
+  "team": "LAL",
+  "player": "Austin Reaves",
+  "from": "day-to-day",
+  "time": "2026-12-27T20:45:43-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "PHI",
+  "player": "Joel Embiid",
+  "from": "out",
+  "time": "2026-12-27T20:45:43-0500"
+ },
+ {
   "kind": "status_change",
   "team": "MEM",
   "player": "Kris Murray",
@@ -8063,22 +8077,6 @@
   "from": "out",
   "to": "day-to-day",
   "injury": "Knee Not Specified",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "IND",
-  "player": "T.J. McConnell",
-  "to": "out",
-  "injury": "Hamstring",
-  "time": "2026-12-02T18:45:43-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "LAC",
-  "player": "Rui Hachimura",
-  "to": "day-to-day",
-  "injury": "Hamstring",
   "time": "2026-12-02T18:45:43-0500"
  }
 ]

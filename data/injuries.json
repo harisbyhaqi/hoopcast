@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:15:39-0500",
+ "generated": "2026-12-27T20:45:43-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -530,17 +530,6 @@
    "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
   },
   {
-   "team": "LAL",
-   "player_id": "4066457",
-   "player": "Austin Reaves",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-28T00:07Z",
-   "comment": "Reaves (illness) is listed as questionable for Sunday's game against the Grizzlies."
-  },
-  {
    "team": "MEM",
    "player_id": "4594326",
    "player": "Kris Murray",
@@ -548,8 +537,8 @@
    "status_raw": "Out",
    "injury": "Back Soreness",
    "return_date": "2026-12-29",
-   "updated": "2026-12-28T01:15Z",
-   "comment": "Murray (back) is listed as questionable for Sunday's game against the Lakers."
+   "updated": "2026-12-28T01:14Z",
+   "comment": "Murray (back) is out for Sunday's game against the Lakers."
   },
   {
    "team": "MEM",
@@ -927,17 +916,6 @@
   },
   {
    "team": "PHI",
-   "player_id": "3059318",
-   "player": "Joel Embiid",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-27",
-   "updated": "2026-12-28T00:37Z",
-   "comment": "Embiid (ankle) is listed as questionable for Sunday's game against the Clippers."
-  },
-  {
-   "team": "PHI",
    "player_id": "1966",
    "player": "LeBron James",
    "status": "out",
@@ -1230,8 +1208,8 @@
    "status_raw": "Day-To-Day",
    "injury": "Head",
    "return_date": "2026-12-30",
-   "updated": "2026-12-28T01:03Z",
-   "comment": "Riley will come off the bench during Sunday's game against the Cavaliers."
+   "updated": "2026-12-28T01:02Z",
+   "comment": "Riley will not return to Sunday's game against the Cavaliers due to a migraine, Josh Robbins of The Athletic reports."
   },
   {
    "team": "WAS",
