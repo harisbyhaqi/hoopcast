@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T19:45:39-0500",
+ "generated": "2026-12-28T20:45:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -509,25 +509,25 @@
   },
   {
    "team": "LAL",
-   "player_id": "5113969",
-   "player": "Cameron Carr",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hip Bruise",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-28T15:55Z",
-   "comment": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
-  },
-  {
-   "team": "LAL",
    "player_id": "3945274",
    "player": "Luka Doncic",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Quadriceps Bruise",
    "return_date": "2026-12-29",
-   "updated": "2026-12-28T15:27Z",
-   "comment": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports."
+   "updated": "2026-12-29T01:19Z",
+   "comment": "Doncic (quadriceps) is listed as questionable for Tuesday's game against the Rockets."
+  },
+  {
+   "team": "LAL",
+   "player_id": "5113969",
+   "player": "Cameron Carr",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hip Bruise",
+   "return_date": "2026-12-31",
+   "updated": "2026-12-29T01:14Z",
+   "comment": "Carr (hip) is out for Tuesday's game against the Rockets."
   },
   {
    "team": "MEM",
@@ -883,14 +883,25 @@
   },
   {
    "team": "PHI",
+   "player_id": "3059318",
+   "player": "Joel Embiid",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle Sprain",
+   "return_date": "2026-12-29",
+   "updated": "2026-12-29T01:14Z",
+   "comment": "Embiid (ankle) is listed as questionable for Tuesday's game against the Kings."
+  },
+  {
+   "team": "PHI",
    "player_id": "1966",
    "player": "LeBron James",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-29",
-   "updated": "2026-12-28T15:28Z",
-   "comment": "James (back) has been ruled out for Sunday's game against the Clippers."
+   "updated": "2026-12-29T01:08Z",
+   "comment": "James (back) is listed as questionable for Tuesday's game against the Kings."
   },
   {
    "team": "PHI",
@@ -938,25 +949,14 @@
   },
   {
    "team": "POR",
-   "player_id": "4066211",
-   "player": "Robert Williams III",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Rest",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-28T15:25Z",
-   "comment": "Williams (rest) has been ruled out for Sunday's game against Detroit."
-  },
-  {
-   "team": "POR",
    "player_id": "5105565",
    "player": "Donovan Clingan",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Ankle",
+   "injury": "Ankle Sprain",
    "return_date": "2026-12-29",
-   "updated": "2026-12-28T02:15Z",
-   "comment": "Clingan will not return to Sunday's game against the Pistons due to a right ankle injury."
+   "updated": "2026-12-29T01:29Z",
+   "comment": "Clingan (ankle) is listed as questionable for Tuesday's game against the Nets."
   },
   {
    "team": "POR",
@@ -965,9 +965,9 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Calf Soreness",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-15T20:08Z",
-   "comment": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN."
+   "return_date": "2026-12-29",
+   "updated": "2026-12-29T01:24Z",
+   "comment": "Lillard (calf) is questionable to play in Tuesday's game against the Nets."
   },
   {
    "team": "POR",
@@ -995,12 +995,12 @@
    "team": "SAC",
    "player_id": "4395650",
    "player": "Leaky Black",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle Soreness",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-28T15:25Z",
-   "comment": "Black (ankle) won't play in Sunday's game against the Jazz."
+   "return_date": "2026-12-31",
+   "updated": "2026-12-29T00:58Z",
+   "comment": "Black (ankle) won't play in Tuesday's game against the 76ers."
   },
   {
    "team": "SAC",
