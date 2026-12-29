@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T10:00:44-0500",
+ "generated": "2026-12-28T19:15:42-0500",
  "teams": {
   "ATL": [
    {
@@ -777,12 +777,6 @@
     "player": "Trevon Brazile",
     "position": "F",
     "jersey": "7"
-   },
-   {
-    "player_id": "3978",
-    "player": "DeMar DeRozan",
-    "position": "G",
-    "jersey": "10"
    },
    {
     "player_id": "4065813",
