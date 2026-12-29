@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T22:15:41-0500",
+ "generated": "2026-12-28T23:00:42-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -319,6 +319,17 @@
    "return_date": "2027-01-10",
    "updated": "2026-12-26T22:11Z",
    "comment": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
+  },
+  {
+   "team": "GSW",
+   "player_id": "4897262",
+   "player": "Will Richard",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Back",
+   "return_date": "2026-12-30",
+   "updated": "2026-12-29T03:54Z",
+   "comment": "Richard won't return to Monday's game against the Suns due to lower back soreness."
   },
   {
    "team": "GSW",

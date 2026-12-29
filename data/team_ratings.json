@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T22:15:44-05:00",
+ "generated": "2026-12-28T23:00:47-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -89,7 +89,7 @@
    ]
   },
   "BOS": {
-   "roster": 6.52,
+   "roster": 6.51,
    "market": 3.7,
    "prior": 5.11,
    "rotation": [
@@ -427,7 +427,7 @@
      "rating": 3.3,
      "o": 4.1,
      "d": -0.9,
-     "min": 33.6
+     "min": 33.7
     },
     {
      "player": "James Harden",
@@ -490,7 +490,7 @@
      "rating": -1.9,
      "o": -0.8,
      "d": -1.1,
-     "min": 10.9
+     "min": 10.6
     },
     {
      "player": "Jaylon Tyson",
@@ -504,7 +504,7 @@
      "rating": -2.1,
      "o": -1.2,
      "d": -1.0,
-     "min": 0.6
+     "min": 0.8
     }
    ]
   },
@@ -1160,7 +1160,7 @@
    ]
   },
   "MEM": {
-   "roster": -0.54,
+   "roster": -0.55,
    "market": -4.63,
    "prior": -2.59,
    "rotation": [

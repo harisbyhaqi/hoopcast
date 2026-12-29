@@ -1,5 +1,13 @@
 [
  {
+  "kind": "injury_new",
+  "team": "GSW",
+  "player": "Will Richard",
+  "to": "out",
+  "injury": "Back",
+  "time": "2026-12-28T23:00:42-0500"
+ },
+ {
   "kind": "status_change",
   "team": "DEN",
   "player": "Rui Hachimura",
@@ -8052,13 +8060,6 @@
   "team": "PHI",
   "player": "LeBron James",
   "from": "day-to-day",
-  "time": "2026-12-03T19:15:37-0500"
- },
- {
-  "kind": "cleared",
-  "team": "POR",
-  "player": "Chris Youngblood",
-  "from": "out",
   "time": "2026-12-03T19:15:37-0500"
  }
 ]
