@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:00:38-0500",
+ "generated": "2026-12-29T18:45:51-0500",
  "teams": {
   "ATL": [
    {
@@ -999,10 +999,10 @@
     "jersey": "30"
    },
    {
-    "player_id": "6589",
-    "player": "Draymond Green",
+    "player_id": "6583",
+    "player": "Anthony Davis",
     "position": "F",
-    "jersey": "23"
+    "jersey": ""
    },
    {
     "player_id": "3213",
@@ -1035,12 +1035,6 @@
     "jersey": "8"
    },
    {
-    "player_id": "4432171",
-    "player": "Moses Moody",
-    "position": "G",
-    "jersey": "4"
-   },
-   {
     "player_id": "2990969",
     "player": "Georges Niang",
     "position": "F",
@@ -1057,12 +1051,6 @@
     "player": "Brandin Podziemski",
     "position": "G",
     "jersey": "2"
-   },
-   {
-    "player_id": "3102531",
-    "player": "Kristaps Porzingis",
-    "position": "C",
-    "jersey": "7"
    },
    {
     "player_id": "4897262",
@@ -3151,12 +3139,6 @@
     "jersey": "0"
    },
    {
-    "player_id": "6583",
-    "player": "Anthony Davis",
-    "position": "F",
-    "jersey": "23"
-   },
-   {
     "player_id": "5142718",
     "player": "AJ Dybantsa",
     "position": "F",
@@ -3173,6 +3155,12 @@
     "player": "Anthony Gill",
     "position": "F",
     "jersey": "16"
+   },
+   {
+    "player_id": "6589",
+    "player": "Draymond Green",
+    "position": "PF",
+    "jersey": ""
    },
    {
     "player_id": "5238230",
@@ -3193,10 +3181,22 @@
     "jersey": "22"
    },
    {
+    "player_id": "4432171",
+    "player": "Moses Moody",
+    "position": "G",
+    "jersey": ""
+   },
+   {
     "player_id": "5105841",
     "player": "Felix Okpara",
     "position": "F",
     "jersey": "34"
+   },
+   {
+    "player_id": "3102531",
+    "player": "Kristaps Porzingis",
+    "position": "C",
+    "jersey": ""
    },
    {
     "player_id": "5144126",
