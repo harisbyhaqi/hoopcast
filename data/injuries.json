@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T23:00:42-0500",
+ "generated": "2026-12-29T02:00:36-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -231,6 +231,17 @@
    "return_date": "2027-01-01",
    "updated": "2026-12-23T21:07Z",
    "comment": "Howard (knee) has been ruled out for Wednesday's game against the Kings."
+  },
+  {
+   "team": "DEN",
+   "player_id": "3936099",
+   "player": "Derrick Jones Jr.",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Groin Strain",
+   "return_date": "2026-12-31",
+   "updated": "2026-12-29T04:42Z",
+   "comment": "Jones is questionable to return to Monday's game against the Timberwolves due to a right adductor strain, Brendan Vogt of TheDNVR.com reports."
   },
   {
    "team": "DEN",
@@ -580,7 +591,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Toe Sprain",
-   "return_date": "2026-12-28",
+   "return_date": "2026-12-30",
    "updated": "2026-12-15T15:22Z",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers."
   },
