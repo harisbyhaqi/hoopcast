@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T20:45:38-0500",
+ "generated": "2026-12-28T22:15:41-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -234,6 +234,17 @@
   },
   {
    "team": "DEN",
+   "player_id": "4066648",
+   "player": "Rui Hachimura",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Illness",
+   "return_date": "2026-12-31",
+   "updated": "2026-12-29T02:05Z",
+   "comment": "Hachimura (illness) is out for Monday's matchup with Minnesota."
+  },
+  {
+   "team": "DEN",
    "player_id": "4698719",
    "player": "Trevon Brazile",
    "status": "out",
@@ -253,17 +264,6 @@
    "return_date": "2027-01-05",
    "updated": "2026-12-28T20:11Z",
    "comment": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves."
-  },
-  {
-   "team": "DEN",
-   "player_id": "4066648",
-   "player": "Rui Hachimura",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-28",
-   "updated": "2026-12-28T20:06Z",
-   "comment": "Hachimura (illness) is doubtful for Monday's game against Minnesota, per Vinny Benedetto of The Denver Gazette."
   },
   {
    "team": "DET",
