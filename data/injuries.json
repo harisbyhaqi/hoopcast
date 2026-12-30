@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T18:45:51-0500",
+ "generated": "2026-12-29T19:45:44-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -304,8 +304,8 @@
    "player": "Al Horford",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Rest",
-   "return_date": "2026-12-30",
+   "injury": "",
+   "return_date": null,
    "updated": "2026-12-29T15:23Z",
    "comment": "Horford will not play in Monday's game against the Suns for rest purposes, Nick Friedell of The Athletic reports."
   },
@@ -316,7 +316,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Knee Bruise",
-   "return_date": "2026-12-30",
+   "return_date": "2027-01-02",
    "updated": "2026-12-29T15:23Z",
    "comment": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day."
   },
@@ -338,7 +338,7 @@
    "status": "out",
    "status_raw": "Out",
    "injury": "Knee Soreness",
-   "return_date": "2026-12-30",
+   "return_date": "2027-01-02",
    "updated": "2026-12-28T04:40Z",
    "comment": "Head coach Steve Kerr stated postgame Sunday that Melton (knee) is out for Monday's game against the Suns, Nick Friedell of The Athletic reports."
   },
@@ -454,6 +454,17 @@
   },
   {
    "team": "MEM",
+   "player_id": "4594326",
+   "player": "Kris Murray",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Back Soreness",
+   "return_date": "2027-01-03",
+   "updated": "2026-12-30T00:14Z",
+   "comment": "Murray (back) has been ruled out for Tuesday's game against the Spurs."
+  },
+  {
+   "team": "MEM",
    "player_id": "4593016",
    "player": "Quinten Post",
    "status": "out",
@@ -462,17 +473,6 @@
    "return_date": "2027-01-05",
    "updated": "2026-12-28T23:28Z",
    "comment": "Post (ankle) has been ruled out for Tuesday's game against the Spurs."
-  },
-  {
-   "team": "MEM",
-   "player_id": "4594326",
-   "player": "Kris Murray",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back Soreness",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-28T23:21Z",
-   "comment": "Murray (back) is questionable for Tuesday's game versus the Spurs."
   },
   {
    "team": "MEM",
@@ -971,28 +971,6 @@
   },
   {
    "team": "SAS",
-   "player_id": "3134916",
-   "player": "Jordan McLaughlin",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-28T23:05Z",
-   "comment": "McLaughlin (illness) is questionable for Tuesday's game against the Grizzlies."
-  },
-  {
-   "team": "SAS",
-   "player_id": "5104157",
-   "player": "Victor Wembanyama",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-29",
-   "updated": "2026-12-28T23:03Z",
-   "comment": "Wembanyama (left ankle sprain) is questionable for Tuesday's game against the Grizzlies."
-  },
-  {
-   "team": "SAS",
    "player_id": "5105337",
    "player": "Maliq Brown",
    "status": "day-to-day",
@@ -1094,23 +1072,12 @@
    "team": "UTA",
    "player_id": "3102530",
    "player": "Jusuf Nurkic",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Foot",
-   "return_date": "2026-12-30",
-   "updated": "2026-12-28T15:24Z",
-   "comment": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
-  },
-  {
-   "team": "UTA",
-   "player_id": "4065663",
-   "player": "Josh Okogie",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-30",
-   "updated": "2026-12-28T00:34Z",
-   "comment": "Okogie will not return to Sunday's game against the Kings due to a back injury."
+   "return_date": "2027-01-01",
+   "updated": "2026-12-30T00:05Z",
+   "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
   },
   {
    "team": "UTA",
