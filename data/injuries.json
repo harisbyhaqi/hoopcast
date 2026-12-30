@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:15:39-0500",
+ "generated": "2026-12-29T23:00:43-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -511,12 +511,23 @@
    "team": "MIL",
    "player_id": "4591725",
    "player": "Ryan Rollins",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2026-12-31",
-   "updated": "2026-12-29T18:08Z",
+   "updated": "2026-12-30T03:46Z",
    "comment": "Rollins (lumbar spine spasm) is out for Tuesday's game against the Thunder."
+  },
+  {
+   "team": "MIL",
+   "player_id": "3134907",
+   "player": "Kyle Kuzma",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Abdomen Soreness",
+   "return_date": "2026-12-31",
+   "updated": "2026-12-30T03:46Z",
+   "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
   },
   {
    "team": "MIL",
@@ -528,17 +539,6 @@
    "return_date": "2027-01-05",
    "updated": "2026-12-28T20:51Z",
    "comment": "Jaquez (ankle) has been ruled out for Tuesday's game against the Thunder."
-  },
-  {
-   "team": "MIL",
-   "player_id": "3134907",
-   "player": "Kyle Kuzma",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Abdomen Soreness",
-   "return_date": "2026-12-31",
-   "updated": "2026-12-28T20:49Z",
-   "comment": "Kuzma (right external oblique muscle strain) is out for Tuesday's game against the Thunder."
   },
   {
    "team": "MIL",

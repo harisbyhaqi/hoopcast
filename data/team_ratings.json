@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:15:44-05:00",
+ "generated": "2026-12-29T23:00:50-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -418,7 +418,7 @@
    ]
   },
   "CLE": {
-   "roster": 0.74,
+   "roster": 0.73,
    "market": 2.59,
    "prior": 1.66,
    "rotation": [
@@ -511,7 +511,7 @@
      "rating": 2.8,
      "o": 2.8,
      "d": -0.1,
-     "min": 34.0
+     "min": 34.1
     },
     {
      "player": "Kyrie Irving",
@@ -567,7 +567,7 @@
      "rating": -1.3,
      "o": -0.9,
      "d": -0.5,
-     "min": 15.8
+     "min": 15.9
     },
     {
      "player": "Marcus Sasser",
@@ -581,7 +581,7 @@
      "rating": -1.4,
      "o": -0.5,
      "d": -1.0,
-     "min": 1.5
+     "min": 1.4
     }
    ]
   },
@@ -824,7 +824,7 @@
    ]
   },
   "HOU": {
-   "roster": 5.85,
+   "roster": 5.84,
    "market": 2.41,
    "prior": 4.13,
    "rotation": [
@@ -901,7 +901,7 @@
    ]
   },
   "IND": {
-   "roster": 0.2,
+   "roster": 0.19,
    "market": 1.11,
    "prior": 0.65,
    "rotation": [
@@ -1162,7 +1162,7 @@
      "rating": 1.4,
      "o": 1.9,
      "d": -0.5,
-     "min": 29.1
+     "min": 29.2
     },
     {
      "player": "Ty Jerome",
@@ -1207,18 +1207,18 @@
      "min": 19.6
     },
     {
-     "player": "Cameron Boozer",
-     "rating": -0.3,
-     "o": -0.0,
-     "d": -0.3,
-     "min": 18.5
-    },
-    {
      "player": "Scotty Pippen Jr.",
      "rating": -0.1,
      "o": -0.2,
      "d": 0.2,
      "min": 18.5
+    },
+    {
+     "player": "Cameron Boozer",
+     "rating": -0.3,
+     "o": -0.0,
+     "d": -0.3,
+     "min": 18.4
     },
     {
      "player": "Jaylen Wells",
@@ -1232,7 +1232,7 @@
      "rating": -0.7,
      "o": -0.3,
      "d": -0.4,
-     "min": 12.0
+     "min": 12.1
     }
    ]
   },
@@ -1295,7 +1295,7 @@
      "rating": -0.8,
      "o": 0.1,
      "d": -0.9,
-     "min": 17.7
+     "min": 17.6
     },
     {
      "player": "Klay Thompson",
@@ -1316,12 +1316,12 @@
      "rating": -1.2,
      "o": -0.3,
      "d": -0.9,
-     "min": 10.6
+     "min": 10.7
     }
    ]
   },
   "MIL": {
-   "roster": -7.34,
+   "roster": -7.35,
    "market": -5.74,
    "prior": -6.54,
    "rotation": [
@@ -1351,7 +1351,7 @@
      "rating": 0.3,
      "o": 0.8,
      "d": -0.4,
-     "min": 26.1
+     "min": 25.7
     },
     {
      "player": "AJ Green",
@@ -1365,7 +1365,7 @@
      "rating": -0.5,
      "o": 0.1,
      "d": -0.6,
-     "min": 24.5
+     "min": 24.7
     },
     {
      "player": "Jaime Jaquez Jr.",
@@ -1400,7 +1400,7 @@
      "rating": -1.0,
      "o": -0.9,
      "d": -0.1,
-     "min": 5.7
+     "min": 5.9
     }
    ]
   },
@@ -1638,7 +1638,7 @@
   "OKC": {
    "roster": 7.39,
    "market": 7.22,
-   "prior": 7.3,
+   "prior": 7.31,
    "rotation": [
     {
      "player": "Shai Gilgeous-Alexander",
@@ -1708,7 +1708,7 @@
      "rating": 0.0,
      "o": 1.3,
      "d": -1.3,
-     "min": 12.5
+     "min": 12.4
     }
    ]
   },
@@ -1790,7 +1790,7 @@
    ]
   },
   "PHI": {
-   "roster": 0.31,
+   "roster": 0.3,
    "market": 3.52,
    "prior": 1.91,
    "rotation": [
@@ -2098,9 +2098,9 @@
    ]
   },
   "SAS": {
-   "roster": 5.46,
+   "roster": 5.48,
    "market": 7.04,
-   "prior": 6.25,
+   "prior": 6.26,
    "rotation": [
     {
      "player": "De'Aaron Fox",
@@ -2114,7 +2114,7 @@
      "rating": 6.4,
      "o": 3.9,
      "d": 2.5,
-     "min": 32.4
+     "min": 32.3
     },
     {
      "player": "Stephon Castle",
@@ -2135,7 +2135,7 @@
      "rating": 1.9,
      "o": 1.9,
      "d": 0.0,
-     "min": 27.1
+     "min": 27.2
     },
     {
      "player": "Tobias Harris",
@@ -2159,18 +2159,18 @@
      "min": 18.3
     },
     {
-     "player": "Luke Kornet",
-     "rating": -0.5,
-     "o": -1.5,
-     "d": 1.0,
-     "min": 13.1
-    },
-    {
      "player": "Ja'Kobi Gillespie",
      "rating": -0.3,
      "o": -0.6,
      "d": 0.3,
-     "min": 7.0
+     "min": 13.2
+    },
+    {
+     "player": "Luke Kornet",
+     "rating": -0.5,
+     "o": -1.5,
+     "d": 1.0,
+     "min": 6.8
     }
    ]
   },
@@ -2252,7 +2252,7 @@
    ]
   },
   "UTA": {
-   "roster": -5.55,
+   "roster": -5.56,
    "market": -2.04,
    "prior": -3.8,
    "rotation": [
