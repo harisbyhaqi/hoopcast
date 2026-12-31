@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:45:43-05:00",
+ "generated": "2026-12-30T21:45:49-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -693,7 +693,7 @@
      "rating": 1.8,
      "o": -0.1,
      "d": 1.9,
-     "min": 27.4
+     "min": 27.3
     },
     {
      "player": "Paul Reed",
@@ -728,7 +728,7 @@
      "rating": 0.1,
      "o": -1.1,
      "d": 1.2,
-     "min": 16.8
+     "min": 16.9
     },
     {
      "player": "John Collins",
@@ -1512,7 +1512,7 @@
      "rating": 1.5,
      "o": 2.2,
      "d": -0.7,
-     "min": 32.4
+     "min": 32.5
     },
     {
      "player": "Herbert Jones",
@@ -1561,14 +1561,14 @@
      "rating": -0.9,
      "o": -0.6,
      "d": -0.3,
-     "min": 16.0
+     "min": 16.1
     },
     {
      "player": "Jeremiah Fears",
      "rating": -1.9,
      "o": -0.8,
      "d": -1.1,
-     "min": 11.3
+     "min": 11.4
     }
    ]
   },
@@ -1881,7 +1881,7 @@
    ]
   },
   "PHX": {
-   "roster": -3.1,
+   "roster": -3.09,
    "market": -0.19,
    "prior": -1.64,
    "rotation": [
