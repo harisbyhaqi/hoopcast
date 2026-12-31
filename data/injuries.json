@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-31T15:45:37-0500",
+ "generated": "2026-12-31T17:45:37-0500",
  "injuries": [
   {
    "team": "ATL",
    "player_id": "3146557",
    "player": "Jock Landale",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Knee Inflammation",
    "return_date": "2027-01-02",
-   "updated": "2026-12-31T19:14Z",
+   "updated": "2026-12-31T22:31Z",
    "comment": "Landale (knee) has been ruled out for Thursday's game against the Bucks."
   },
   {
@@ -93,11 +93,11 @@
    "team": "CHA",
    "player_id": "4066218",
    "player": "Grant Williams",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Personal",
    "return_date": "2027-01-02",
-   "updated": "2026-12-31T15:06Z",
+   "updated": "2026-12-31T22:18Z",
    "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
   },
   {
@@ -322,6 +322,17 @@
   },
   {
    "team": "GSW",
+   "player_id": "4709138",
+   "player": "Brandin Podziemski",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Oblique Strain",
+   "return_date": "2027-01-15",
+   "updated": "2026-12-31T21:39Z",
+   "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN."
+  },
+  {
+   "team": "GSW",
    "player_id": "3134903",
    "player": "Gary Payton II",
    "status": "day-to-day",
@@ -352,17 +363,6 @@
    "return_date": "2027-01-02",
    "updated": "2026-12-31T05:43Z",
    "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports."
-  },
-  {
-   "team": "GSW",
-   "player_id": "4709138",
-   "player": "Brandin Podziemski",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Hip",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-31T05:41Z",
-   "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes."
   },
   {
    "team": "GSW",
@@ -467,11 +467,11 @@
    "team": "LAC",
    "player_id": "5075626",
    "player": "Baba Miller",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Foot",
    "return_date": "2027-01-01",
-   "updated": "2026-12-31T18:36Z",
+   "updated": "2026-12-31T22:32Z",
    "comment": "Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports."
   },
   {
@@ -610,11 +610,11 @@
    "team": "MIL",
    "player_id": "4591725",
    "player": "Ryan Rollins",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2027-01-01",
-   "updated": "2026-12-30T21:53Z",
+   "updated": "2026-12-31T22:31Z",
    "comment": "Rollins (lumbar spine spasm) is out for Thursday's game against the Hawks."
   },
   {
@@ -1147,6 +1147,17 @@
   },
   {
    "team": "TOR",
+   "player_id": "3134908",
+   "player": "Jakob Poeltl",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ribs Bruise",
+   "return_date": "2027-01-01",
+   "updated": "2026-12-31T21:19Z",
+   "comment": "Poeltl (rib) is listed as questionable for Friday's game against the Clippers."
+  },
+  {
+   "team": "TOR",
    "player_id": "4395724",
    "player": "Immanuel Quickley",
    "status": "day-to-day",
@@ -1263,8 +1274,30 @@
    "status_raw": "Day-To-Day",
    "injury": "Head",
    "return_date": "2027-01-01",
-   "updated": "2026-12-31T04:01Z",
-   "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
+   "updated": "2026-12-31T21:55Z",
+   "comment": "Riley (head) is listed as questionable for Friday's game against the Spurs."
+  },
+  {
+   "team": "WAS",
+   "player_id": "5160992",
+   "player": "Alex Sarr",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Thumb Sprain",
+   "return_date": "2027-01-01",
+   "updated": "2026-12-31T21:52Z",
+   "comment": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs."
+  },
+  {
+   "team": "WAS",
+   "player_id": "5174563",
+   "player": "Kyshawn George",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Groin Soreness",
+   "return_date": "2027-01-03",
+   "updated": "2026-12-31T21:49Z",
+   "comment": "George (right groin strain) is out for Friday's game against the Spurs."
   },
   {
    "team": "WAS",
@@ -1276,17 +1309,6 @@
    "return_date": "2027-01-05",
    "updated": "2026-12-30T19:12Z",
    "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
-  },
-  {
-   "team": "WAS",
-   "player_id": "5174563",
-   "player": "Kyshawn George",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Groin Soreness",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-30T17:50Z",
-   "comment": "George (groin) has been ruled out for Wednesday's game against Toronto."
   },
   {
    "team": "WAS",
