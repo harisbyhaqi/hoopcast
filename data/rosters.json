@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:45:39-0500",
+ "generated": "2026-12-31T15:45:37-0500",
  "teams": {
   "ATL": [
    {
@@ -3154,7 +3154,7 @@
     "player_id": "6589",
     "player": "Draymond Green",
     "position": "PF",
-    "jersey": ""
+    "jersey": "23"
    },
    {
     "player_id": "5238230",
@@ -3178,7 +3178,7 @@
     "player_id": "4432171",
     "player": "Moses Moody",
     "position": "G",
-    "jersey": ""
+    "jersey": "4"
    },
    {
     "player_id": "5105841",

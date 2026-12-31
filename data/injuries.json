@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T14:45:39-0500",
+ "generated": "2026-12-31T15:45:37-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -476,17 +476,6 @@
   },
   {
    "team": "LAC",
-   "player_id": "4396907",
-   "player": "Darius Garland",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2026-12-31",
-   "updated": "2026-12-30T22:07Z",
-   "comment": "Garland (ankle) is questionable for Thursday's game in Cleveland."
-  },
-  {
-   "team": "LAC",
    "player_id": "6580",
    "player": "Bradley Beal",
    "status": "out",
@@ -770,6 +759,39 @@
    "return_date": "2026-12-31",
    "updated": "2026-12-31T19:04Z",
    "comment": "Porter (illness) is questionable for Thursday's game against the Lakers."
+  },
+  {
+   "team": "NYK",
+   "player_id": "3914044",
+   "player": "Landry Shamet",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Calf",
+   "return_date": "2027-01-02",
+   "updated": "2026-12-31T20:07Z",
+   "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
+  },
+  {
+   "team": "NYK",
+   "player_id": "3934672",
+   "player": "Jalen Brunson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Neck",
+   "return_date": "2026-12-31",
+   "updated": "2026-12-31T20:04Z",
+   "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
+  },
+  {
+   "team": "NYK",
+   "player_id": "3934719",
+   "player": "OG Anunoby",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Toe",
+   "return_date": "2027-01-02",
+   "updated": "2026-12-31T20:04Z",
+   "comment": "Anunoby (left toe sprain) is out for Thursday's game against the Suns."
   },
   {
    "team": "NYK",

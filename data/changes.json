@@ -1,6 +1,37 @@
 [
  {
   "kind": "injury_new",
+  "team": "NYK",
+  "player": "Landry Shamet",
+  "to": "out",
+  "injury": "Calf",
+  "time": "2026-12-31T15:45:37-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "NYK",
+  "player": "Jalen Brunson",
+  "to": "day-to-day",
+  "injury": "Neck",
+  "time": "2026-12-31T15:45:37-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "NYK",
+  "player": "OG Anunoby",
+  "to": "out",
+  "injury": "Toe",
+  "time": "2026-12-31T15:45:37-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "LAC",
+  "player": "Darius Garland",
+  "from": "out",
+  "time": "2026-12-31T15:45:37-0500"
+ },
+ {
+  "kind": "injury_new",
   "team": "ATL",
   "player": "Jock Landale",
   "to": "out",
@@ -8060,34 +8091,6 @@
   "team": "MIA",
   "player": "Klay Thompson",
   "from": "day-to-day",
-  "time": "2026-12-10T18:45:35-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MIN",
-  "player": "Terrence Shannon Jr.",
-  "from": "day-to-day",
-  "time": "2026-12-10T18:45:35-0500"
- },
- {
-  "kind": "cleared",
-  "team": "PHI",
-  "player": "Adem Bona",
-  "from": "day-to-day",
-  "time": "2026-12-10T18:45:35-0500"
- },
- {
-  "kind": "cleared",
-  "team": "POR",
-  "player": "Yang Hansen",
-  "from": "out",
-  "time": "2026-12-10T18:45:35-0500"
- },
- {
-  "kind": "cleared",
-  "team": "TOR",
-  "player": "RJ Barrett",
-  "from": "out",
   "time": "2026-12-10T18:45:35-0500"
  }
 ]
