@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T19:45:47-0500",
+ "generated": "2026-12-30T20:45:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -289,6 +289,17 @@
   },
   {
    "team": "GSW",
+   "player_id": "3975",
+   "player": "Stephen Curry",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Bruise",
+   "return_date": "2027-01-02",
+   "updated": "2026-12-31T01:26Z",
+   "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports."
+  },
+  {
+   "team": "GSW",
    "player_id": "3134903",
    "player": "Gary Payton II",
    "status": "out",
@@ -300,17 +311,6 @@
   },
   {
    "team": "GSW",
-   "player_id": "4897262",
-   "player": "Will Richard",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2026-12-30",
-   "updated": "2026-12-30T00:48Z",
-   "comment": "Richard (back) is listed as questionable for Wednesday's game against the Rockets."
-  },
-  {
-   "team": "GSW",
    "player_id": "4066436",
    "player": "De'Anthony Melton",
    "status": "out",
@@ -319,17 +319,6 @@
    "return_date": "2027-01-02",
    "updated": "2026-12-30T00:37Z",
    "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
-  },
-  {
-   "team": "GSW",
-   "player_id": "3975",
-   "player": "Stephen Curry",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee Bruise",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-30T00:36Z",
-   "comment": "Curry (knee) has been ruled out for Wednesday's game against Houston."
   },
   {
    "team": "GSW",
@@ -360,7 +349,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Thigh",
-   "return_date": "2026-12-30",
+   "return_date": "2027-01-01",
    "updated": "2026-12-30T21:26Z",
    "comment": "Eason (thigh) is questionable to play Wednesday against the Warriors."
   },
@@ -718,6 +707,17 @@
   },
   {
    "team": "NYK",
+   "player_id": "4431823",
+   "player": "Miles McBride",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Groin",
+   "return_date": "2027-01-09",
+   "updated": "2026-12-31T01:18Z",
+   "comment": "McBride (groin) will not travel with the Knicks for the entirety of an upcoming six-game road trip, Stefan Bondy of The New York Post reports."
+  },
+  {
+   "team": "NYK",
    "player_id": "5289900",
    "player": "Mohamed Diawara",
    "status": "out",
@@ -726,17 +726,6 @@
    "return_date": "2027-01-06",
    "updated": "2026-12-30T23:20Z",
    "comment": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz."
-  },
-  {
-   "team": "NYK",
-   "player_id": "4431823",
-   "player": "Miles McBride",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Groin",
-   "return_date": "2027-01-06",
-   "updated": "2026-12-29T22:34Z",
-   "comment": "McBride (groin) is out for Wednesday's game against the Jazz."
   },
   {
    "team": "NYK",
@@ -971,25 +960,36 @@
   },
   {
    "team": "SAC",
-   "player_id": "3137259",
-   "player": "Gabe Vincent",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-31",
-   "updated": "2026-12-30T05:19Z",
-   "comment": "Vincent (knee) won't return to Tuesday's game against the Sixers after injuring his right knee, Sean Cunningham of Fox 40 Sacramento reports."
-  },
-  {
-   "team": "SAC",
    "player_id": "4395650",
    "player": "Leaky Black",
    "status": "out",
    "status_raw": "Out",
    "injury": "Foot Soreness",
+   "return_date": "2027-01-08",
+   "updated": "2026-12-31T01:07Z",
+   "comment": "Black (foot) will remain on the inactive list for Thursday's game versus the Nets."
+  },
+  {
+   "team": "SAC",
+   "player_id": "3137259",
+   "player": "Gabe Vincent",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee",
+   "return_date": "2027-01-15",
+   "updated": "2026-12-31T01:04Z",
+   "comment": "Vincent (knee) is on the inactive list for Thursday's game against the Nets."
+  },
+  {
+   "team": "SAC",
+   "player_id": "4065732",
+   "player": "De'Andre Hunter",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hip Soreness",
    "return_date": "2026-12-31",
-   "updated": "2026-12-29T00:58Z",
-   "comment": "Black (ankle) won't play in Tuesday's game against the 76ers."
+   "updated": "2026-12-31T01:04Z",
+   "comment": "Hunter is questionable for Thursday's game against the Nets due to right hip soreness."
   },
   {
    "team": "SAC",
@@ -999,8 +999,8 @@
    "status_raw": "Out",
    "injury": "Ankle",
    "return_date": "2026-12-31",
-   "updated": "2026-12-24T01:01Z",
-   "comment": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
+   "updated": "2026-12-31T01:00Z",
+   "comment": "Murray (ankle) is listed as questionable for Thursday's game against the Nets."
   },
   {
    "team": "SAC",
@@ -1105,12 +1105,12 @@
    "team": "UTA",
    "player_id": "4397077",
    "player": "Jaxson Hayes",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2026-12-30",
-   "updated": "2026-12-30T18:33Z",
-   "comment": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks."
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Tendinitis",
+   "return_date": "2027-01-01",
+   "updated": "2026-12-31T01:09Z",
+   "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks."
   },
   {
    "team": "UTA",
