@@ -1,6 +1,148 @@
 [
  {
   "kind": "status_change",
+  "team": "BOS",
+  "player": "Devin Carter",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Wrist Sprain",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "GSW",
+  "player": "Gary Payton II",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Knee",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "GSW",
+  "player": "Anthony Davis",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Not Injury Related",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "GSW",
+  "player": "Stephen Curry",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Knee Bruise",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "GSW",
+  "player": "Brandin Podziemski",
+  "to": "day-to-day",
+  "injury": "Hip",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "HOU",
+  "player": "Fred VanVleet",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Knee",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "HOU",
+  "player": "Tari Eason",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Thigh",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "HOU",
+  "player": "Kevin Durant",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Rest",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "NOP",
+  "player": "Michael Porter Jr.",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "NOP",
+  "player": "Saddiq Bey",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "PHI",
+  "player": "VJ Edgecombe",
+  "to": "day-to-day",
+  "injury": "Back",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHI",
+  "player": "LeBron James",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Back",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHI",
+  "player": "Joel Embiid",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "TOR",
+  "player": "Immanuel Quickley",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Finger",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "UTA",
+  "player": "Jaxson Hayes",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Knee Tendinitis",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "WAS",
+  "player": "Will Riley",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Head",
+  "time": "2026-12-31T02:00:40-0500"
+ },
+ {
+  "kind": "status_change",
   "team": "HOU",
   "player": "Tari Eason",
   "from": "day-to-day",
@@ -7947,130 +8089,5 @@
   "player": "Dejounte Murray",
   "from": "out",
   "time": "2026-12-09T23:00:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "WAS",
-  "player": "Deandre Ayton",
-  "from": "day-to-day",
-  "time": "2026-12-09T23:00:31-0500"
- },
- {
-  "kind": "released",
-  "team": "WAS",
-  "player": "Reece Beekman",
-  "time": "2026-12-09T02:00:35-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MEM",
-  "player": "Ty Jerome",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Hamstring Strain",
-  "time": "2026-12-09T02:00:35-0500"
- },
- {
-  "kind": "status_change",
-  "team": "SAS",
-  "player": "Luke Kornet",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Personal",
-  "time": "2026-12-09T02:00:35-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAS",
-  "player": "Keldon Johnson",
-  "to": "day-to-day",
-  "injury": "Hamstring",
-  "time": "2026-12-09T02:00:35-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAS",
-  "player": "Dylan Harper",
-  "to": "day-to-day",
-  "injury": "Ankle",
-  "time": "2026-12-08T23:00:37-0500"
- },
- {
-  "kind": "released",
-  "team": "CLE",
-  "player": "Riley Minix",
-  "time": "2026-12-08T21:15:43-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MEM",
-  "player": "Cedric Coward",
-  "from": "day-to-day",
-  "time": "2026-12-08T21:15:43-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MEM",
-  "player": "Scotty Pippen Jr.",
-  "from": "out",
-  "time": "2026-12-08T21:15:43-0500"
- },
- {
-  "kind": "signed",
-  "team": "WAS",
-  "player": "John Ukomadu",
-  "time": "2026-12-08T18:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "GSW",
-  "player": "Gary Payton II",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Knee",
-  "time": "2026-12-08T18:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "LAL",
-  "player": "Luka Doncic",
-  "to": "day-to-day",
-  "injury": "Calf",
-  "time": "2026-12-08T18:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "LAL",
-  "player": "Austin Reaves",
-  "to": "day-to-day",
-  "injury": "Heel",
-  "time": "2026-12-08T18:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MEM",
-  "player": "Ty Jerome",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hamstring Strain",
-  "time": "2026-12-08T18:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "NOP",
-  "player": "Karlo Matkovic",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Achilles Soreness",
-  "time": "2026-12-08T18:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "NOP",
-  "player": "Bennedict Mathurin",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Foot",
-  "time": "2026-12-08T18:45:42-0500"
  }
 ]

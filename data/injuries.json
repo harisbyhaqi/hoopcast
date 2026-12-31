@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:00:44-0500",
+ "generated": "2026-12-31T02:00:40-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -60,11 +60,11 @@
    "team": "BOS",
    "player_id": "4433188",
    "player": "Devin Carter",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Wrist Sprain",
    "return_date": "2027-01-01",
-   "updated": "2026-12-30T18:08Z",
+   "updated": "2026-12-31T03:59Z",
    "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
   },
   {
@@ -289,25 +289,47 @@
   },
   {
    "team": "GSW",
+   "player_id": "3134903",
+   "player": "Gary Payton II",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee",
+   "return_date": "2027-01-02",
+   "updated": "2026-12-31T05:43Z",
+   "comment": "Payton (knee) is out for Wednesday's game against the Rockets."
+  },
+  {
+   "team": "GSW",
+   "player_id": "6583",
+   "player": "Anthony Davis",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Not Injury Related",
+   "return_date": "2027-01-02",
+   "updated": "2026-12-31T05:43Z",
+   "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
+  },
+  {
+   "team": "GSW",
    "player_id": "3975",
    "player": "Stephen Curry",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Knee Bruise",
    "return_date": "2027-01-02",
-   "updated": "2026-12-31T01:26Z",
+   "updated": "2026-12-31T05:43Z",
    "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports."
   },
   {
    "team": "GSW",
-   "player_id": "3134903",
-   "player": "Gary Payton II",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee",
+   "player_id": "4709138",
+   "player": "Brandin Podziemski",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Hip",
    "return_date": "2027-01-02",
-   "updated": "2026-12-30T23:49Z",
-   "comment": "Payton (knee) is out for Wednesday's game against the Rockets."
+   "updated": "2026-12-31T05:41Z",
+   "comment": "Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes."
   },
   {
    "team": "GSW",
@@ -322,17 +344,6 @@
   },
   {
    "team": "GSW",
-   "player_id": "6583",
-   "player": "Anthony Davis",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Not Injury Related",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-29T23:25Z",
-   "comment": "Davis (trade pending) will not play in Wednesday's game against the Rockets, Anthony Slater of ESPN.com reports."
-  },
-  {
-   "team": "GSW",
    "player_id": "6430",
    "player": "Jimmy Butler III",
    "status": "out",
@@ -344,35 +355,35 @@
   },
   {
    "team": "HOU",
-   "player_id": "4433192",
-   "player": "Tari Eason",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Thigh",
+   "player_id": "2991230",
+   "player": "Fred VanVleet",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee",
    "return_date": "2027-01-01",
-   "updated": "2026-12-31T01:44Z",
-   "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports."
+   "updated": "2026-12-31T05:43Z",
+   "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
   },
   {
    "team": "HOU",
-   "player_id": "2991230",
-   "player": "Fred VanVleet",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Knee",
+   "player_id": "4433192",
+   "player": "Tari Eason",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Thigh",
    "return_date": "2027-01-01",
-   "updated": "2026-12-30T21:23Z",
-   "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
+   "updated": "2026-12-31T05:43Z",
+   "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports."
   },
   {
    "team": "HOU",
    "player_id": "3202",
    "player": "Kevin Durant",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Rest",
    "return_date": "2027-01-01",
-   "updated": "2026-12-30T21:19Z",
+   "updated": "2026-12-31T05:43Z",
    "comment": "Durant (rest) is out for Wednesday's game against the Warriors."
   },
   {
@@ -525,7 +536,7 @@
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Toe Sprain",
-   "return_date": "2026-12-30",
+   "return_date": "2027-01-02",
    "updated": "2026-12-15T15:22Z",
    "comment": "Lovering will come off the bench in Tuesday's tilt with the 76ers."
   },
@@ -676,22 +687,22 @@
    "team": "NOP",
    "player_id": "4278104",
    "player": "Michael Porter Jr.",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-12-31",
-   "updated": "2026-12-30T22:08Z",
+   "updated": "2026-12-31T04:02Z",
    "comment": "Porter (illness) has been ruled out for Wednesday's game against the Pistons."
   },
   {
    "team": "NOP",
    "player_id": "4397136",
    "player": "Saddiq Bey",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Illness",
    "return_date": "2026-12-31",
-   "updated": "2026-12-30T17:12Z",
+   "updated": "2026-12-31T04:02Z",
    "comment": "Bey (illness) has been ruled out for Wednesday's game against Detroit."
   },
   {
@@ -850,25 +861,36 @@
   },
   {
    "team": "PHI",
-   "player_id": "3059318",
-   "player": "Joel Embiid",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle",
+   "player_id": "5124612",
+   "player": "VJ Edgecombe",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Back",
    "return_date": "2027-01-01",
-   "updated": "2026-12-30T20:06Z",
-   "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
+   "updated": "2026-12-31T04:44Z",
+   "comment": "Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix."
   },
   {
    "team": "PHI",
    "player_id": "1966",
    "player": "LeBron James",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2027-01-01",
-   "updated": "2026-12-30T20:04Z",
+   "updated": "2026-12-31T04:41Z",
    "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
+  },
+  {
+   "team": "PHI",
+   "player_id": "3059318",
+   "player": "Joel Embiid",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2027-01-01",
+   "updated": "2026-12-31T04:41Z",
+   "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
   },
   {
    "team": "PHI",
@@ -1050,11 +1072,11 @@
    "team": "TOR",
    "player_id": "4395724",
    "player": "Immanuel Quickley",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Finger",
    "return_date": "2027-01-01",
-   "updated": "2026-12-30T23:04Z",
+   "updated": "2026-12-31T04:00Z",
    "comment": "Quickley (finger) is out for Wednesday's game against the Wizards, Josh Lewenberg of TSN.ca reports."
   },
   {
@@ -1094,11 +1116,11 @@
    "team": "UTA",
    "player_id": "4397077",
    "player": "Jaxson Hayes",
-   "status": "out",
-   "status_raw": "Out",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
    "injury": "Knee Tendinitis",
    "return_date": "2027-01-01",
-   "updated": "2026-12-31T01:09Z",
+   "updated": "2026-12-31T05:37Z",
    "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks."
   },
   {
@@ -1136,6 +1158,17 @@
   },
   {
    "team": "WAS",
+   "player_id": "5144126",
+   "player": "Will Riley",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Head",
+   "return_date": "2027-01-01",
+   "updated": "2026-12-31T04:01Z",
+   "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
+  },
+  {
+   "team": "WAS",
    "player_id": "6589",
    "player": "Draymond Green",
    "status": "out",
@@ -1144,17 +1177,6 @@
    "return_date": "2027-01-05",
    "updated": "2026-12-30T19:12Z",
    "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
-  },
-  {
-   "team": "WAS",
-   "player_id": "5144126",
-   "player": "Will Riley",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Head",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-30T17:53Z",
-   "comment": "Riley (migraine) has been ruled out for Wednesday's game at Toronto."
   },
   {
    "team": "WAS",
