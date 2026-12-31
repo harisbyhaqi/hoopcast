@@ -1,5 +1,60 @@
 [
  {
+  "kind": "injury_new",
+  "team": "CHA",
+  "player": "Grant Williams",
+  "to": "out",
+  "injury": "Personal",
+  "time": "2026-12-31T12:45:39-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "CHI",
+  "player": "Tobe Awaka",
+  "to": "day-to-day",
+  "injury": "Shoulder Sprain",
+  "time": "2026-12-31T12:45:39-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "IND",
+  "player": "T.J. McConnell",
+  "to": "day-to-day",
+  "injury": "Hamstring",
+  "time": "2026-12-31T12:45:39-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "LAL",
+  "player": "Chris Manon",
+  "to": "day-to-day",
+  "injury": "Knee",
+  "time": "2026-12-31T12:45:39-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "UTA",
+  "player": "Chucky Hepburn",
+  "to": "day-to-day",
+  "injury": "Undisclosed",
+  "time": "2026-12-31T12:45:39-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "UTA",
+  "player": "Harrison Ingram",
+  "to": "day-to-day",
+  "injury": "Undisclosed",
+  "time": "2026-12-31T12:45:39-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "WAS",
+  "player": "Felix Okpara",
+  "from": "day-to-day",
+  "time": "2026-12-31T12:45:39-0500"
+ },
+ {
   "kind": "status_change",
   "team": "BOS",
   "player": "Devin Carter",
@@ -8039,55 +8094,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Shoulder Soreness",
-  "time": "2026-12-09T23:00:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "CHI",
-  "player": "Norman Powell",
-  "from": "out",
-  "time": "2026-12-09T23:00:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DAL",
-  "player": "Marcus Sasser",
-  "from": "day-to-day",
-  "time": "2026-12-09T23:00:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DAL",
-  "player": "Caleb Martin",
-  "from": "out",
-  "time": "2026-12-09T23:00:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "DEN",
-  "player": "Jamal Murray",
-  "from": "day-to-day",
-  "time": "2026-12-09T23:00:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "LAL",
-  "player": "Austin Reaves",
-  "from": "day-to-day",
-  "time": "2026-12-09T23:00:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "MIN",
-  "player": "Jaden McDaniels",
-  "from": "day-to-day",
-  "time": "2026-12-09T23:00:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "PHX",
-  "player": "Dejounte Murray",
-  "from": "out",
   "time": "2026-12-09T23:00:31-0500"
  }
 ]
