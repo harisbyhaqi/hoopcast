@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:45:37-0500",
+ "generated": "2026-12-30T19:15:45-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -291,12 +291,12 @@
    "team": "GSW",
    "player_id": "3134903",
    "player": "Gary Payton II",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Knee",
-   "return_date": "2026-12-30",
-   "updated": "2026-12-30T20:34Z",
-   "comment": "Payton (knee) is questionable for Wednesday's game against Houston."
+   "return_date": "2027-01-02",
+   "updated": "2026-12-30T23:49Z",
+   "comment": "Payton (knee) is out for Wednesday's game against the Rockets."
   },
   {
    "team": "GSW",

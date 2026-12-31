@@ -1,6 +1,15 @@
 [
  {
   "kind": "status_change",
+  "team": "GSW",
+  "player": "Gary Payton II",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee",
+  "time": "2026-12-30T19:15:45-0500"
+ },
+ {
+  "kind": "status_change",
   "team": "BOS",
   "player": "Devin Carter",
   "from": "day-to-day",
@@ -8062,11 +8071,5 @@
   "player": "Stephen Curry",
   "from": "out",
   "time": "2026-12-07T19:15:49-0500"
- },
- {
-  "kind": "released",
-  "team": "SAC",
-  "player": "Mason Plumlee",
-  "time": "2026-12-07T18:45:33-0500"
  }
 ]
