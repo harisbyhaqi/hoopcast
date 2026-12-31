@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T21:45:49-05:00",
+ "generated": "2026-12-30T23:00:50-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -126,7 +126,7 @@
      "rating": 0.8,
      "o": 2.0,
      "d": -1.2,
-     "min": 24.2
+     "min": 24.3
     },
     {
      "player": "Mitchell Robinson",
@@ -140,7 +140,7 @@
      "rating": 2.0,
      "o": 1.3,
      "d": 0.7,
-     "min": 19.6
+     "min": 19.5
     },
     {
      "player": "Sam Hauser",
@@ -168,7 +168,7 @@
      "rating": -0.0,
      "o": -0.1,
      "d": 0.1,
-     "min": 3.3
+     "min": 3.4
     }
    ]
   },
@@ -350,7 +350,7 @@
      "rating": 0.2,
      "o": -0.3,
      "d": 0.4,
-     "min": 31.0
+     "min": 30.7
     },
     {
      "player": "Tre Jones",
@@ -420,7 +420,7 @@
      "rating": -0.9,
      "o": -0.0,
      "d": -0.9,
-     "min": 10.4
+     "min": 10.7
     }
    ]
   },
@@ -833,7 +833,7 @@
   "HOU": {
    "roster": 5.64,
    "market": 2.41,
-   "prior": 4.02,
+   "prior": 4.03,
    "rotation": [
     {
      "player": "Kevin Durant",
@@ -2233,7 +2233,7 @@
      "rating": 0.3,
      "o": 1.2,
      "d": -0.8,
-     "min": 27.8
+     "min": 27.9
     },
     {
      "player": "Collin Murray-Boyles",
@@ -2268,7 +2268,7 @@
      "rating": -0.4,
      "o": 0.6,
      "d": -1.0,
-     "min": 12.4
+     "min": 12.3
     }
    ]
   },
@@ -2429,14 +2429,14 @@
      "rating": -2.8,
      "o": -1.2,
      "d": -1.6,
-     "min": 17.2
+     "min": 17.1
     },
     {
      "player": "Draymond Green",
      "rating": -1.4,
      "o": -2.9,
      "d": 1.5,
-     "min": 2.8
+     "min": 2.9
     }
    ]
   }
