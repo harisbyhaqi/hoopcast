@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T19:45:36-0500",
+ "generated": "2026-12-31T20:45:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -772,17 +772,6 @@
    "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
   },
   {
-   "team": "NOP",
-   "player_id": "4397136",
-   "player": "Saddiq Bey",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-31",
-   "updated": "2026-12-31T19:06Z",
-   "comment": "Bey (illness) is questionable for Thursday's game against the Lakers."
-  },
-  {
    "team": "NYK",
    "player_id": "3914044",
    "player": "Landry Shamet",
@@ -995,12 +984,12 @@
    "team": "PHX",
    "player_id": "3907497",
    "player": "Dejounte Murray",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-31",
-   "updated": "2027-01-01T00:26Z",
-   "comment": "Murray (illness) is listed as questionable for Thursday's game versus the Knicks."
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T01:13Z",
+   "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports."
   },
   {
    "team": "PHX",
