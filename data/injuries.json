@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:45:38-0500",
+ "generated": "2026-12-31T23:00:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -770,6 +770,17 @@
    "return_date": "2027-01-02",
    "updated": "2026-12-31T19:09Z",
    "comment": "Williamson (lower back pain) is out for Thursday's game against the Lakers."
+  },
+  {
+   "team": "NYK",
+   "player_id": "2528426",
+   "player": "Jordan Clarkson",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Foot",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T03:46Z",
+   "comment": "Clarkson (foot) ended Friday's 93-91 loss to the Spurs with four points (2-4 FG) and two rebounds over 15 minutes."
   },
   {
    "team": "NYK",
