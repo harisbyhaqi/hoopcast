@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:45:37-0500",
+ "generated": "2026-12-31T19:45:36-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -69,14 +69,36 @@
   },
   {
    "team": "BOS",
+   "player_id": "4351852",
+   "player": "Mitchell Robinson",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Rest",
+   "return_date": "2027-01-01",
+   "updated": "2027-01-01T00:18Z",
+   "comment": "Robinson (rest) is listed as questionable for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+  },
+  {
+   "team": "BOS",
    "player_id": "4433188",
    "player": "Devin Carter",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Wrist Sprain",
    "return_date": "2027-01-01",
-   "updated": "2026-12-31T03:59Z",
-   "comment": "Carter (right wrist sprain) is out for Wednesday's game against Chicago, Taylor Snow of the Celtics' official site reports."
+   "updated": "2027-01-01T00:16Z",
+   "comment": "Carter (wrist) is listed as doubtful for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports."
+  },
+  {
+   "team": "BOS",
+   "player_id": "4065648",
+   "player": "Jayson Tatum",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Rest",
+   "return_date": "2027-01-01",
+   "updated": "2027-01-01T00:13Z",
+   "comment": "Tatum (rest) is questionable for Friday's game versus Utah, Bobby Krivitsky of Forbes.com reports."
   },
   {
    "team": "BKN",
@@ -168,6 +190,50 @@
   },
   {
    "team": "DAL",
+   "player_id": "5106040",
+   "player": "Tobi Lawal",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Pinched Nerve",
+   "return_date": "2027-01-02",
+   "updated": "2026-12-31T22:56Z",
+   "comment": "Lawal (ankle) has been ruled out for Friday's game against the Rockets."
+  },
+  {
+   "team": "DAL",
+   "player_id": "5041939",
+   "player": "Cooper Flagg",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Arm Strain",
+   "return_date": "2027-01-01",
+   "updated": "2026-12-31T22:54Z",
+   "comment": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets."
+  },
+  {
+   "team": "DAL",
+   "player_id": "3138160",
+   "player": "Caleb Martin",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Ankle",
+   "return_date": "2027-01-01",
+   "updated": "2026-12-31T22:50Z",
+   "comment": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets."
+  },
+  {
+   "team": "DAL",
+   "player_id": "4278049",
+   "player": "Daniel Gafford",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Knee",
+   "return_date": "2027-01-01",
+   "updated": "2026-12-31T22:48Z",
+   "comment": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets."
+  },
+  {
+   "team": "DAL",
    "player_id": "6442",
    "player": "Kyrie Irving",
    "status": "out",
@@ -179,36 +245,14 @@
   },
   {
    "team": "DAL",
-   "player_id": "5041939",
-   "player": "Cooper Flagg",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Arm Strain",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-31T16:07Z",
-   "comment": "Flagg is expected to \"miss the start of 2027\" due to a muscle strain/deep bruise in his right arm, per NBA reporter Marc Stein."
-  },
-  {
-   "team": "DAL",
    "player_id": "4683688",
    "player": "Dereck Lively II",
    "status": "out",
    "status_raw": "Out",
    "injury": "Foot Surgery",
-   "return_date": "2027-01-02",
+   "return_date": "2027-01-04",
    "updated": "2026-12-31T15:43Z",
    "comment": "Dallas recalled Lively (foot) from the G League's Texas Legends on Wednesday."
-  },
-  {
-   "team": "DAL",
-   "player_id": "5106040",
-   "player": "Tobi Lawal",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Pinched Nerve",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-28T22:58Z",
-   "comment": "Lawal (ankle) has been ruled out for Tuesday's game against the Heat."
   },
   {
    "team": "DAL",
@@ -388,36 +432,14 @@
   },
   {
    "team": "HOU",
-   "player_id": "2991230",
-   "player": "Fred VanVleet",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-31T05:43Z",
-   "comment": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors."
-  },
-  {
-   "team": "HOU",
    "player_id": "4433192",
    "player": "Tari Eason",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Thigh",
    "return_date": "2027-01-01",
-   "updated": "2026-12-31T05:43Z",
-   "comment": "Eason (thigh) has been ruled out for Wednesday's game against the Warriors, Varun Shankar of the Houston Chronicle reports."
-  },
-  {
-   "team": "HOU",
-   "player_id": "3202",
-   "player": "Kevin Durant",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Rest",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-31T05:43Z",
-   "comment": "Durant (rest) is out for Wednesday's game against the Warriors."
+   "updated": "2026-12-31T22:58Z",
+   "comment": "Eason (thigh) is listed as questionable for Friday's game against the Rockets."
   },
   {
    "team": "HOU",
@@ -500,12 +522,12 @@
    "team": "LAL",
    "player_id": "4433136",
    "player": "Walker Kessler",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-31",
-   "updated": "2026-12-31T19:14Z",
-   "comment": "Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports."
+   "return_date": "2027-01-02",
+   "updated": "2026-12-31T23:10Z",
+   "comment": "Kessler (illness) is listed as out for Thursday's game versus New Orleans, Khobi Price of The California Post reports."
   },
   {
    "team": "LAL",
@@ -599,12 +621,12 @@
    "team": "MIA",
    "player_id": "2528210",
    "player": "Tim Hardaway Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
-   "return_date": "2026-12-31",
-   "updated": "2026-12-31T18:21Z",
-   "comment": "Hardaway (illness) has been downgraded to questionable for Thursday's game at Oklahoma City."
+   "return_date": "2027-01-02",
+   "updated": "2026-12-31T23:37Z",
+   "comment": "Hardaway (illness) is listed as out for Thursday's game versus the Thunder."
   },
   {
    "team": "MIL",
@@ -720,12 +742,23 @@
    "team": "NOP",
    "player_id": "4277813",
    "player": "Herbert Jones",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Ankle Soreness",
-   "return_date": "2026-12-31",
-   "updated": "2026-12-31T19:18Z",
-   "comment": "Jones (ankle) is listed as questionable for Thursday's game against the Lakers."
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T00:23Z",
+   "comment": "Jones (ankle) has been ruled out for Thursday's game against the Lakers."
+  },
+  {
+   "team": "NOP",
+   "player_id": "4278104",
+   "player": "Michael Porter Jr.",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Illness",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T00:19Z",
+   "comment": "Porter (illness) has been ruled out for Thursday's game against the Lakers."
   },
   {
    "team": "NOP",
@@ -750,17 +783,6 @@
    "comment": "Bey (illness) is questionable for Thursday's game against the Lakers."
   },
   {
-   "team": "NOP",
-   "player_id": "4278104",
-   "player": "Michael Porter Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2026-12-31",
-   "updated": "2026-12-31T19:04Z",
-   "comment": "Porter (illness) is questionable for Thursday's game against the Lakers."
-  },
-  {
    "team": "NYK",
    "player_id": "3914044",
    "player": "Landry Shamet",
@@ -770,17 +792,6 @@
    "return_date": "2027-01-02",
    "updated": "2026-12-31T20:07Z",
    "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
-  },
-  {
-   "team": "NYK",
-   "player_id": "3934672",
-   "player": "Jalen Brunson",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Neck",
-   "return_date": "2026-12-31",
-   "updated": "2026-12-31T20:04Z",
-   "comment": "Brunson (neck) is listed as questionable for Thursday's game against the Suns."
   },
   {
    "team": "NYK",
@@ -949,36 +960,25 @@
   },
   {
    "team": "PHI",
+   "player_id": "2581018",
+   "player": "Kentavious Caldwell-Pope",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Toe Sprain",
+   "return_date": "2027-01-01",
+   "updated": "2026-12-31T23:10Z",
+   "comment": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks."
+  },
+  {
+   "team": "PHI",
    "player_id": "5124612",
    "player": "VJ Edgecombe",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
    "injury": "Back",
    "return_date": "2027-01-01",
-   "updated": "2026-12-31T04:44Z",
-   "comment": "Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix."
-  },
-  {
-   "team": "PHI",
-   "player_id": "1966",
-   "player": "LeBron James",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-31T04:41Z",
-   "comment": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports."
-  },
-  {
-   "team": "PHI",
-   "player_id": "3059318",
-   "player": "Joel Embiid",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-31T04:41Z",
-   "comment": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports."
+   "updated": "2026-12-31T23:08Z",
+   "comment": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports."
   },
   {
    "team": "PHI",
@@ -990,6 +990,17 @@
    "return_date": "2027-10-01",
    "updated": "2026-10-06T19:17Z",
    "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+  },
+  {
+   "team": "PHX",
+   "player_id": "3907497",
+   "player": "Dejounte Murray",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2026-12-31",
+   "updated": "2027-01-01T00:26Z",
+   "comment": "Murray (illness) is listed as questionable for Thursday's game versus the Knicks."
   },
   {
    "team": "PHX",
@@ -1202,6 +1213,50 @@
   },
   {
    "team": "UTA",
+   "player_id": "4432811",
+   "player": "Josh Green",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2027-01-04",
+   "updated": "2027-01-01T00:13Z",
+   "comment": "Green (ankle) has been ruled out for Friday's game against the Celtics."
+  },
+  {
+   "team": "UTA",
+   "player_id": "4873138",
+   "player": "Ace Bailey",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hip Soreness",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T00:09Z",
+   "comment": "Bailey (hip) won't play in Friday's game against the Celtics."
+  },
+  {
+   "team": "UTA",
+   "player_id": "4397077",
+   "player": "Jaxson Hayes",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Knee Tendinitis",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T00:06Z",
+   "comment": "Hayes (knee) has been ruled out for Friday's game against the Celtics."
+  },
+  {
+   "team": "UTA",
+   "player_id": "3102530",
+   "player": "Jusuf Nurkic",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Foot",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T00:02Z",
+   "comment": "Nurkic (foot) has been ruled out for Friday's game against the Celtics."
+  },
+  {
+   "team": "UTA",
    "player_id": "4590360",
    "player": "Chucky Hepburn",
    "status": "day-to-day",
@@ -1224,39 +1279,6 @@
   },
   {
    "team": "UTA",
-   "player_id": "4397077",
-   "player": "Jaxson Hayes",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee Tendinitis",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-31T05:37Z",
-   "comment": "Hayes (knee) has been ruled out for Wednesday's game against the Knicks."
-  },
-  {
-   "team": "UTA",
-   "player_id": "3102530",
-   "player": "Jusuf Nurkic",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Foot",
-   "return_date": "2027-01-01",
-   "updated": "2026-12-30T00:05Z",
-   "comment": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks."
-  },
-  {
-   "team": "UTA",
-   "player_id": "4432811",
-   "player": "Josh Green",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Ankle Sprain",
-   "return_date": "2027-01-04",
-   "updated": "2026-12-26T20:08Z",
-   "comment": "Green (ankle) was cleared to return to practice Saturday."
-  },
-  {
-   "team": "UTA",
    "player_id": "5041955",
    "player": "Darryn Peterson",
    "status": "out",
@@ -1265,6 +1287,39 @@
    "return_date": "2027-01-04",
    "updated": "2026-12-26T20:06Z",
    "comment": "Peterson (adductor) will be re-evaluated in one week."
+  },
+  {
+   "team": "WAS",
+   "player_id": "6589",
+   "player": "Draymond Green",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Not Injury Related",
+   "return_date": "2027-01-05",
+   "updated": "2026-12-31T23:28Z",
+   "comment": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "WAS",
+   "player_id": "4997537",
+   "player": "Tristan Vukcevic",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Hip Pinched Nerve",
+   "return_date": "2027-01-05",
+   "updated": "2026-12-31T23:11Z",
+   "comment": "Vukcevic (hip) was waived by the Wizards on Thursday, per Josh Robbins of The Athletic."
+  },
+  {
+   "team": "WAS",
+   "player_id": "3102531",
+   "player": "Kristaps Porzingis",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Illness",
+   "return_date": "2027-01-15",
+   "updated": "2026-12-31T23:06Z",
+   "comment": "Porzingis and the Wizards are working on and expected to finalize a contract buyout in the coming days, per Shams Charania of ESPN."
   },
   {
    "team": "WAS",
@@ -1301,28 +1356,6 @@
   },
   {
    "team": "WAS",
-   "player_id": "6589",
-   "player": "Draymond Green",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Not Injury Related",
-   "return_date": "2027-01-05",
-   "updated": "2026-12-30T19:12Z",
-   "comment": "Green was traded to the Wizards on Tuesday as part of a deal that sends Anthony Davis to the Warriors, per Shams Charania of ESPN."
-  },
-  {
-   "team": "WAS",
-   "player_id": "3102531",
-   "player": "Kristaps Porzingis",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Illness",
-   "return_date": "2027-01-15",
-   "updated": "2026-12-29T18:50Z",
-   "comment": "Porzingis (illness) was traded to the Wizards as part of Washington's deal with the Warriors centered around Anthony Davis, per Josh Robbins of The Athletic."
-  },
-  {
-   "team": "WAS",
    "player_id": "4432171",
    "player": "Moses Moody",
    "status": "out",
@@ -1331,17 +1364,6 @@
    "return_date": "2027-01-15",
    "updated": "2026-12-29T18:35Z",
    "comment": "Moody was traded by the Warriors to Washington as part of the deal for Anthony Davis, per Brett Siegel of ClutchPoints.com."
-  },
-  {
-   "team": "WAS",
-   "player_id": "4997537",
-   "player": "Tristan Vukcevic",
-   "status": "out",
-   "status_raw": "Out",
-   "injury": "Hip Pinched Nerve",
-   "return_date": "2027-01-05",
-   "updated": "2026-12-27T17:43Z",
-   "comment": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
   },
   {
    "team": "WAS",

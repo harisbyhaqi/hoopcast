@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T17:45:44-05:00",
+ "generated": "2026-12-31T19:45:42-05:00",
  "unmatched": [
   "AK Okereke"
  ],
@@ -623,7 +623,7 @@
      "rating": 0.7,
      "o": 0.5,
      "d": 0.2,
-     "min": 28.2
+     "min": 28.3
     },
     {
      "player": "Derrick Jones Jr.",
@@ -637,7 +637,7 @@
      "rating": 0.5,
      "o": -0.9,
      "d": 1.4,
-     "min": 24.1
+     "min": 24.2
     },
     {
      "player": "Rui Hachimura",
@@ -665,7 +665,7 @@
      "rating": -1.2,
      "o": -0.4,
      "d": -0.8,
-     "min": 11.2
+     "min": 11.1
     }
    ]
   },
@@ -1337,7 +1337,7 @@
   "MIL": {
    "roster": -7.43,
    "market": -5.74,
-   "prior": -6.58,
+   "prior": -6.59,
    "rotation": [
     {
      "player": "Ryan Rollins",
@@ -1419,7 +1419,7 @@
    ]
   },
   "MIN": {
-   "roster": 5.57,
+   "roster": 5.58,
    "market": 2.59,
    "prior": 4.08,
    "rotation": [
@@ -1484,7 +1484,7 @@
      "rating": 0.5,
      "o": -0.2,
      "d": 0.7,
-     "min": 18.1
+     "min": 18.0
     },
     {
      "player": "Jonathan Kuminga",
