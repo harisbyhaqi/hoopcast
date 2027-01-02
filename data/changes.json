@@ -1,6 +1,41 @@
 [
  {
   "kind": "injury_new",
+  "team": "LAC",
+  "player": "Jalen Pickett",
+  "to": "day-to-day",
+  "injury": "Calf Bruise",
+  "time": "2027-01-01T23:00:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "SAS",
+  "player": "Julian Champagnie",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Rest",
+  "time": "2027-01-01T23:00:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "SAS",
+  "player": "Stephon Castle",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Rest",
+  "time": "2027-01-01T23:00:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "WAS",
+  "player": "Will Riley",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Head",
+  "time": "2027-01-01T23:00:39-0500"
+ },
+ {
+  "kind": "injury_new",
   "team": "DEN",
   "player": "Kris Dunn",
   "to": "out",
@@ -8076,41 +8111,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Ankle Sprain",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "DET",
-  "player": "Paul Reed",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Ankle Sprain",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "DET",
-  "player": "Javonte Green",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Groin Strain",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "IND",
-  "player": "Tyrese Haliburton",
-  "to": "day-to-day",
-  "injury": "Calf Soreness",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "ORL",
-  "player": "Alex Morales",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Thumb Sprain",
   "time": "2026-12-12T18:45:42-0500"
  }
 ]
