@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T19:15:39-0500",
+ "generated": "2027-01-01T19:45:42-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -229,8 +229,8 @@
    "status_raw": "Out",
    "injury": "Ankle Bruise",
    "return_date": "2027-01-02",
-   "updated": "2027-01-02T00:00Z",
-   "comment": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets."
+   "updated": "2027-01-02T00:05Z",
+   "comment": "Martin (ankle) has been ruled out for Friday's game against Houston."
   },
   {
    "team": "DAL",
@@ -240,8 +240,8 @@
    "status_raw": "Out",
    "injury": "Knee",
    "return_date": "2027-01-02",
-   "updated": "2027-01-02T00:00Z",
-   "comment": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets."
+   "updated": "2027-01-02T00:03Z",
+   "comment": "Gafford (knee) is listed as out for Friday's game against the Rockets."
   },
   {
    "team": "DAL",
@@ -251,8 +251,8 @@
    "status_raw": "Out",
    "injury": "Arm Strain",
    "return_date": "2027-01-02",
-   "updated": "2027-01-01T23:55Z",
-   "comment": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets."
+   "updated": "2027-01-01T23:59Z",
+   "comment": "Flagg (arm) won't play in Friday's game against Houston."
   },
   {
    "team": "DAL",
@@ -445,12 +445,12 @@
    "team": "HOU",
    "player_id": "2990992",
    "player": "Marcus Smart",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Illness",
    "return_date": "2027-01-03",
-   "updated": "2027-01-01T17:40Z",
-   "comment": "Smart is questionable for Friday's game against the Mavericks due to an illness."
+   "updated": "2027-01-02T00:10Z",
+   "comment": "Smart (illness) has been ruled out for Friday's game against the Mavericks, per Michael C. Wright of ESPN.com."
   },
   {
    "team": "HOU",
@@ -817,6 +817,17 @@
   },
   {
    "team": "NYK",
+   "player_id": "3914044",
+   "player": "Landry Shamet",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Shoulder Soreness",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-01T23:57Z",
+   "comment": "Shamet (shoulder) is listed as doubtful for Saturday's game against the Nuggets."
+  },
+  {
+   "team": "NYK",
    "player_id": "2528426",
    "player": "Jordan Clarkson",
    "status": "out",
@@ -836,17 +847,6 @@
    "return_date": "2027-01-02",
    "updated": "2027-01-01T23:50Z",
    "comment": "Anunoby (toe) is listed as questionable for Saturday's game versus Denver."
-  },
-  {
-   "team": "NYK",
-   "player_id": "3914044",
-   "player": "Landry Shamet",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Shoulder Soreness",
-   "return_date": "2027-01-02",
-   "updated": "2027-01-01T05:24Z",
-   "comment": "Shamet (calf) has been ruled out for Thursday's game at Phoenix."
   },
   {
    "team": "NYK",
@@ -1034,17 +1034,6 @@
    "return_date": "2027-10-01",
    "updated": "2026-10-06T19:17Z",
    "comment": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
-  },
-  {
-   "team": "PHX",
-   "player_id": "3907497",
-   "player": "Dejounte Murray",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2027-01-02",
-   "updated": "2027-01-01T05:25Z",
-   "comment": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports."
   },
   {
    "team": "PHX",
