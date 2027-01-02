@@ -1,5 +1,45 @@
 [
  {
+  "kind": "injury_new",
+  "team": "DEN",
+  "player": "Kris Dunn",
+  "to": "out",
+  "injury": "Suspension",
+  "time": "2027-01-01T21:15:38-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "DET",
+  "player": "Paul Reed",
+  "to": "day-to-day",
+  "injury": "Head",
+  "time": "2027-01-01T21:15:38-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "GSW",
+  "player": "Gary Payton II",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee",
+  "time": "2027-01-01T21:15:38-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "POR",
+  "player": "Ja Morant",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2027-01-01T21:15:38-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "CHA",
+  "player": "Grant Williams",
+  "from": "day-to-day",
+  "time": "2027-01-01T21:15:38-0500"
+ },
+ {
   "kind": "status_change",
   "team": "HOU",
   "player": "Marcus Smart",
@@ -8071,46 +8111,6 @@
   "from": "day-to-day",
   "to": "out",
   "injury": "Thumb Sprain",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "SAS",
-  "player": "De'Aaron Fox",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Hamstring",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAS",
-  "player": "Dylan Harper",
-  "to": "day-to-day",
-  "injury": "Ankle Soreness",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAS",
-  "player": "Victor Wembanyama",
-  "to": "day-to-day",
-  "injury": "Hip Bruise",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "TOR",
-  "player": "Collin Murray-Boyles",
-  "to": "day-to-day",
-  "injury": "Lower Leg Bruise",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "cleared",
-  "team": "CLE",
-  "player": "Craig Porter Jr.",
-  "from": "day-to-day",
   "time": "2026-12-12T18:45:42-0500"
  }
 ]

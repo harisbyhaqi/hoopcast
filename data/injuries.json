@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:15:40-0500",
+ "generated": "2027-01-01T21:15:38-0500",
  "injuries": [
   {
    "team": "ATL",
@@ -110,17 +110,6 @@
    "return_date": "2027-01-27",
    "updated": "2026-11-23T15:22Z",
    "comment": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
-  },
-  {
-   "team": "CHA",
-   "player_id": "4066218",
-   "player": "Grant Williams",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Personal",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-31T22:18Z",
-   "comment": "Williams (personal) has been ruled out for Thursday's game against the Spurs."
   },
   {
    "team": "CHA",
@@ -311,6 +300,17 @@
   },
   {
    "team": "DEN",
+   "player_id": "2991139",
+   "player": "Kris Dunn",
+   "status": "out",
+   "status_raw": "Suspension",
+   "injury": "Suspension",
+   "return_date": "2027-01-03",
+   "updated": "2027-01-02T02:01Z",
+   "comment": "Dunn is in the starting lineup for Thursday's game versus the Timberwolves."
+  },
+  {
+   "team": "DEN",
    "player_id": "3936099",
    "player": "Derrick Jones Jr.",
    "status": "out",
@@ -341,6 +341,17 @@
    "return_date": "2027-01-05",
    "updated": "2026-12-28T20:11Z",
    "comment": "Jones (thumb) has been ruled out for Monday's game against the Timberwolves."
+  },
+  {
+   "team": "DET",
+   "player_id": "4278562",
+   "player": "Paul Reed",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Head",
+   "return_date": "2027-01-01",
+   "updated": "2027-01-02T02:00Z",
+   "comment": "Reed is being evaluated for a head injury and is considered questionable to return to Friday's game against the Magic, per Hunter Patterson of The Athletic."
   },
   {
    "team": "DET",
@@ -388,25 +399,25 @@
   },
   {
    "team": "GSW",
-   "player_id": "4709138",
-   "player": "Brandin Podziemski",
+   "player_id": "4066436",
+   "player": "De'Anthony Melton",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Oblique Strain",
-   "return_date": "2027-01-15",
-   "updated": "2026-12-31T21:39Z",
-   "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN."
+   "injury": "Knee",
+   "return_date": "2027-01-06",
+   "updated": "2027-01-02T01:31Z",
+   "comment": "Melton (knee) has been ruled out for Saturday's game against Brooklyn."
   },
   {
    "team": "GSW",
    "player_id": "3134903",
    "player": "Gary Payton II",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
+   "status": "out",
+   "status_raw": "Out",
    "injury": "Knee",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-31T05:43Z",
-   "comment": "Payton (knee) is out for Wednesday's game against the Rockets."
+   "return_date": "2027-01-06",
+   "updated": "2027-01-02T01:27Z",
+   "comment": "Payton (knee) has been ruled out for Saturday's game against the Nets."
   },
   {
    "team": "GSW",
@@ -416,19 +427,19 @@
    "status_raw": "Day-To-Day",
    "injury": "Knee Bruise",
    "return_date": "2027-01-02",
-   "updated": "2026-12-31T05:43Z",
-   "comment": "Head coach Steve Kerr said that Curry (knee) is day-to-day and it's a \"possibility\" that he could return for Saturday's game versus the Nets, Marc J. Spears of ESPN.com reports."
+   "updated": "2027-01-02T01:23Z",
+   "comment": "Head coach Steve Kerr said Friday that Curry \"should play\" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports."
   },
   {
    "team": "GSW",
-   "player_id": "4066436",
-   "player": "De'Anthony Melton",
+   "player_id": "4709138",
+   "player": "Brandin Podziemski",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Knee Soreness",
-   "return_date": "2027-01-02",
-   "updated": "2026-12-30T00:37Z",
-   "comment": "Melton (knee) has been ruled out for Wednesday's game against the Rockets."
+   "injury": "Oblique Strain",
+   "return_date": "2027-01-15",
+   "updated": "2026-12-31T21:39Z",
+   "comment": "Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per Shams Charania of ESPN."
   },
   {
    "team": "GSW",
@@ -1067,6 +1078,17 @@
    "return_date": "2027-02-03",
    "updated": "2026-09-11T16:03Z",
    "comment": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of ESPN reports."
+  },
+  {
+   "team": "POR",
+   "player_id": "4279888",
+   "player": "Ja Morant",
+   "status": "day-to-day",
+   "status_raw": "Day-To-Day",
+   "injury": "Illness",
+   "return_date": "2027-01-02",
+   "updated": "2027-01-02T01:36Z",
+   "comment": "Morant (illness) is listed as questionable for Saturday's game versus Boston."
   },
   {
    "team": "POR",
