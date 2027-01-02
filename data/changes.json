@@ -1,5 +1,81 @@
 [
  {
+  "kind": "injury_new",
+  "team": "ATL",
+  "player": "Corey Kispert",
+  "to": "out",
+  "injury": "Personal",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "CHA",
+  "player": "Ryan Kalkbrenner",
+  "to": "out",
+  "injury": "Thigh Soreness",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "CHI",
+  "player": "Dailyn Swain",
+  "to": "out",
+  "injury": "Ankle Sprain",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "CLE",
+  "player": "Jarrett Allen",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "CLE",
+  "player": "Craig Porter Jr.",
+  "to": "out",
+  "injury": "Illness",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "CLE",
+  "player": "Jaylon Tyson",
+  "from": "out",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NOP",
+  "player": "Herbert Jones",
+  "from": "day-to-day",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NOP",
+  "player": "Saddiq Bey",
+  "from": "day-to-day",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NOP",
+  "player": "Zion Williamson",
+  "from": "day-to-day",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "NOP",
+  "player": "Michael Porter Jr.",
+  "from": "day-to-day",
+  "time": "2027-01-02T12:45:40-0500"
+ },
+ {
   "kind": "released",
   "team": "WAS",
   "player": "Anthony Gill",
@@ -8042,88 +8118,5 @@
   "to": "out",
   "injury": "Rest",
   "time": "2026-12-13T14:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "BOS",
-  "player": "Paul George",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Rest",
-  "time": "2026-12-13T14:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BOS",
-  "player": "Payton Pritchard",
-  "to": "out",
-  "injury": "Personal",
-  "time": "2026-12-13T14:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "CHI",
-  "player": "Leonard Miller",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Illness",
-  "time": "2026-12-13T14:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "DAL",
-  "player": "Jett Howard",
-  "to": "day-to-day",
-  "injury": "Knee",
-  "time": "2026-12-13T14:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "IND",
-  "player": "Johnny Furphy",
-  "to": "out",
-  "injury": "Knee",
-  "time": "2026-12-13T14:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "OKC",
-  "player": "Isaiah Hartenstein",
-  "to": "out",
-  "injury": "Back Spasms",
-  "time": "2026-12-13T14:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "ORL",
-  "player": "Franz Wagner",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Ankle Sprain",
-  "time": "2026-12-13T14:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "TOR",
-  "player": "Collin Murray-Boyles",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Lower Leg Bruise",
-  "time": "2026-12-13T14:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "ATL",
-  "player": "Jalen Johnson",
-  "to": "out",
-  "injury": "Ankle Not Specified",
-  "time": "2026-12-13T02:00:34-0500"
- },
- {
-  "kind": "cleared",
-  "team": "BKN",
-  "player": "Jordan Poole",
-  "from": "day-to-day",
-  "time": "2026-12-12T23:00:39-0500"
  }
 ]

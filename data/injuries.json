@@ -1,6 +1,17 @@
 {
- "generated": "2027-01-02T10:00:35-0500",
+ "generated": "2027-01-02T12:45:40-0500",
  "injuries": [
+  {
+   "team": "ATL",
+   "player_id": "4280151",
+   "player": "Corey Kispert",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Personal",
+   "return_date": "2027-01-04",
+   "updated": "2027-01-02T17:12Z",
+   "comment": "Kispert (personal) has been ruled out for Saturday's game against Dallas."
+  },
   {
    "team": "ATL",
    "player_id": "3146557",
@@ -124,6 +135,17 @@
   },
   {
    "team": "CHA",
+   "player_id": "4576060",
+   "player": "Ryan Kalkbrenner",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Thigh Soreness",
+   "return_date": "2027-01-03",
+   "updated": "2027-01-02T17:03Z",
+   "comment": "Kalkbrenner (thigh) has been ruled out for Saturday's game against the Cavaliers."
+  },
+  {
+   "team": "CHA",
    "player_id": "5061575",
    "player": "Kon Knueppel",
    "status": "out",
@@ -146,11 +168,22 @@
   },
   {
    "team": "CHI",
+   "player_id": "4848625",
+   "player": "Dailyn Swain",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Ankle Sprain",
+   "return_date": "2027-01-04",
+   "updated": "2027-01-02T17:34Z",
+   "comment": "Swain was recalled from the G League's Windy City Bulls on Saturday."
+  },
+  {
+   "team": "CHI",
    "player_id": "4871145",
    "player": "Josh Giddey",
    "status": "day-to-day",
    "status_raw": "Day-To-Day",
-   "injury": "Back",
+   "injury": "Back Spasms",
    "return_date": "2027-01-02",
    "updated": "2027-01-01T21:22Z",
    "comment": "Giddey (right low back spasms) is questionable for Saturday's game against the Lakers."
@@ -179,25 +212,25 @@
   },
   {
    "team": "CLE",
-   "player_id": "4683747",
-   "player": "Jaylon Tyson",
+   "player_id": "4066328",
+   "player": "Jarrett Allen",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Ankle",
+   "injury": "Knee",
    "return_date": "2027-01-02",
-   "updated": "2027-01-01T21:53Z",
-   "comment": "Tyson (right ankle injury management) is questionable for Saturday's game against the Hornets."
+   "updated": "2027-01-02T17:21Z",
+   "comment": "Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports."
   },
   {
    "team": "CLE",
-   "player_id": "4066328",
-   "player": "Jarrett Allen",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Knee",
-   "return_date": "2027-01-02",
-   "updated": "2027-01-01T21:49Z",
-   "comment": "Allen (right knee injury management) is questionable for Saturday's game against the Hornets."
+   "player_id": "4701233",
+   "player": "Craig Porter Jr.",
+   "status": "out",
+   "status_raw": "Out",
+   "injury": "Illness",
+   "return_date": "2027-01-03",
+   "updated": "2027-01-02T17:19Z",
+   "comment": "Porter (illness) has been ruled out for Saturday's game at Charlotte, Chris Fedor of The Cleveland Plain Dealer reports."
   },
   {
    "team": "CLE",
@@ -805,50 +838,6 @@
    "comment": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
   },
   {
-   "team": "NOP",
-   "player_id": "4277813",
-   "player": "Herbert Jones",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Ankle Sprain",
-   "return_date": "2027-01-02",
-   "updated": "2027-01-01T23:02Z",
-   "comment": "Jones (ankle) is listed as questionable for Saturday's game against the Heat."
-  },
-  {
-   "team": "NOP",
-   "player_id": "4397136",
-   "player": "Saddiq Bey",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2027-01-02",
-   "updated": "2027-01-01T22:59Z",
-   "comment": "Bey (illness) is listed as probable for Saturday's game versus Miami."
-  },
-  {
-   "team": "NOP",
-   "player_id": "4395628",
-   "player": "Zion Williamson",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Back",
-   "return_date": "2027-01-02",
-   "updated": "2027-01-01T22:55Z",
-   "comment": "Williamson (back) is listed as probable for Saturday's game against the Heat."
-  },
-  {
-   "team": "NOP",
-   "player_id": "4278104",
-   "player": "Michael Porter Jr.",
-   "status": "day-to-day",
-   "status_raw": "Day-To-Day",
-   "injury": "Illness",
-   "return_date": "2027-01-02",
-   "updated": "2027-01-01T22:50Z",
-   "comment": "Porter (illness) is listed as questionable for Saturday's game against Miami."
-  },
-  {
    "team": "NYK",
    "player_id": "3914044",
    "player": "Landry Shamet",
@@ -1393,7 +1382,7 @@
    "player": "Draymond Green",
    "status": "out",
    "status_raw": "Out",
-   "injury": "Not Injury Related",
+   "injury": "Not Injury Related Not Specified",
    "return_date": "2027-01-05",
    "updated": "2026-12-31T23:28Z",
    "comment": "The Wizards will allow Green to remain away from the team while both sides navigate a potential trade, Shams Charania of ESPN reports."
