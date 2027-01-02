@@ -1,6 +1,150 @@
 [
  {
   "kind": "status_change",
+  "team": "ATL",
+  "player": "Jock Landale",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee Inflammation",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "CLE",
+  "player": "Jarrett Allen",
+  "to": "day-to-day",
+  "injury": "Knee",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DAL",
+  "player": "Caleb Martin",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ankle Bruise",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DAL",
+  "player": "Daniel Gafford",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Knee",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DAL",
+  "player": "Cooper Flagg",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Arm Strain",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DEN",
+  "player": "Derrick Jones Jr.",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Groin Strain",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "LAL",
+  "player": "Walker Kessler",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "MIA",
+  "player": "Pelle Larsson",
+  "to": "day-to-day",
+  "injury": "Ankle Soreness",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "MIL",
+  "player": "Ryan Rollins",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Back",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "NOP",
+  "player": "Saddiq Bey",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "NYK",
+  "player": "Jordan Clarkson",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Foot",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHI",
+  "player": "Kentavious Caldwell-Pope",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Toe Sprain",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHI",
+  "player": "VJ Edgecombe",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Back",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "TOR",
+  "player": "Jakob Poeltl",
+  "from": "day-to-day",
+  "to": "out",
+  "injury": "Ribs Bruise",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "DEN",
+  "player": "Trevon Brazile",
+  "from": "out",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "HOU",
+  "player": "Tari Eason",
+  "from": "day-to-day",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "TOR",
+  "player": "Immanuel Quickley",
+  "from": "day-to-day",
+  "time": "2027-01-01T19:15:39-0500"
+ },
+ {
+  "kind": "status_change",
   "team": "BOS",
   "player": "Devin Carter",
   "from": "day-to-day",
@@ -7966,144 +8110,5 @@
   "player": "Luke Kornet",
   "from": "out",
   "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BOS",
-  "player": "Paul George",
-  "to": "day-to-day",
-  "injury": "Rest",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BOS",
-  "player": "Neemias Queta",
-  "to": "day-to-day",
-  "injury": "Rest",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CHI",
-  "player": "Leonard Miller",
-  "to": "day-to-day",
-  "injury": "Illness",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "CHI",
-  "player": "Norman Powell",
-  "to": "out",
-  "injury": "Hamstring",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "DAL",
-  "player": "Kyrie Irving",
-  "to": "day-to-day",
-  "injury": "Thumb Not Specified",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "status_change",
-  "team": "GSW",
-  "player": "Draymond Green",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Shoulder Not Specified",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIA",
-  "player": "Pelle Larsson",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Ankle",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIL",
-  "player": "Gary Trent Jr.",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Groin Soreness",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIN",
-  "player": "Terrence Shannon Jr.",
-  "to": "day-to-day",
-  "injury": "Wrist Bruise",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "WAS",
-  "player": "Deandre Ayton",
-  "to": "day-to-day",
-  "injury": "Achilles",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "NOP",
-  "player": "Julian Reese",
-  "from": "day-to-day",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "cleared",
-  "team": "WAS",
-  "player": "Felix Okpara",
-  "from": "out",
-  "time": "2026-12-12T16:45:31-0500"
- },
- {
-  "kind": "status_change",
-  "team": "SAS",
-  "player": "De'Aaron Fox",
-  "from": "out",
-  "to": "day-to-day",
-  "injury": "Hamstring",
-  "time": "2026-12-12T02:00:28-0500"
- },
- {
-  "kind": "status_change",
-  "team": "POR",
-  "player": "Jrue Holiday",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Shoulder Strain",
-  "time": "2026-12-11T23:00:29-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAS",
-  "player": "De'Aaron Fox",
-  "to": "out",
-  "injury": "Hamstring",
-  "time": "2026-12-11T23:00:29-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "GSW",
-  "player": "Charles Bassey",
-  "to": "day-to-day",
-  "injury": "Quadriceps",
-  "time": "2026-12-11T19:45:41-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "MIA",
-  "player": "Pelle Larsson",
-  "to": "day-to-day",
-  "injury": "Ankle",
-  "time": "2026-12-11T19:45:41-0500"
  }
 ]
