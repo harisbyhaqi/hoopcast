@@ -1,5 +1,149 @@
 [
  {
+  "kind": "released",
+  "team": "WAS",
+  "player": "Anthony Gill",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "released",
+  "team": "WAS",
+  "player": "Tristan Vukcevic",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "injury_new",
+  "team": "BOS",
+  "player": "Paul George",
+  "to": "day-to-day",
+  "injury": "Arm",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "BOS",
+  "player": "Jayson Tatum",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Rest",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "BOS",
+  "player": "Mitchell Robinson",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Rest",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "BOS",
+  "player": "Devin Carter",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Wrist Sprain",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DAL",
+  "player": "Daniel Gafford",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Knee",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DAL",
+  "player": "Caleb Martin",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ankle Bruise",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "DAL",
+  "player": "Cooper Flagg",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Arm Strain",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "HOU",
+  "player": "Marcus Smart",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Illness",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "LAC",
+  "player": "Baba Miller",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Foot",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHI",
+  "player": "VJ Edgecombe",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Back",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "PHI",
+  "player": "Kentavious Caldwell-Pope",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Toe Sprain",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "TOR",
+  "player": "Jakob Poeltl",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Ribs Bruise",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "UTA",
+  "player": "Jaxson Hayes",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Knee Tendinitis",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "status_change",
+  "team": "UTA",
+  "player": "Ace Bailey",
+  "from": "out",
+  "to": "day-to-day",
+  "injury": "Hip Soreness",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
+  "kind": "cleared",
+  "team": "WAS",
+  "player": "Tristan Vukcevic",
+  "from": "out",
+  "time": "2027-01-02T02:00:36-0500"
+ },
+ {
   "kind": "injury_new",
   "team": "LAC",
   "player": "Jalen Pickett",
@@ -7981,136 +8125,5 @@
   "player": "Jordan Poole",
   "from": "day-to-day",
   "time": "2026-12-12T23:00:39-0500"
- },
- {
-  "kind": "cleared",
-  "team": "BKN",
-  "player": "Trey Murphy III",
-  "from": "day-to-day",
-  "time": "2026-12-12T23:00:39-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "ORL",
-  "player": "Franz Wagner",
-  "to": "out",
-  "injury": "Ankle Sprain",
-  "time": "2026-12-12T21:45:29-0500"
- },
- {
-  "kind": "cleared",
-  "team": "UTA",
-  "player": "Svi Mykhailiuk",
-  "from": "out",
-  "time": "2026-12-12T21:15:33-0500"
- },
- {
-  "kind": "cleared",
-  "team": "UTA",
-  "player": "Jusuf Nurkic",
-  "from": "day-to-day",
-  "time": "2026-12-12T21:15:33-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIN",
-  "player": "Joan Beringer",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Knee Soreness",
-  "time": "2026-12-12T20:45:36-0500"
- },
- {
-  "kind": "status_change",
-  "team": "PHX",
-  "player": "Luke Kennard",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Back",
-  "time": "2026-12-12T20:45:36-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "SAC",
-  "player": "Keegan Murray",
-  "to": "day-to-day",
-  "injury": "Ankle",
-  "time": "2026-12-12T20:45:36-0500"
- },
- {
-  "kind": "cleared",
-  "team": "SAC",
-  "player": "Zach LaVine",
-  "from": "out",
-  "time": "2026-12-12T20:45:36-0500"
- },
- {
-  "kind": "cleared",
-  "team": "GSW",
-  "player": "Charles Bassey",
-  "from": "day-to-day",
-  "time": "2026-12-12T20:15:35-0500"
- },
- {
-  "kind": "status_change",
-  "team": "MIN",
-  "player": "Terrence Shannon Jr.",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Wrist Bruise",
-  "time": "2026-12-12T19:15:28-0500"
- },
- {
-  "kind": "cleared",
-  "team": "GSW",
-  "player": "De'Anthony Melton",
-  "from": "day-to-day",
-  "time": "2026-12-12T19:15:28-0500"
- },
- {
-  "kind": "cleared",
-  "team": "NYK",
-  "player": "OG Anunoby",
-  "from": "day-to-day",
-  "time": "2026-12-12T19:15:28-0500"
- },
- {
-  "kind": "cleared",
-  "team": "OKC",
-  "player": "Jaylin Williams",
-  "from": "out",
-  "time": "2026-12-12T19:15:28-0500"
- },
- {
-  "kind": "cleared",
-  "team": "WAS",
-  "player": "Deandre Ayton",
-  "from": "day-to-day",
-  "time": "2026-12-12T19:15:28-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BKN",
-  "player": "Jordan Poole",
-  "to": "day-to-day",
-  "injury": "Not Injury Related",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "injury_new",
-  "team": "BKN",
-  "player": "Trey Murphy III",
-  "to": "day-to-day",
-  "injury": "Undisclosed",
-  "time": "2026-12-12T18:45:42-0500"
- },
- {
-  "kind": "status_change",
-  "team": "BKN",
-  "player": "Grant Nelson",
-  "from": "day-to-day",
-  "to": "out",
-  "injury": "Ankle Sprain",
-  "time": "2026-12-12T18:45:42-0500"
  }
 ]
